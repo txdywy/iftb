@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:45:57.519Z",
+  "generatedAt": "2026-11-30T11:35:18.030Z",
   "modelVersion": "rule-softmax-v0.1.0",
   "leagues": [
     {
@@ -1703,74 +1703,74 @@
         {
           "id": 560656,
           "utcDate": "2026-11-29T12:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 12,
           "homeTeamId": 62,
           "homeTeamName": "Everton FC",
           "awayTeamId": 64,
           "awayTeamName": "Liverpool FC",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 1,
+          "awayScore": 1
         },
         {
           "id": 560657,
           "utcDate": "2026-11-29T14:05:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 12,
           "homeTeamId": 63,
           "homeTeamName": "Fulham FC",
           "awayTeamId": 1044,
           "awayTeamName": "AFC Bournemouth",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 1,
+          "awayScore": 2
         },
         {
           "id": 560659,
           "utcDate": "2026-11-29T14:05:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 12,
           "homeTeamId": 397,
           "homeTeamName": "Brighton & Hove Albion FC",
           "awayTeamId": 67,
           "awayTeamName": "Newcastle United FC",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 0,
+          "awayScore": 1
         },
         {
           "id": 560660,
           "utcDate": "2026-11-29T14:05:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 12,
           "homeTeamId": 71,
           "homeTeamName": "Sunderland AFC",
           "awayTeamId": 73,
           "awayTeamName": "Tottenham Hotspur FC",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 0,
+          "awayScore": 2
         },
         {
           "id": 560661,
           "utcDate": "2026-11-29T14:05:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 12,
           "homeTeamId": 354,
           "homeTeamName": "Crystal Palace FC",
           "awayTeamId": 322,
           "awayTeamName": "Hull City AFC",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 2,
+          "awayScore": 3
         },
         {
           "id": 560654,
           "utcDate": "2026-11-29T16:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 12,
           "homeTeamId": 57,
           "homeTeamName": "Arsenal FC",
           "awayTeamId": 65,
           "awayTeamName": "Manchester City FC",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 2,
+          "awayScore": 2
         },
         {
           "id": 560668,
@@ -4899,92 +4899,92 @@
           "teamName": "Arsenal FC",
           "shortName": "Arsenal",
           "crest": "assets/teams/epl/57.png",
-          "rawScore": 1.3702,
-          "probability": 0.1585,
+          "rawScore": 1.4026,
+          "probability": 0.1624,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 2.4167,
             "pointsGapAdjusted": 1,
             "goalDiffPerGame": 0.8333,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0724
+            "remainingScheduleAdvantage": 0.0965
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0155,
-          "probabilityDelta7d": -0.0552
+          "probabilityDeltaPrevious": 0.0039,
+          "probabilityDelta7d": -0.0513
         },
         {
           "teamId": 397,
           "teamName": "Brighton & Hove Albion FC",
           "shortName": "Brighton Hove",
           "crest": "assets/teams/epl/397.png",
-          "rawScore": 0.8487,
-          "probability": 0.0941,
+          "rawScore": 0.8529,
+          "probability": 0.0937,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.8333,
             "pointsGapAdjusted": 0.7586,
             "goalDiffPerGame": 1.3333,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0662
+            "remainingScheduleAdvantage": 0.0676
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0177,
-          "probabilityDelta7d": -0.0312
-        },
-        {
-          "teamId": 64,
-          "teamName": "Liverpool FC",
-          "shortName": "Liverpool",
-          "crest": "assets/teams/epl/64.png",
-          "rawScore": 0.6833,
-          "probability": 0.0798,
-          "confidence": 0.7311,
-          "features": {
-            "pointsPerGame": 1.8333,
-            "pointsGapAdjusted": 0.7586,
-            "goalDiffPerGame": 0.6667,
-            "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0384
-          },
-          "missingFeatures": [
-            "recentPpg"
-          ],
-          "probabilityDeltaPrevious": -0.0035,
-          "probabilityDelta7d": -0.0085
+          "probabilityDeltaPrevious": -0.0004,
+          "probabilityDelta7d": -0.0316
         },
         {
           "teamId": 65,
           "teamName": "Manchester City FC",
           "shortName": "Man City",
           "crest": "assets/teams/epl/65.png",
-          "rawScore": 0.6661,
-          "probability": 0.0784,
+          "rawScore": 0.7135,
+          "probability": 0.0815,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.9167,
             "pointsGapAdjusted": 0.7931,
             "goalDiffPerGame": 0.6667,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.048
+            "remainingScheduleAdvantage": -0.0093
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0051,
-          "probabilityDelta7d": -0.0108
+          "probabilityDeltaPrevious": 0.0031,
+          "probabilityDelta7d": -0.0077
+        },
+        {
+          "teamId": 64,
+          "teamName": "Liverpool FC",
+          "shortName": "Liverpool",
+          "crest": "assets/teams/epl/64.png",
+          "rawScore": 0.6894,
+          "probability": 0.0796,
+          "confidence": 0.7311,
+          "features": {
+            "pointsPerGame": 1.8333,
+            "pointsGapAdjusted": 0.7586,
+            "goalDiffPerGame": 0.6667,
+            "recentPpg": 0,
+            "remainingScheduleAdvantage": 0.042
+          },
+          "missingFeatures": [
+            "recentPpg"
+          ],
+          "probabilityDeltaPrevious": -0.0002,
+          "probabilityDelta7d": -0.0087
         },
         {
           "teamId": 402,
           "teamName": "Brentford FC",
           "shortName": "Brentford",
           "crest": "assets/teams/epl/402.png",
-          "rawScore": 0.5754,
-          "probability": 0.0716,
+          "rawScore": 0.5768,
+          "probability": 0.0711,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.6667,
@@ -4996,37 +4996,37 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0006,
-          "probabilityDelta7d": 0.0303
+          "probabilityDeltaPrevious": -0.0005,
+          "probabilityDelta7d": 0.0298
         },
         {
           "teamId": 1044,
           "teamName": "AFC Bournemouth",
           "shortName": "Bournemouth",
           "crest": "assets/teams/epl/1044.png",
-          "rawScore": 0.5165,
-          "probability": 0.0675,
+          "rawScore": 0.497,
+          "probability": 0.0657,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.75,
             "pointsGapAdjusted": 0.7241,
             "goalDiffPerGame": 0.4167,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0137
+            "remainingScheduleAdvantage": -0.0029
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.012,
-          "probabilityDelta7d": 0.0121
+          "probabilityDeltaPrevious": -0.0018,
+          "probabilityDelta7d": 0.0103
         },
         {
           "teamId": 341,
           "teamName": "Leeds United FC",
           "shortName": "Leeds United",
           "crest": "assets/teams/epl/341.png",
-          "rawScore": 0.4659,
-          "probability": 0.0642,
+          "rawScore": 0.4667,
+          "probability": 0.0637,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.6667,
@@ -5038,79 +5038,100 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0002,
-          "probabilityDelta7d": 0.0138
+          "probabilityDeltaPrevious": -0.0005,
+          "probabilityDelta7d": 0.0133
         },
         {
           "teamId": 73,
           "teamName": "Tottenham Hotspur FC",
           "shortName": "Tottenham",
           "crest": "assets/teams/epl/73.png",
-          "rawScore": 0.1236,
-          "probability": 0.0456,
+          "rawScore": 0.0903,
+          "probability": 0.0437,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.5,
             "pointsGapAdjusted": 0.6207,
             "goalDiffPerGame": 0.25,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0665
+            "remainingScheduleAdvantage": -0.0926
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0098,
-          "probabilityDelta7d": 0.0125
+          "probabilityDeltaPrevious": -0.0019,
+          "probabilityDelta7d": 0.0106
         },
         {
           "teamId": 322,
           "teamName": "Hull City AFC",
           "shortName": "Hull City",
           "crest": "assets/teams/epl/322.png",
-          "rawScore": 0.1147,
-          "probability": 0.0452,
+          "rawScore": 0.0782,
+          "probability": 0.0432,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.4167,
             "pointsGapAdjusted": 0.5862,
             "goalDiffPerGame": 0.25,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0017
+            "remainingScheduleAdvantage": -0.0317
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0091,
-          "probabilityDelta7d": 0.0108
+          "probabilityDeltaPrevious": -0.002,
+          "probabilityDelta7d": 0.0088
         },
         {
           "teamId": 62,
           "teamName": "Everton FC",
           "shortName": "Everton",
           "crest": "assets/teams/epl/62.png",
-          "rawScore": 0.0249,
-          "probability": 0.0413,
+          "rawScore": 0.0474,
+          "probability": 0.0419,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.4167,
             "pointsGapAdjusted": 0.5862,
             "goalDiffPerGame": -0.1667,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0079
+            "remainingScheduleAdvantage": 0.0099
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0013,
-          "probabilityDelta7d": -0.0057
+          "probabilityDeltaPrevious": 0.0006,
+          "probabilityDelta7d": -0.0051
+        },
+        {
+          "teamId": 67,
+          "teamName": "Newcastle United FC",
+          "shortName": "Newcastle",
+          "crest": "assets/teams/epl/67.png",
+          "rawScore": 0.0036,
+          "probability": 0.0401,
+          "confidence": 0.7311,
+          "features": {
+            "pointsPerGame": 1.3333,
+            "pointsGapAdjusted": 0.5517,
+            "goalDiffPerGame": -0.1667,
+            "recentPpg": 0,
+            "remainingScheduleAdvantage": 0.0452
+          },
+          "missingFeatures": [
+            "recentPpg"
+          ],
+          "probabilityDeltaPrevious": 0.0007,
+          "probabilityDelta7d": 0.0116
         },
         {
           "teamId": 61,
           "teamName": "Chelsea FC",
           "shortName": "Chelsea",
           "crest": "assets/teams/epl/61.png",
-          "rawScore": -0.0091,
-          "probability": 0.0399,
+          "rawScore": -0.0078,
+          "probability": 0.0396,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.3333,
@@ -5122,37 +5143,16 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0004,
-          "probabilityDelta7d": -0.0036
-        },
-        {
-          "teamId": 67,
-          "teamName": "Newcastle United FC",
-          "shortName": "Newcastle",
-          "crest": "assets/teams/epl/67.png",
-          "rawScore": -0.0215,
-          "probability": 0.0394,
-          "confidence": 0.7311,
-          "features": {
-            "pointsPerGame": 1.3333,
-            "pointsGapAdjusted": 0.5517,
-            "goalDiffPerGame": -0.1667,
-            "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0261
-          },
-          "missingFeatures": [
-            "recentPpg"
-          ],
-          "probabilityDeltaPrevious": 0.0088,
-          "probabilityDelta7d": 0.0109
+          "probabilityDeltaPrevious": -0.0003,
+          "probabilityDelta7d": -0.0039
         },
         {
           "teamId": 58,
           "teamName": "Aston Villa FC",
           "shortName": "Aston Villa",
           "crest": "assets/teams/epl/58.png",
-          "rawScore": -0.1645,
-          "probability": 0.0342,
+          "rawScore": -0.1639,
+          "probability": 0.0339,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.25,
@@ -5164,16 +5164,16 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0004,
-          "probabilityDelta7d": 0.0033
+          "probabilityDeltaPrevious": -0.0003,
+          "probabilityDelta7d": 0.003
         },
         {
           "teamId": 351,
           "teamName": "Nottingham Forest FC",
           "shortName": "Nottingham",
           "crest": "assets/teams/epl/351.png",
-          "rawScore": -0.4134,
-          "probability": 0.0266,
+          "rawScore": -0.4119,
+          "probability": 0.0265,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1,
@@ -5185,16 +5185,16 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0005,
-          "probabilityDelta7d": 0.0095
+          "probabilityDeltaPrevious": -0.0001,
+          "probabilityDelta7d": 0.0094
         },
         {
           "teamId": 1076,
           "teamName": "Coventry City FC",
           "shortName": "Coventry City",
           "crest": "assets/teams/epl/1076.png",
-          "rawScore": -0.5666,
-          "probability": 0.0229,
+          "rawScore": -0.5662,
+          "probability": 0.0227,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1,
@@ -5206,16 +5206,16 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0003,
-          "probabilityDelta7d": 0.0007
+          "probabilityDeltaPrevious": -0.0002,
+          "probabilityDelta7d": 0.0005
         },
         {
           "teamId": 349,
           "teamName": "Ipswich Town FC",
           "shortName": "Ipswich Town",
           "crest": "assets/teams/epl/349.png",
-          "rawScore": -0.5823,
-          "probability": 0.0225,
+          "rawScore": -0.5837,
+          "probability": 0.0223,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1,
@@ -5227,36 +5227,36 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0003,
-          "probabilityDelta7d": 0.004
+          "probabilityDeltaPrevious": -0.0002,
+          "probabilityDelta7d": 0.0038
         },
         {
           "teamId": 63,
           "teamName": "Fulham FC",
           "shortName": "Fulham",
           "crest": "assets/teams/epl/63.png",
-          "rawScore": -0.6328,
-          "probability": 0.0214,
+          "rawScore": -0.6213,
+          "probability": 0.0215,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 0.9167,
             "pointsGapAdjusted": 0.3793,
             "goalDiffPerGame": -0.25,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.1035
+            "remainingScheduleAdvantage": -0.0926
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0013,
-          "probabilityDelta7d": 0.0014
+          "probabilityDeltaPrevious": 0.0001,
+          "probabilityDelta7d": 0.0015
         },
         {
           "teamId": 71,
           "teamName": "Sunderland AFC",
           "shortName": "Sunderland",
           "crest": "assets/teams/epl/71.png",
-          "rawScore": -0.7899,
+          "rawScore": -0.7812,
           "probability": 0.0183,
           "confidence": 0.7311,
           "features": {
@@ -5264,12 +5264,12 @@
             "pointsGapAdjusted": 0.3103,
             "goalDiffPerGame": -0.9167,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0199
+            "remainingScheduleAdvantage": 0.026
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.001,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0017
         },
         {
@@ -5277,8 +5277,8 @@
           "teamName": "Manchester United FC",
           "shortName": "Man United",
           "crest": "assets/teams/epl/66.png",
-          "rawScore": -0.938,
-          "probability": 0.0158,
+          "rawScore": -0.9374,
+          "probability": 0.0156,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 0.6667,
@@ -5290,29 +5290,29 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0006,
-          "probabilityDelta7d": 0.0018
+          "probabilityDeltaPrevious": -0.0002,
+          "probabilityDelta7d": 0.0016
         },
         {
           "teamId": 354,
           "teamName": "Crystal Palace FC",
           "shortName": "Crystal Palace",
           "crest": "assets/teams/epl/354.png",
-          "rawScore": -1.1221,
-          "probability": 0.0131,
+          "rawScore": -1.1219,
+          "probability": 0.013,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 0.5833,
             "pointsGapAdjusted": 0.2414,
             "goalDiffPerGame": -1.3333,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0418
+            "remainingScheduleAdvantage": -0.0413
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0002,
-          "probabilityDelta7d": 0.0024
+          "probabilityDeltaPrevious": -0.0001,
+          "probabilityDelta7d": 0.0023
         }
       ],
       "topContenders": [
@@ -5321,92 +5321,92 @@
           "teamName": "Arsenal FC",
           "shortName": "Arsenal",
           "crest": "assets/teams/epl/57.png",
-          "rawScore": 1.3702,
-          "probability": 0.1585,
+          "rawScore": 1.4026,
+          "probability": 0.1624,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 2.4167,
             "pointsGapAdjusted": 1,
             "goalDiffPerGame": 0.8333,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0724
+            "remainingScheduleAdvantage": 0.0965
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0155,
-          "probabilityDelta7d": -0.0552
+          "probabilityDeltaPrevious": 0.0039,
+          "probabilityDelta7d": -0.0513
         },
         {
           "teamId": 397,
           "teamName": "Brighton & Hove Albion FC",
           "shortName": "Brighton Hove",
           "crest": "assets/teams/epl/397.png",
-          "rawScore": 0.8487,
-          "probability": 0.0941,
+          "rawScore": 0.8529,
+          "probability": 0.0937,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.8333,
             "pointsGapAdjusted": 0.7586,
             "goalDiffPerGame": 1.3333,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0662
+            "remainingScheduleAdvantage": 0.0676
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0177,
-          "probabilityDelta7d": -0.0312
-        },
-        {
-          "teamId": 64,
-          "teamName": "Liverpool FC",
-          "shortName": "Liverpool",
-          "crest": "assets/teams/epl/64.png",
-          "rawScore": 0.6833,
-          "probability": 0.0798,
-          "confidence": 0.7311,
-          "features": {
-            "pointsPerGame": 1.8333,
-            "pointsGapAdjusted": 0.7586,
-            "goalDiffPerGame": 0.6667,
-            "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0384
-          },
-          "missingFeatures": [
-            "recentPpg"
-          ],
-          "probabilityDeltaPrevious": -0.0035,
-          "probabilityDelta7d": -0.0085
+          "probabilityDeltaPrevious": -0.0004,
+          "probabilityDelta7d": -0.0316
         },
         {
           "teamId": 65,
           "teamName": "Manchester City FC",
           "shortName": "Man City",
           "crest": "assets/teams/epl/65.png",
-          "rawScore": 0.6661,
-          "probability": 0.0784,
+          "rawScore": 0.7135,
+          "probability": 0.0815,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.9167,
             "pointsGapAdjusted": 0.7931,
             "goalDiffPerGame": 0.6667,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.048
+            "remainingScheduleAdvantage": -0.0093
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0051,
-          "probabilityDelta7d": -0.0108
+          "probabilityDeltaPrevious": 0.0031,
+          "probabilityDelta7d": -0.0077
+        },
+        {
+          "teamId": 64,
+          "teamName": "Liverpool FC",
+          "shortName": "Liverpool",
+          "crest": "assets/teams/epl/64.png",
+          "rawScore": 0.6894,
+          "probability": 0.0796,
+          "confidence": 0.7311,
+          "features": {
+            "pointsPerGame": 1.8333,
+            "pointsGapAdjusted": 0.7586,
+            "goalDiffPerGame": 0.6667,
+            "recentPpg": 0,
+            "remainingScheduleAdvantage": 0.042
+          },
+          "missingFeatures": [
+            "recentPpg"
+          ],
+          "probabilityDeltaPrevious": -0.0002,
+          "probabilityDelta7d": -0.0087
         },
         {
           "teamId": 402,
           "teamName": "Brentford FC",
           "shortName": "Brentford",
           "crest": "assets/teams/epl/402.png",
-          "rawScore": 0.5754,
-          "probability": 0.0716,
+          "rawScore": 0.5768,
+          "probability": 0.0711,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.6667,
@@ -5418,37 +5418,37 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0006,
-          "probabilityDelta7d": 0.0303
+          "probabilityDeltaPrevious": -0.0005,
+          "probabilityDelta7d": 0.0298
         },
         {
           "teamId": 1044,
           "teamName": "AFC Bournemouth",
           "shortName": "Bournemouth",
           "crest": "assets/teams/epl/1044.png",
-          "rawScore": 0.5165,
-          "probability": 0.0675,
+          "rawScore": 0.497,
+          "probability": 0.0657,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.75,
             "pointsGapAdjusted": 0.7241,
             "goalDiffPerGame": 0.4167,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0137
+            "remainingScheduleAdvantage": -0.0029
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.012,
-          "probabilityDelta7d": 0.0121
+          "probabilityDeltaPrevious": -0.0018,
+          "probabilityDelta7d": 0.0103
         },
         {
           "teamId": 341,
           "teamName": "Leeds United FC",
           "shortName": "Leeds United",
           "crest": "assets/teams/epl/341.png",
-          "rawScore": 0.4659,
-          "probability": 0.0642,
+          "rawScore": 0.4667,
+          "probability": 0.0637,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.6667,
@@ -5460,39 +5460,39 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0002,
-          "probabilityDelta7d": 0.0138
+          "probabilityDeltaPrevious": -0.0005,
+          "probabilityDelta7d": 0.0133
         },
         {
           "teamId": 73,
           "teamName": "Tottenham Hotspur FC",
           "shortName": "Tottenham",
           "crest": "assets/teams/epl/73.png",
-          "rawScore": 0.1236,
-          "probability": 0.0456,
+          "rawScore": 0.0903,
+          "probability": 0.0437,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.5,
             "pointsGapAdjusted": 0.6207,
             "goalDiffPerGame": 0.25,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0665
+            "remainingScheduleAdvantage": -0.0926
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0098,
-          "probabilityDelta7d": 0.0125
+          "probabilityDeltaPrevious": -0.0019,
+          "probabilityDelta7d": 0.0106
         }
       ],
       "dataQuality": {
         "status": "ok",
         "warnings": [
-          "Odds unavailable: The Odds API soccer_epl returned 422",
-          "Match odds unavailable: The Odds API soccer_epl match odds returned 401"
+          "Match odds unavailable: The Odds API soccer_epl match odds returned 401",
+          "Odds unavailable: The Odds API soccer_epl returned 422"
         ],
-        "standingsUpdatedAt": "2026-11-29T21:45:57.519Z",
-        "matchesUpdatedAt": "2026-11-29T21:45:57.519Z"
+        "standingsUpdatedAt": "2026-11-30T11:35:18.030Z",
+        "matchesUpdatedAt": "2026-11-30T11:35:18.030Z"
       }
     },
     {
@@ -5568,34 +5568,34 @@
           "form": null
         },
         {
-          "teamId": 92,
-          "teamName": "Real Sociedad de Fútbol",
-          "shortName": "Real Sociedad",
-          "crest": "assets/teams/laliga/92.png",
-          "position": 5,
-          "playedGames": 14,
-          "won": 7,
-          "draw": 1,
-          "lost": 6,
-          "goalsFor": 24,
-          "goalsAgainst": 25,
-          "goalDifference": -1,
-          "points": 22,
-          "form": null
-        },
-        {
           "teamId": 559,
           "teamName": "Sevilla FC",
           "shortName": "Sevilla FC",
           "crest": "assets/teams/laliga/559.png",
-          "position": 6,
+          "position": 5,
           "playedGames": 14,
           "won": 6,
           "draw": 4,
           "lost": 4,
-          "goalsFor": 20,
-          "goalsAgainst": 21,
-          "goalDifference": -1,
+          "goalsFor": 22,
+          "goalsAgainst": 22,
+          "goalDifference": 0,
+          "points": 22,
+          "form": null
+        },
+        {
+          "teamId": 92,
+          "teamName": "Real Sociedad de Fútbol",
+          "shortName": "Real Sociedad",
+          "crest": "assets/teams/laliga/92.png",
+          "position": 6,
+          "playedGames": 14,
+          "won": 7,
+          "draw": 1,
+          "lost": 6,
+          "goalsFor": 25,
+          "goalsAgainst": 27,
+          "goalDifference": -2,
           "points": 22,
           "form": null
         },
@@ -7472,14 +7472,14 @@
         {
           "id": 564764,
           "utcDate": "2026-11-29T20:00:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "matchday": 14,
           "homeTeamId": 92,
           "homeTeamName": "Real Sociedad de Fútbol",
           "awayTeamId": 559,
           "awayTeamName": "Sevilla FC",
-          "homeScore": 1,
-          "awayScore": 3
+          "homeScore": 2,
+          "awayScore": 4
         },
         {
           "id": 564763,
@@ -10392,8 +10392,8 @@
           "teamName": "FC Barcelona",
           "shortName": "Barça",
           "crest": "assets/teams/laliga/81.png",
-          "rawScore": 2.7805,
-          "probability": 0.3532,
+          "rawScore": 2.7914,
+          "probability": 0.3529,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 2.7857,
@@ -10405,15 +10405,15 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0205,
-          "probabilityDelta7d": -0.0032
+          "probabilityDeltaPrevious": -0.0003,
+          "probabilityDelta7d": -0.0033
         },
         {
           "teamId": 86,
           "teamName": "Real Madrid CF",
           "shortName": "Real Madrid",
           "crest": "assets/teams/laliga/86.png",
-          "rawScore": 1.8613,
+          "rawScore": 1.8721,
           "probability": 0.1408,
           "confidence": 0.7479,
           "features": {
@@ -10426,15 +10426,15 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0139,
-          "probabilityDelta7d": -0.0491
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": -0.0489
         },
         {
           "teamId": 78,
           "teamName": "Club Atlético de Madrid",
           "shortName": "Atleti",
           "crest": "assets/teams/laliga/78.png",
-          "rawScore": 1.8251,
+          "rawScore": 1.8359,
           "probability": 0.1358,
           "confidence": 0.7479,
           "features": {
@@ -10447,15 +10447,15 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0155,
-          "probabilityDelta7d": 0.004
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.0027
         },
         {
           "teamId": 90,
           "teamName": "Real Betis Balompié",
           "shortName": "Real Betis",
           "crest": "assets/teams/laliga/90.png",
-          "rawScore": 0.9122,
+          "rawScore": 0.923,
           "probability": 0.0545,
           "confidence": 0.7479,
           "features": {
@@ -10468,58 +10468,58 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0001,
-          "probabilityDelta7d": -0.0119
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": -0.0117
         },
         {
           "teamId": 559,
           "teamName": "Sevilla FC",
           "shortName": "Sevilla FC",
           "crest": "assets/teams/laliga/559.png",
-          "rawScore": 0.4876,
-          "probability": 0.0357,
+          "rawScore": 0.53,
+          "probability": 0.0368,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.5714,
             "pointsGapAdjusted": 0.5641,
-            "goalDiffPerGame": -0.0714,
+            "goalDiffPerGame": 0,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0834
+            "remainingScheduleAdvantage": 0.0951
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.01,
-          "probabilityDelta7d": 0.009
+          "probabilityDeltaPrevious": 0.0011,
+          "probabilityDelta7d": 0.0101
         },
         {
           "teamId": 92,
           "teamName": "Real Sociedad de Fútbol",
           "shortName": "Real Sociedad",
           "crest": "assets/teams/laliga/92.png",
-          "rawScore": 0.3957,
-          "probability": 0.0325,
+          "rawScore": 0.3909,
+          "probability": 0.032,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.5714,
             "pointsGapAdjusted": 0.5641,
-            "goalDiffPerGame": -0.0714,
+            "goalDiffPerGame": -0.1429,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.025
+            "remainingScheduleAdvantage": -0.0178
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0018,
-          "probabilityDelta7d": -0.0028
+          "probabilityDeltaPrevious": -0.0005,
+          "probabilityDelta7d": -0.0032
         },
         {
           "teamId": 77,
           "teamName": "Athletic Club",
           "shortName": "Athletic",
           "crest": "assets/teams/laliga/77.png",
-          "rawScore": 0.333,
-          "probability": 0.0306,
+          "rawScore": 0.3439,
+          "probability": 0.0305,
           "confidence": 0.7395,
           "features": {
             "pointsPerGame": 1.4615,
@@ -10531,7 +10531,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.003,
+          "probabilityDeltaPrevious": -0.0001,
           "probabilityDelta7d": 0.0077
         },
         {
@@ -10539,7 +10539,7 @@
           "teamName": "Deportivo Alavés",
           "shortName": "Alavés",
           "crest": "assets/teams/laliga/263.png",
-          "rawScore": 0.2392,
+          "rawScore": 0.25,
           "probability": 0.0278,
           "confidence": 0.7479,
           "features": {
@@ -10552,15 +10552,15 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0034,
-          "probabilityDelta7d": 0.0089
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.009
         },
         {
           "teamId": 94,
           "teamName": "Villarreal CF",
           "shortName": "Villarreal",
           "crest": "assets/teams/laliga/94.png",
-          "rawScore": 0.1567,
+          "rawScore": 0.1675,
           "probability": 0.0256,
           "confidence": 0.7479,
           "features": {
@@ -10573,7 +10573,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0079,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0073
         },
         {
@@ -10581,8 +10581,8 @@
           "teamName": "Real Racing Club de Santander",
           "shortName": "Santander",
           "crest": "assets/teams/laliga/5335.png",
-          "rawScore": 0.0069,
-          "probability": 0.0221,
+          "rawScore": 0.0178,
+          "probability": 0.022,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.4286,
@@ -10594,15 +10594,15 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0025,
-          "probabilityDelta7d": 0.0063
+          "probabilityDeltaPrevious": -0.0001,
+          "probabilityDelta7d": 0.0062
         },
         {
           "teamId": 80,
           "teamName": "RCD Espanyol de Barcelona",
           "shortName": "Espanyol",
           "crest": "assets/teams/laliga/80.png",
-          "rawScore": -0.0943,
+          "rawScore": -0.0835,
           "probability": 0.0199,
           "confidence": 0.7395,
           "features": {
@@ -10615,16 +10615,16 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0031,
-          "probabilityDelta7d": 0.0027
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.0028
         },
         {
           "teamId": 87,
           "teamName": "Rayo Vallecano de Madrid",
           "shortName": "Rayo Vallecano",
           "crest": "assets/teams/laliga/87.png",
-          "rawScore": -0.1872,
-          "probability": 0.0182,
+          "rawScore": -0.1764,
+          "probability": 0.0181,
           "confidence": 0.7395,
           "features": {
             "pointsPerGame": 1.1538,
@@ -10636,15 +10636,15 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0031,
-          "probabilityDelta7d": 0.0065
+          "probabilityDeltaPrevious": -0.0001,
+          "probabilityDelta7d": 0.0064
         },
         {
           "teamId": 560,
           "teamName": "RC Deportivo La Coruña",
           "shortName": "Deportivo",
           "crest": "assets/teams/laliga/560.png",
-          "rawScore": -0.2585,
+          "rawScore": -0.2477,
           "probability": 0.0169,
           "confidence": 0.7479,
           "features": {
@@ -10657,16 +10657,16 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0011,
-          "probabilityDelta7d": 0.0006
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.0007
         },
         {
           "teamId": 79,
           "teamName": "CA Osasuna",
           "shortName": "Osasuna",
           "crest": "assets/teams/laliga/79.png",
-          "rawScore": -0.3356,
-          "probability": 0.0157,
+          "rawScore": -0.3248,
+          "probability": 0.0156,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.1429,
@@ -10678,7 +10678,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0029,
+          "probabilityDeltaPrevious": -0.0001,
           "probabilityDelta7d": 0.0024
         },
         {
@@ -10686,7 +10686,7 @@
           "teamName": "RC Celta de Vigo",
           "shortName": "Celta",
           "crest": "assets/teams/laliga/558.png",
-          "rawScore": -0.4185,
+          "rawScore": -0.4076,
           "probability": 0.0144,
           "confidence": 0.7479,
           "features": {
@@ -10699,7 +10699,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0015,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0012
         },
         {
@@ -10707,7 +10707,7 @@
           "teamName": "Valencia CF",
           "shortName": "Valencia",
           "crest": "assets/teams/laliga/95.png",
-          "rawScore": -0.4972,
+          "rawScore": -0.4864,
           "probability": 0.0133,
           "confidence": 0.7479,
           "features": {
@@ -10720,7 +10720,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0033,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0028
         },
         {
@@ -10728,7 +10728,7 @@
           "teamName": "Levante UD",
           "shortName": "Levante",
           "crest": "assets/teams/laliga/88.png",
-          "rawScore": -0.5286,
+          "rawScore": -0.5178,
           "probability": 0.0129,
           "confidence": 0.7479,
           "features": {
@@ -10741,15 +10741,15 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0027,
-          "probabilityDelta7d": 0.0016
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.0017
         },
         {
           "teamId": 285,
           "teamName": "Elche CF",
           "shortName": "Elche",
           "crest": "assets/teams/laliga/285.png",
-          "rawScore": -0.5631,
+          "rawScore": -0.5522,
           "probability": 0.0125,
           "confidence": 0.7479,
           "features": {
@@ -10762,15 +10762,15 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0028,
-          "probabilityDelta7d": 0.0025
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.0026
         },
         {
           "teamId": 82,
           "teamName": "Getafe CF",
           "shortName": "Getafe",
           "crest": "assets/teams/laliga/82.png",
-          "rawScore": -0.6171,
+          "rawScore": -0.6063,
           "probability": 0.0118,
           "confidence": 0.7395,
           "features": {
@@ -10783,15 +10783,15 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0026,
-          "probabilityDelta7d": 0.0022
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.0021
         },
         {
           "teamId": 84,
           "teamName": "Málaga CF",
           "shortName": "Málaga",
           "crest": "assets/teams/laliga/84.png",
-          "rawScore": -1.321,
+          "rawScore": -1.3102,
           "probability": 0.0058,
           "confidence": 0.7479,
           "features": {
@@ -10804,7 +10804,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0017,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0013
         }
       ],
@@ -10814,8 +10814,8 @@
           "teamName": "FC Barcelona",
           "shortName": "Barça",
           "crest": "assets/teams/laliga/81.png",
-          "rawScore": 2.7805,
-          "probability": 0.3532,
+          "rawScore": 2.7914,
+          "probability": 0.3529,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 2.7857,
@@ -10827,15 +10827,15 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0205,
-          "probabilityDelta7d": -0.0032
+          "probabilityDeltaPrevious": -0.0003,
+          "probabilityDelta7d": -0.0033
         },
         {
           "teamId": 86,
           "teamName": "Real Madrid CF",
           "shortName": "Real Madrid",
           "crest": "assets/teams/laliga/86.png",
-          "rawScore": 1.8613,
+          "rawScore": 1.8721,
           "probability": 0.1408,
           "confidence": 0.7479,
           "features": {
@@ -10848,15 +10848,15 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0139,
-          "probabilityDelta7d": -0.0491
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": -0.0489
         },
         {
           "teamId": 78,
           "teamName": "Club Atlético de Madrid",
           "shortName": "Atleti",
           "crest": "assets/teams/laliga/78.png",
-          "rawScore": 1.8251,
+          "rawScore": 1.8359,
           "probability": 0.1358,
           "confidence": 0.7479,
           "features": {
@@ -10869,15 +10869,15 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0155,
-          "probabilityDelta7d": 0.004
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.0027
         },
         {
           "teamId": 90,
           "teamName": "Real Betis Balompié",
           "shortName": "Real Betis",
           "crest": "assets/teams/laliga/90.png",
-          "rawScore": 0.9122,
+          "rawScore": 0.923,
           "probability": 0.0545,
           "confidence": 0.7479,
           "features": {
@@ -10890,58 +10890,58 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0001,
-          "probabilityDelta7d": -0.0119
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": -0.0117
         },
         {
           "teamId": 559,
           "teamName": "Sevilla FC",
           "shortName": "Sevilla FC",
           "crest": "assets/teams/laliga/559.png",
-          "rawScore": 0.4876,
-          "probability": 0.0357,
+          "rawScore": 0.53,
+          "probability": 0.0368,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.5714,
             "pointsGapAdjusted": 0.5641,
-            "goalDiffPerGame": -0.0714,
+            "goalDiffPerGame": 0,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0834
+            "remainingScheduleAdvantage": 0.0951
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.01,
-          "probabilityDelta7d": 0.009
+          "probabilityDeltaPrevious": 0.0011,
+          "probabilityDelta7d": 0.0101
         },
         {
           "teamId": 92,
           "teamName": "Real Sociedad de Fútbol",
           "shortName": "Real Sociedad",
           "crest": "assets/teams/laliga/92.png",
-          "rawScore": 0.3957,
-          "probability": 0.0325,
+          "rawScore": 0.3909,
+          "probability": 0.032,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.5714,
             "pointsGapAdjusted": 0.5641,
-            "goalDiffPerGame": -0.0714,
+            "goalDiffPerGame": -0.1429,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.025
+            "remainingScheduleAdvantage": -0.0178
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0018,
-          "probabilityDelta7d": -0.0028
+          "probabilityDeltaPrevious": -0.0005,
+          "probabilityDelta7d": -0.0032
         },
         {
           "teamId": 77,
           "teamName": "Athletic Club",
           "shortName": "Athletic",
           "crest": "assets/teams/laliga/77.png",
-          "rawScore": 0.333,
-          "probability": 0.0306,
+          "rawScore": 0.3439,
+          "probability": 0.0305,
           "confidence": 0.7395,
           "features": {
             "pointsPerGame": 1.4615,
@@ -10953,7 +10953,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.003,
+          "probabilityDeltaPrevious": -0.0001,
           "probabilityDelta7d": 0.0077
         },
         {
@@ -10961,7 +10961,7 @@
           "teamName": "Deportivo Alavés",
           "shortName": "Alavés",
           "crest": "assets/teams/laliga/263.png",
-          "rawScore": 0.2392,
+          "rawScore": 0.25,
           "probability": 0.0278,
           "confidence": 0.7479,
           "features": {
@@ -10974,18 +10974,18 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0034,
-          "probabilityDelta7d": 0.0089
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.009
         }
       ],
       "dataQuality": {
         "status": "ok",
         "warnings": [
-          "Odds unavailable: The Odds API soccer_spain_la_liga returned 422",
-          "Match odds unavailable: The Odds API soccer_spain_la_liga match odds returned 401"
+          "Match odds unavailable: The Odds API soccer_spain_la_liga match odds returned 401",
+          "Odds unavailable: The Odds API soccer_spain_la_liga returned 422"
         ],
-        "standingsUpdatedAt": "2026-11-29T21:45:57.519Z",
-        "matchesUpdatedAt": "2026-11-29T21:45:57.519Z"
+        "standingsUpdatedAt": "2026-11-30T11:35:18.030Z",
+        "matchesUpdatedAt": "2026-11-30T11:35:18.030Z"
       }
     },
     {
@@ -12441,38 +12441,38 @@
         {
           "id": 565873,
           "utcDate": "2026-11-29T14:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 11,
           "homeTeamId": 17,
           "homeTeamName": "SC Freiburg",
           "awayTeamId": 721,
           "awayTeamName": "RB Leipzig",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 2,
+          "awayScore": 2
         },
         {
           "id": 565871,
           "utcDate": "2026-11-29T16:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 11,
           "homeTeamId": 2,
           "homeTeamName": "TSG 1899 Hoffenheim",
           "awayTeamId": 16,
           "awayTeamName": "FC Augsburg",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 0,
+          "awayScore": 4
         },
         {
           "id": 565872,
           "utcDate": "2026-11-29T18:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 11,
           "homeTeamId": 4,
           "homeTeamName": "Borussia Dortmund",
           "awayTeamId": 3,
           "awayTeamName": "Bayer 04 Leverkusen",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 1,
+          "awayScore": 2
         },
         {
           "id": 565882,
@@ -14965,8 +14965,8 @@
           "teamName": "FC Bayern München",
           "shortName": "Bayern",
           "crest": "assets/teams/bundesliga/5.png",
-          "rawScore": 1.1881,
-          "probability": 0.1276,
+          "rawScore": 1.176,
+          "probability": 0.1252,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 2.0909,
@@ -14978,100 +14978,100 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0103,
-          "probabilityDelta7d": -0.0038
+          "probabilityDeltaPrevious": -0.0024,
+          "probabilityDelta7d": -0.0062
         },
         {
           "teamId": 4,
           "teamName": "Borussia Dortmund",
           "shortName": "Dortmund",
           "crest": "assets/teams/bundesliga/4.png",
-          "rawScore": 1.0537,
-          "probability": 0.1116,
+          "rawScore": 1.0749,
+          "probability": 0.1131,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 2.1818,
             "pointsGapAdjusted": 1,
             "goalDiffPerGame": 0.8182,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0013
+            "remainingScheduleAdvantage": 0.0281
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0328,
-          "probabilityDelta7d": -0.0139
+          "probabilityDeltaPrevious": 0.0015,
+          "probabilityDelta7d": -0.0124
         },
         {
           "teamId": 721,
           "teamName": "RB Leipzig",
           "shortName": "RB Leipzig",
           "crest": "assets/teams/bundesliga/721.png",
-          "rawScore": 1.023,
-          "probability": 0.1082,
+          "rawScore": 1.047,
+          "probability": 0.11,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 2,
             "pointsGapAdjusted": 0.9167,
             "goalDiffPerGame": 1.6364,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0051
+            "remainingScheduleAdvantage": 0.036
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.009,
-          "probabilityDelta7d": -0.004
+          "probabilityDeltaPrevious": 0.0018,
+          "probabilityDelta7d": -0.0022
         },
         {
           "teamId": 17,
           "teamName": "SC Freiburg",
           "shortName": "Freiburg",
           "crest": "assets/teams/bundesliga/17.png",
-          "rawScore": 1.0096,
-          "probability": 0.1068,
+          "rawScore": 1.0288,
+          "probability": 0.108,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 2.0909,
             "pointsGapAdjusted": 0.9583,
             "goalDiffPerGame": 1,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0126
+            "remainingScheduleAdvantage": 0.04
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0096,
-          "probabilityDelta7d": -0.0005
+          "probabilityDeltaPrevious": 0.0012,
+          "probabilityDelta7d": 0.0007
         },
         {
           "teamId": 3,
           "teamName": "Bayer 04 Leverkusen",
           "shortName": "Leverkusen",
           "crest": "assets/teams/bundesliga/3.png",
-          "rawScore": 0.8876,
-          "probability": 0.0945,
+          "rawScore": 0.9116,
+          "probability": 0.0961,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 2,
             "pointsGapAdjusted": 0.9167,
             "goalDiffPerGame": 0.7273,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.024
+            "remainingScheduleAdvantage": 0.0597
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0146,
-          "probabilityDelta7d": 0.0174
+          "probabilityDeltaPrevious": 0.0016,
+          "probabilityDelta7d": 0.019
         },
         {
           "teamId": 12,
           "teamName": "SV Werder Bremen",
           "shortName": "Bremen",
           "crest": "assets/teams/bundesliga/12.png",
-          "rawScore": 0.5982,
-          "probability": 0.0708,
+          "rawScore": 0.5904,
+          "probability": 0.0697,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 1.7273,
@@ -15083,37 +15083,37 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0007,
-          "probabilityDelta7d": -0.0023
+          "probabilityDeltaPrevious": -0.0011,
+          "probabilityDelta7d": -0.0034
         },
         {
           "teamId": 16,
           "teamName": "FC Augsburg",
           "shortName": "Augsburg",
           "crest": "assets/teams/bundesliga/16.png",
-          "rawScore": 0.2682,
-          "probability": 0.0509,
+          "rawScore": 0.2471,
+          "probability": 0.0494,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 1.3636,
             "pointsGapAdjusted": 0.625,
             "goalDiffPerGame": 0.5455,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0467
+            "remainingScheduleAdvantage": 0.036
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0156,
-          "probabilityDelta7d": 0.01
+          "probabilityDeltaPrevious": -0.0015,
+          "probabilityDelta7d": 0.0085
         },
         {
           "teamId": 19,
           "teamName": "Eintracht Frankfurt",
           "shortName": "Frankfurt",
           "crest": "assets/teams/bundesliga/19.png",
-          "rawScore": 0.1625,
-          "probability": 0.0458,
+          "rawScore": 0.1582,
+          "probability": 0.0452,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 1.4545,
@@ -15125,16 +15125,16 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.002,
-          "probabilityDelta7d": 0.0001
+          "probabilityDeltaPrevious": -0.0006,
+          "probabilityDelta7d": -0.0005
         },
         {
           "teamId": 10,
           "teamName": "VfB Stuttgart",
           "shortName": "Stuttgart",
           "crest": "assets/teams/bundesliga/10.png",
-          "rawScore": 0.0242,
-          "probability": 0.0399,
+          "rawScore": 0.025,
+          "probability": 0.0396,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 1.2727,
@@ -15146,16 +15146,16 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0034,
-          "probabilityDelta7d": -0.001
+          "probabilityDeltaPrevious": -0.0003,
+          "probabilityDelta7d": -0.0013
         },
         {
           "teamId": 29,
           "teamName": "SC Paderborn 07",
           "shortName": "SC Paderborn",
           "crest": "assets/teams/bundesliga/29.png",
-          "rawScore": -0.0677,
-          "probability": 0.0364,
+          "rawScore": -0.066,
+          "probability": 0.0362,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 1.1818,
@@ -15167,16 +15167,16 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0033,
-          "probabilityDelta7d": 0.0078
+          "probabilityDeltaPrevious": -0.0002,
+          "probabilityDelta7d": 0.0076
         },
         {
           "teamId": 1,
           "teamName": "1. FC Köln",
           "shortName": "1. FC Köln",
           "crest": "assets/teams/bundesliga/1.png",
-          "rawScore": -0.1248,
-          "probability": 0.0343,
+          "rawScore": -0.1085,
+          "probability": 0.0346,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 1.1818,
@@ -15188,37 +15188,16 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0045,
-          "probabilityDelta7d": 0.0061
-        },
-        {
-          "teamId": 719,
-          "teamName": "SV 07 Elversberg",
-          "shortName": "Elversberg",
-          "crest": "assets/teams/bundesliga/719.png",
-          "rawScore": -0.1512,
-          "probability": 0.0334,
-          "confidence": 0.7335,
-          "features": {
-            "pointsPerGame": 1.1818,
-            "pointsGapAdjusted": 0.5417,
-            "goalDiffPerGame": -0.6364,
-            "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0083
-          },
-          "missingFeatures": [
-            "recentPpg"
-          ],
-          "probabilityDeltaPrevious": 0.0032,
-          "probabilityDelta7d": -0.0073
+          "probabilityDeltaPrevious": 0.0003,
+          "probabilityDelta7d": 0.0064
         },
         {
           "teamId": 15,
           "teamName": "1. FSV Mainz 05",
           "shortName": "Mainz",
           "crest": "assets/teams/bundesliga/15.png",
-          "rawScore": -0.163,
-          "probability": 0.033,
+          "rawScore": -0.1485,
+          "probability": 0.0333,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 1.1818,
@@ -15230,16 +15209,37 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0048,
-          "probabilityDelta7d": 0.004
+          "probabilityDeltaPrevious": 0.0003,
+          "probabilityDelta7d": 0.0043
+        },
+        {
+          "teamId": 719,
+          "teamName": "SV 07 Elversberg",
+          "shortName": "Elversberg",
+          "crest": "assets/teams/bundesliga/719.png",
+          "rawScore": -0.1546,
+          "probability": 0.0331,
+          "confidence": 0.7335,
+          "features": {
+            "pointsPerGame": 1.1818,
+            "pointsGapAdjusted": 0.5417,
+            "goalDiffPerGame": -0.6364,
+            "recentPpg": 0,
+            "remainingScheduleAdvantage": 0.0083
+          },
+          "missingFeatures": [
+            "recentPpg"
+          ],
+          "probabilityDeltaPrevious": -0.0003,
+          "probabilityDelta7d": -0.0076
         },
         {
           "teamId": 7,
           "teamName": "Hamburger SV",
           "shortName": "HSV",
           "crest": "assets/teams/bundesliga/7.png",
-          "rawScore": -0.2603,
-          "probability": 0.03,
+          "rawScore": -0.2638,
+          "probability": 0.0297,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 1.1818,
@@ -15251,58 +15251,37 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0026,
-          "probabilityDelta7d": 0.0011
+          "probabilityDeltaPrevious": -0.0003,
+          "probabilityDelta7d": 0.0008
         },
         {
           "teamId": 2,
           "teamName": "TSG 1899 Hoffenheim",
           "shortName": "Hoffenheim",
           "crest": "assets/teams/bundesliga/2.png",
-          "rawScore": -0.284,
-          "probability": 0.0293,
+          "rawScore": -0.2779,
+          "probability": 0.0292,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 1.0909,
             "pointsGapAdjusted": 0.5,
             "goalDiffPerGame": -0.5455,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.048
+            "remainingScheduleAdvantage": -0.0509
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0002,
-          "probabilityDelta7d": -0.006
-        },
-        {
-          "teamId": 28,
-          "teamName": "1. FC Union Berlin",
-          "shortName": "Union Berlin",
-          "crest": "assets/teams/bundesliga/28.png",
-          "rawScore": -0.8422,
-          "probability": 0.0168,
-          "confidence": 0.7335,
-          "features": {
-            "pointsPerGame": 0.6364,
-            "pointsGapAdjusted": 0.2917,
-            "goalDiffPerGame": -1.7273,
-            "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0281
-          },
-          "missingFeatures": [
-            "recentPpg"
-          ],
-          "probabilityDeltaPrevious": 0.0029,
-          "probabilityDelta7d": -0.0021
+          "probabilityDeltaPrevious": -0.0001,
+          "probabilityDelta7d": -0.0061
         },
         {
           "teamId": 6,
           "teamName": "FC Schalke 04",
           "shortName": "Schalke",
           "crest": "assets/teams/bundesliga/6.png",
-          "rawScore": -0.847,
-          "probability": 0.0167,
+          "rawScore": -0.835,
+          "probability": 0.0168,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 0.6364,
@@ -15314,15 +15293,36 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0033,
-          "probabilityDelta7d": -0.005
+          "probabilityDeltaPrevious": 0.0001,
+          "probabilityDelta7d": -0.0049
+        },
+        {
+          "teamId": 28,
+          "teamName": "1. FC Union Berlin",
+          "shortName": "Union Berlin",
+          "crest": "assets/teams/bundesliga/28.png",
+          "rawScore": -0.8499,
+          "probability": 0.0165,
+          "confidence": 0.7335,
+          "features": {
+            "pointsPerGame": 0.6364,
+            "pointsGapAdjusted": 0.2917,
+            "goalDiffPerGame": -1.7273,
+            "recentPpg": 0,
+            "remainingScheduleAdvantage": 0.0281
+          },
+          "missingFeatures": [
+            "recentPpg"
+          ],
+          "probabilityDeltaPrevious": -0.0003,
+          "probabilityDelta7d": -0.0024
         },
         {
           "teamId": 18,
           "teamName": "Borussia Mönchengladbach",
           "shortName": "M'gladbach",
           "crest": "assets/teams/bundesliga/18.png",
-          "rawScore": -1.0077,
+          "rawScore": -1.0017,
           "probability": 0.0142,
           "confidence": 0.7335,
           "features": {
@@ -15335,7 +15335,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0027,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0004
         }
       ],
@@ -15345,8 +15345,8 @@
           "teamName": "FC Bayern München",
           "shortName": "Bayern",
           "crest": "assets/teams/bundesliga/5.png",
-          "rawScore": 1.1881,
-          "probability": 0.1276,
+          "rawScore": 1.176,
+          "probability": 0.1252,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 2.0909,
@@ -15358,100 +15358,100 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0103,
-          "probabilityDelta7d": -0.0038
+          "probabilityDeltaPrevious": -0.0024,
+          "probabilityDelta7d": -0.0062
         },
         {
           "teamId": 4,
           "teamName": "Borussia Dortmund",
           "shortName": "Dortmund",
           "crest": "assets/teams/bundesliga/4.png",
-          "rawScore": 1.0537,
-          "probability": 0.1116,
+          "rawScore": 1.0749,
+          "probability": 0.1131,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 2.1818,
             "pointsGapAdjusted": 1,
             "goalDiffPerGame": 0.8182,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0013
+            "remainingScheduleAdvantage": 0.0281
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0328,
-          "probabilityDelta7d": -0.0139
+          "probabilityDeltaPrevious": 0.0015,
+          "probabilityDelta7d": -0.0124
         },
         {
           "teamId": 721,
           "teamName": "RB Leipzig",
           "shortName": "RB Leipzig",
           "crest": "assets/teams/bundesliga/721.png",
-          "rawScore": 1.023,
-          "probability": 0.1082,
+          "rawScore": 1.047,
+          "probability": 0.11,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 2,
             "pointsGapAdjusted": 0.9167,
             "goalDiffPerGame": 1.6364,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0051
+            "remainingScheduleAdvantage": 0.036
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.009,
-          "probabilityDelta7d": -0.004
+          "probabilityDeltaPrevious": 0.0018,
+          "probabilityDelta7d": -0.0022
         },
         {
           "teamId": 17,
           "teamName": "SC Freiburg",
           "shortName": "Freiburg",
           "crest": "assets/teams/bundesliga/17.png",
-          "rawScore": 1.0096,
-          "probability": 0.1068,
+          "rawScore": 1.0288,
+          "probability": 0.108,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 2.0909,
             "pointsGapAdjusted": 0.9583,
             "goalDiffPerGame": 1,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0126
+            "remainingScheduleAdvantage": 0.04
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0096,
-          "probabilityDelta7d": -0.0005
+          "probabilityDeltaPrevious": 0.0012,
+          "probabilityDelta7d": 0.0007
         },
         {
           "teamId": 3,
           "teamName": "Bayer 04 Leverkusen",
           "shortName": "Leverkusen",
           "crest": "assets/teams/bundesliga/3.png",
-          "rawScore": 0.8876,
-          "probability": 0.0945,
+          "rawScore": 0.9116,
+          "probability": 0.0961,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 2,
             "pointsGapAdjusted": 0.9167,
             "goalDiffPerGame": 0.7273,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.024
+            "remainingScheduleAdvantage": 0.0597
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0146,
-          "probabilityDelta7d": 0.0174
+          "probabilityDeltaPrevious": 0.0016,
+          "probabilityDelta7d": 0.019
         },
         {
           "teamId": 12,
           "teamName": "SV Werder Bremen",
           "shortName": "Bremen",
           "crest": "assets/teams/bundesliga/12.png",
-          "rawScore": 0.5982,
-          "probability": 0.0708,
+          "rawScore": 0.5904,
+          "probability": 0.0697,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 1.7273,
@@ -15463,37 +15463,37 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0007,
-          "probabilityDelta7d": -0.0023
+          "probabilityDeltaPrevious": -0.0011,
+          "probabilityDelta7d": -0.0034
         },
         {
           "teamId": 16,
           "teamName": "FC Augsburg",
           "shortName": "Augsburg",
           "crest": "assets/teams/bundesliga/16.png",
-          "rawScore": 0.2682,
-          "probability": 0.0509,
+          "rawScore": 0.2471,
+          "probability": 0.0494,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 1.3636,
             "pointsGapAdjusted": 0.625,
             "goalDiffPerGame": 0.5455,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0467
+            "remainingScheduleAdvantage": 0.036
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0156,
-          "probabilityDelta7d": 0.01
+          "probabilityDeltaPrevious": -0.0015,
+          "probabilityDelta7d": 0.0085
         },
         {
           "teamId": 19,
           "teamName": "Eintracht Frankfurt",
           "shortName": "Frankfurt",
           "crest": "assets/teams/bundesliga/19.png",
-          "rawScore": 0.1625,
-          "probability": 0.0458,
+          "rawScore": 0.1582,
+          "probability": 0.0452,
           "confidence": 0.7335,
           "features": {
             "pointsPerGame": 1.4545,
@@ -15505,18 +15505,18 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.002,
-          "probabilityDelta7d": 0.0001
+          "probabilityDeltaPrevious": -0.0006,
+          "probabilityDelta7d": -0.0005
         }
       ],
       "dataQuality": {
         "status": "ok",
         "warnings": [
-          "Odds unavailable: The Odds API soccer_germany_bundesliga returned 422",
-          "Match odds unavailable: The Odds API soccer_germany_bundesliga match odds returned 401"
+          "Match odds unavailable: The Odds API soccer_germany_bundesliga match odds returned 401",
+          "Odds unavailable: The Odds API soccer_germany_bundesliga returned 422"
         ],
-        "standingsUpdatedAt": "2026-11-29T21:45:57.519Z",
-        "matchesUpdatedAt": "2026-11-29T21:45:57.519Z"
+        "standingsUpdatedAt": "2026-11-30T11:35:18.030Z",
+        "matchesUpdatedAt": "2026-11-30T11:35:18.030Z"
       }
     },
     {
@@ -20429,8 +20429,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0051,
-          "probabilityDelta7d": -0.0004
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": -0.0015
         },
         {
           "teamId": 110,
@@ -20450,8 +20450,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0045,
-          "probabilityDelta7d": -0.0019
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": -0.0029
         },
         {
           "teamId": 108,
@@ -20471,8 +20471,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0042,
-          "probabilityDelta7d": -0.0095
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.0035
         },
         {
           "teamId": 98,
@@ -20492,8 +20492,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.003,
-          "probabilityDelta7d": -0.0046
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": -0.0059
         },
         {
           "teamId": 7397,
@@ -20513,8 +20513,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0075,
-          "probabilityDelta7d": 0.0056
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.0052
         },
         {
           "teamId": 470,
@@ -20534,8 +20534,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0004,
-          "probabilityDelta7d": 0.0046
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.004
         },
         {
           "teamId": 109,
@@ -20555,8 +20555,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0044,
-          "probabilityDelta7d": -0.005
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": -0.0057
         },
         {
           "teamId": 113,
@@ -20576,8 +20576,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0023,
-          "probabilityDelta7d": -0.0021
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": -0.003
         },
         {
           "teamId": 103,
@@ -20597,8 +20597,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0005,
-          "probabilityDelta7d": -0.0011
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": -0.0014
         },
         {
           "teamId": 104,
@@ -20618,8 +20618,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0003,
-          "probabilityDelta7d": 0.0007
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.0001
         },
         {
           "teamId": 107,
@@ -20639,8 +20639,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0005,
-          "probabilityDelta7d": -0.0019
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": -0.0025
         },
         {
           "teamId": 102,
@@ -20661,7 +20661,7 @@
             "recentPpg"
           ],
           "probabilityDeltaPrevious": 0,
-          "probabilityDelta7d": 0.0038
+          "probabilityDelta7d": 0.0001
         },
         {
           "teamId": 586,
@@ -20681,8 +20681,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0006,
-          "probabilityDelta7d": 0.0005
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.0003
         },
         {
           "teamId": 5890,
@@ -20702,8 +20702,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0004,
-          "probabilityDelta7d": 0.0011
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.0008
         },
         {
           "teamId": 5911,
@@ -20723,7 +20723,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0001,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0039
         },
         {
@@ -20744,8 +20744,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0013,
-          "probabilityDelta7d": 0.0021
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.0017
         },
         {
           "teamId": 115,
@@ -20765,8 +20765,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0038,
-          "probabilityDelta7d": 0.0042
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.0041
         },
         {
           "teamId": 99,
@@ -20786,8 +20786,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0006,
-          "probabilityDelta7d": -0.0021
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": -0.0024
         },
         {
           "teamId": 112,
@@ -20807,8 +20807,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0005,
-          "probabilityDelta7d": 0.0003
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0
         },
         {
           "teamId": 454,
@@ -20828,8 +20828,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0005,
-          "probabilityDelta7d": 0.0021
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.0019
         }
       ],
       "topContenders": [
@@ -20851,8 +20851,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0051,
-          "probabilityDelta7d": -0.0004
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": -0.0015
         },
         {
           "teamId": 110,
@@ -20872,8 +20872,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0045,
-          "probabilityDelta7d": -0.0019
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": -0.0029
         },
         {
           "teamId": 108,
@@ -20893,8 +20893,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0042,
-          "probabilityDelta7d": -0.0095
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.0035
         },
         {
           "teamId": 98,
@@ -20914,8 +20914,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.003,
-          "probabilityDelta7d": -0.0046
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": -0.0059
         },
         {
           "teamId": 7397,
@@ -20935,8 +20935,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0075,
-          "probabilityDelta7d": 0.0056
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.0052
         },
         {
           "teamId": 470,
@@ -20956,8 +20956,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0004,
-          "probabilityDelta7d": 0.0046
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": 0.004
         },
         {
           "teamId": 109,
@@ -20977,8 +20977,8 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0044,
-          "probabilityDelta7d": -0.005
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": -0.0057
         },
         {
           "teamId": 113,
@@ -20998,18 +20998,18 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0023,
-          "probabilityDelta7d": -0.0021
+          "probabilityDeltaPrevious": 0,
+          "probabilityDelta7d": -0.003
         }
       ],
       "dataQuality": {
         "status": "ok",
         "warnings": [
-          "Odds unavailable: The Odds API soccer_italy_serie_a returned 422",
-          "Match odds unavailable: The Odds API soccer_italy_serie_a match odds returned 401"
+          "Match odds unavailable: The Odds API soccer_italy_serie_a match odds returned 401",
+          "Odds unavailable: The Odds API soccer_italy_serie_a returned 422"
         ],
-        "standingsUpdatedAt": "2026-11-29T21:45:57.519Z",
-        "matchesUpdatedAt": "2026-11-29T21:45:57.519Z"
+        "standingsUpdatedAt": "2026-11-30T11:35:18.030Z",
+        "matchesUpdatedAt": "2026-11-30T11:35:18.030Z"
       }
     },
     {
@@ -21085,27 +21085,11 @@
           "form": null
         },
         {
-          "teamId": 523,
-          "teamName": "Olympique Lyonnais",
-          "shortName": "Olympique Lyon",
-          "crest": "assets/teams/ligue1/523.png",
-          "position": 5,
-          "playedGames": 12,
-          "won": 6,
-          "draw": 3,
-          "lost": 3,
-          "goalsFor": 18,
-          "goalsAgainst": 11,
-          "goalDifference": 7,
-          "points": 21,
-          "form": null
-        },
-        {
           "teamId": 521,
           "teamName": "Lille OSC",
           "shortName": "Lille",
           "crest": "assets/teams/ligue1/521.png",
-          "position": 6,
+          "position": 5,
           "playedGames": 12,
           "won": 6,
           "draw": 3,
@@ -21121,7 +21105,7 @@
           "teamName": "OGC Nice",
           "shortName": "Nice",
           "crest": "assets/teams/ligue1/522.png",
-          "position": 7,
+          "position": 6,
           "playedGames": 12,
           "won": 6,
           "draw": 2,
@@ -21133,19 +21117,35 @@
           "form": null
         },
         {
+          "teamId": 523,
+          "teamName": "Olympique Lyonnais",
+          "shortName": "Olympique Lyon",
+          "crest": "assets/teams/ligue1/523.png",
+          "position": 7,
+          "playedGames": 12,
+          "won": 6,
+          "draw": 2,
+          "lost": 4,
+          "goalsFor": 17,
+          "goalsAgainst": 12,
+          "goalDifference": 5,
+          "points": 20,
+          "form": null
+        },
+        {
           "teamId": 548,
           "teamName": "AS Monaco FC",
           "shortName": "Monaco",
           "crest": "assets/teams/ligue1/548.png",
           "position": 8,
           "playedGames": 12,
-          "won": 4,
-          "draw": 6,
+          "won": 5,
+          "draw": 5,
           "lost": 2,
-          "goalsFor": 16,
-          "goalsAgainst": 14,
-          "goalDifference": 2,
-          "points": 18,
+          "goalsFor": 17,
+          "goalsAgainst": 13,
+          "goalDifference": 4,
+          "points": 20,
           "form": null
         },
         {
@@ -21216,7 +21216,7 @@
           "teamId": 535,
           "teamName": "Le Mans FC",
           "shortName": "Le Mans",
-          "crest": "assets/teams/ligue1/535.svg",
+          "crest": "assets/teams/ligue1/535.png",
           "position": 13,
           "playedGames": 12,
           "won": 3,
@@ -22597,14 +22597,14 @@
         {
           "id": 559615,
           "utcDate": "2026-11-29T19:45:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "matchday": 12,
           "homeTeamId": 523,
           "homeTeamName": "Olympique Lyonnais",
           "awayTeamId": 548,
           "awayTeamName": "AS Monaco FC",
-          "homeScore": 2,
-          "awayScore": 2
+          "homeScore": 1,
+          "awayScore": 3
         },
         {
           "id": 559609,
@@ -24989,378 +24989,378 @@
           "teamName": "Paris Saint-Germain FC",
           "shortName": "PSG",
           "crest": "assets/teams/ligue1/524.png",
-          "rawScore": 1.4332,
-          "probability": 0.1932,
+          "rawScore": 1.4896,
+          "probability": 0.2034,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 2.4167,
             "pointsGapAdjusted": 1,
             "goalDiffPerGame": 1.25,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0745
+            "remainingScheduleAdvantage": 0.0753
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.013,
-          "probabilityDelta7d": 0.0468
+          "probabilityDeltaPrevious": 0.0102,
+          "probabilityDelta7d": 0.0298
         },
         {
           "teamId": 1045,
           "teamName": "Paris FC",
           "shortName": "Paris FC",
           "crest": "assets/teams/ligue1/1045.png",
-          "rawScore": 0.7358,
-          "probability": 0.0962,
+          "rawScore": 0.7574,
+          "probability": 0.0978,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.9167,
             "pointsGapAdjusted": 0.7931,
             "goalDiffPerGame": 0.8333,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0253
+            "remainingScheduleAdvantage": 0.0261
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0032,
-          "probabilityDelta7d": -0.012
-        },
-        {
-          "teamId": 523,
-          "teamName": "Olympique Lyonnais",
-          "shortName": "Olympique Lyon",
-          "crest": "assets/teams/ligue1/523.png",
-          "rawScore": 0.5008,
-          "probability": 0.0761,
-          "confidence": 0.7311,
-          "features": {
-            "pointsPerGame": 1.75,
-            "pointsGapAdjusted": 0.7241,
-            "goalDiffPerGame": 0.5833,
-            "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0411
-          },
-          "missingFeatures": [
-            "recentPpg"
-          ],
-          "probabilityDeltaPrevious": -0.003,
-          "probabilityDelta7d": -0.0032
+          "probabilityDeltaPrevious": 0.0016,
+          "probabilityDelta7d": -0.022
         },
         {
           "teamId": 512,
           "teamName": "Stade Brestois 29",
           "shortName": "Brest",
           "crest": "assets/teams/ligue1/512.png",
-          "rawScore": 0.5004,
-          "probability": 0.076,
+          "rawScore": 0.5036,
+          "probability": 0.0759,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.75,
             "pointsGapAdjusted": 0.7241,
             "goalDiffPerGame": 0.6667,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0139
+            "remainingScheduleAdvantage": 0.0072
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0012,
-          "probabilityDelta7d": 0.0128
+          "probabilityDeltaPrevious": -0.0001,
+          "probabilityDelta7d": 0.0118
         },
         {
           "teamId": 516,
           "teamName": "Olympique de Marseille",
           "shortName": "Marseille",
           "crest": "assets/teams/ligue1/516.png",
-          "rawScore": 0.4776,
-          "probability": 0.0743,
+          "rawScore": 0.4923,
+          "probability": 0.075,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.75,
             "pointsGapAdjusted": 0.7241,
             "goalDiffPerGame": 0.75,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0429
+            "remainingScheduleAdvantage": -0.0383
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0136,
-          "probabilityDelta7d": -0.0135
+          "probabilityDeltaPrevious": 0.0007,
+          "probabilityDelta7d": 0.0114
         },
         {
           "teamId": 521,
           "teamName": "Lille OSC",
           "shortName": "Lille",
           "crest": "assets/teams/ligue1/521.png",
-          "rawScore": 0.4398,
-          "probability": 0.0716,
+          "rawScore": 0.4392,
+          "probability": 0.0711,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.75,
             "pointsGapAdjusted": 0.7241,
             "goalDiffPerGame": 0.4167,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0139
+            "remainingScheduleAdvantage": 0.0147
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0014,
-          "probabilityDelta7d": -0.0123
+          "probabilityDeltaPrevious": -0.0005,
+          "probabilityDelta7d": -0.0183
         },
         {
-          "teamId": 522,
-          "teamName": "OGC Nice",
-          "shortName": "Nice",
-          "crest": "assets/teams/ligue1/522.png",
-          "rawScore": 0.3695,
-          "probability": 0.0667,
+          "teamId": 523,
+          "teamName": "Olympique Lyonnais",
+          "shortName": "Olympique Lyon",
+          "crest": "assets/teams/ligue1/523.png",
+          "rawScore": 0.366,
+          "probability": 0.0661,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.6667,
             "pointsGapAdjusted": 0.6897,
             "goalDiffPerGame": 0.4167,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0442
+            "remainingScheduleAdvantage": 0.045
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0011,
-          "probabilityDelta7d": 0.0098
+          "probabilityDeltaPrevious": -0.01,
+          "probabilityDelta7d": -0.0172
+        },
+        {
+          "teamId": 522,
+          "teamName": "OGC Nice",
+          "shortName": "Nice",
+          "crest": "assets/teams/ligue1/522.png",
+          "rawScore": 0.3602,
+          "probability": 0.0657,
+          "confidence": 0.7311,
+          "features": {
+            "pointsPerGame": 1.6667,
+            "pointsGapAdjusted": 0.6897,
+            "goalDiffPerGame": 0.4167,
+            "recentPpg": 0,
+            "remainingScheduleAdvantage": 0.0375
+          },
+          "missingFeatures": [
+            "recentPpg"
+          ],
+          "probabilityDeltaPrevious": -0.001,
+          "probabilityDelta7d": 0.0091
         },
         {
           "teamId": 548,
           "teamName": "AS Monaco FC",
           "shortName": "Monaco",
           "crest": "assets/teams/ligue1/548.png",
-          "rawScore": 0.0982,
-          "probability": 0.0509,
+          "rawScore": 0.3368,
+          "probability": 0.0642,
           "confidence": 0.7311,
           "features": {
-            "pointsPerGame": 1.5,
-            "pointsGapAdjusted": 0.6207,
-            "goalDiffPerGame": 0.1667,
+            "pointsPerGame": 1.6667,
+            "pointsGapAdjusted": 0.6897,
+            "goalDiffPerGame": 0.3333,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0121
+            "remainingScheduleAdvantage": 0.0375
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0005,
-          "probabilityDelta7d": -0.0043
+          "probabilityDeltaPrevious": 0.0133,
+          "probabilityDelta7d": 0.01
         },
         {
           "teamId": 546,
           "teamName": "Racing Club de Lens",
           "shortName": "RC Lens",
           "crest": "assets/teams/ligue1/546.png",
-          "rawScore": 0.0412,
-          "probability": 0.048,
+          "rawScore": 0.028,
+          "probability": 0.0472,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.4167,
             "pointsGapAdjusted": 0.5862,
             "goalDiffPerGame": 0.4167,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0202
+            "remainingScheduleAdvantage": -0.0194
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0005,
-          "probabilityDelta7d": 0.0052
-        },
-        {
-          "teamId": 529,
-          "teamName": "Stade Rennais FC 1901",
-          "shortName": "Stade Rennais",
-          "crest": "assets/teams/ligue1/529.png",
-          "rawScore": -0.0227,
-          "probability": 0.0451,
-          "confidence": 0.7311,
-          "features": {
-            "pointsPerGame": 1.4167,
-            "pointsGapAdjusted": 0.5862,
-            "goalDiffPerGame": -0.0833,
-            "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0556
-          },
-          "missingFeatures": [
-            "recentPpg"
-          ],
-          "probabilityDeltaPrevious": -0.005,
-          "probabilityDelta7d": -0.0105
+          "probabilityDeltaPrevious": -0.0008,
+          "probabilityDelta7d": 0.0075
         },
         {
           "teamId": 511,
           "teamName": "Toulouse FC",
           "shortName": "Toulouse",
           "crest": "assets/teams/ligue1/511.png",
-          "rawScore": -0.0251,
-          "probability": 0.045,
+          "rawScore": -0.0479,
+          "probability": 0.0437,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.4167,
             "pointsGapAdjusted": 0.5862,
             "goalDiffPerGame": 0.1667,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0278
+            "remainingScheduleAdvantage": -0.0269
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0102,
-          "probabilityDelta7d": 0.0044
+          "probabilityDeltaPrevious": -0.0013,
+          "probabilityDelta7d": 0.0062
+        },
+        {
+          "teamId": 529,
+          "teamName": "Stade Rennais FC 1901",
+          "shortName": "Stade Rennais",
+          "crest": "assets/teams/ligue1/529.png",
+          "rawScore": -0.0604,
+          "probability": 0.0432,
+          "confidence": 0.7311,
+          "features": {
+            "pointsPerGame": 1.4167,
+            "pointsGapAdjusted": 0.5862,
+            "goalDiffPerGame": -0.0833,
+            "recentPpg": 0,
+            "remainingScheduleAdvantage": 0.0488
+          },
+          "missingFeatures": [
+            "recentPpg"
+          ],
+          "probabilityDeltaPrevious": -0.0019,
+          "probabilityDelta7d": -0.0114
         },
         {
           "teamId": 525,
           "teamName": "FC Lorient",
           "shortName": "Lorient",
           "crest": "assets/teams/ligue1/525.png",
-          "rawScore": -0.1703,
-          "probability": 0.0389,
+          "rawScore": -0.2029,
+          "probability": 0.0374,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.3333,
             "pointsGapAdjusted": 0.5517,
             "goalDiffPerGame": -0.0833,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0164
+            "remainingScheduleAdvantage": -0.0118
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0004,
-          "probabilityDelta7d": -0.0086
+          "probabilityDeltaPrevious": -0.0015,
+          "probabilityDelta7d": -0.0084
         },
         {
           "teamId": 535,
           "teamName": "Le Mans FC",
           "shortName": "Le Mans",
-          "crest": "assets/teams/ligue1/535.svg",
-          "rawScore": -0.3859,
-          "probability": 0.0313,
+          "crest": "assets/teams/ligue1/535.png",
+          "rawScore": -0.4371,
+          "probability": 0.0296,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.1667,
             "pointsGapAdjusted": 0.4828,
             "goalDiffPerGame": -0.4167,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0518
+            "remainingScheduleAdvantage": 0.0564
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0008,
-          "probabilityDelta7d": 0.0101
+          "probabilityDeltaPrevious": -0.0017,
+          "probabilityDelta7d": 0.0042
         },
         {
           "teamId": 576,
           "teamName": "RC Strasbourg Alsace",
           "shortName": "Strasbourg",
           "crest": "assets/teams/ligue1/576.png",
-          "rawScore": -0.4788,
-          "probability": 0.0286,
+          "rawScore": -0.527,
+          "probability": 0.0271,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.0833,
             "pointsGapAdjusted": 0.4483,
             "goalDiffPerGame": -0.25,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0013
+            "remainingScheduleAdvantage": 0.0034
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0009,
-          "probabilityDelta7d": 0.0007
+          "probabilityDeltaPrevious": -0.0015,
+          "probabilityDelta7d": 0.0035
         },
         {
           "teamId": 531,
           "teamName": "ES Troyes AC",
           "shortName": "Troyes",
           "crest": "assets/teams/ligue1/531.png",
-          "rawScore": -0.8555,
-          "probability": 0.0196,
+          "rawScore": -0.9413,
+          "probability": 0.0179,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 0.9167,
             "pointsGapAdjusted": 0.3793,
             "goalDiffPerGame": -0.9167,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0391
+            "remainingScheduleAdvantage": -0.0421
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0009,
-          "probabilityDelta7d": -0.0076
+          "probabilityDeltaPrevious": -0.0017,
+          "probabilityDelta7d": -0.0055
         },
         {
           "teamId": 519,
           "teamName": "AJ Auxerre",
           "shortName": "Auxerre",
           "crest": "assets/teams/ligue1/519.png",
-          "rawScore": -0.9131,
-          "probability": 0.0185,
+          "rawScore": -1.0026,
+          "probability": 0.0168,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 0.9167,
             "pointsGapAdjusted": 0.3793,
             "goalDiffPerGame": -1.0833,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0619
+            "remainingScheduleAdvantage": -0.061
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0009,
-          "probabilityDelta7d": -0.0068
+          "probabilityDeltaPrevious": -0.0017,
+          "probabilityDelta7d": -0.005
         },
         {
           "teamId": 532,
           "teamName": "Angers SCO",
           "shortName": "Angers SCO",
           "crest": "assets/teams/ligue1/532.png",
-          "rawScore": -1.2735,
-          "probability": 0.0129,
+          "rawScore": -1.3908,
+          "probability": 0.0114,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 0.6667,
             "pointsGapAdjusted": 0.2759,
             "goalDiffPerGame": -1.4167,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0619
+            "remainingScheduleAdvantage": -0.0686
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0006,
-          "probabilityDelta7d": -0.0067
+          "probabilityDeltaPrevious": -0.0015,
+          "probabilityDelta7d": -0.0042
         },
         {
           "teamId": 533,
           "teamName": "Le Havre AC",
           "shortName": "Le Havre",
           "crest": "assets/teams/ligue1/533.png",
-          "rawScore": -1.8498,
-          "probability": 0.0072,
+          "rawScore": -1.9801,
+          "probability": 0.0063,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 0.1667,
             "pointsGapAdjusted": 0.069,
             "goalDiffPerGame": -1.4167,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0846
+            "remainingScheduleAdvantage": -0.0838
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0006,
-          "probabilityDelta7d": -0.0042
+          "probabilityDeltaPrevious": -0.0009,
+          "probabilityDelta7d": -0.0018
         }
       ],
       "topContenders": [
@@ -25369,178 +25369,178 @@
           "teamName": "Paris Saint-Germain FC",
           "shortName": "PSG",
           "crest": "assets/teams/ligue1/524.png",
-          "rawScore": 1.4332,
-          "probability": 0.1932,
+          "rawScore": 1.4896,
+          "probability": 0.2034,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 2.4167,
             "pointsGapAdjusted": 1,
             "goalDiffPerGame": 1.25,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0745
+            "remainingScheduleAdvantage": 0.0753
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.013,
-          "probabilityDelta7d": 0.0468
+          "probabilityDeltaPrevious": 0.0102,
+          "probabilityDelta7d": 0.0298
         },
         {
           "teamId": 1045,
           "teamName": "Paris FC",
           "shortName": "Paris FC",
           "crest": "assets/teams/ligue1/1045.png",
-          "rawScore": 0.7358,
-          "probability": 0.0962,
+          "rawScore": 0.7574,
+          "probability": 0.0978,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.9167,
             "pointsGapAdjusted": 0.7931,
             "goalDiffPerGame": 0.8333,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0253
+            "remainingScheduleAdvantage": 0.0261
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0032,
-          "probabilityDelta7d": -0.012
-        },
-        {
-          "teamId": 523,
-          "teamName": "Olympique Lyonnais",
-          "shortName": "Olympique Lyon",
-          "crest": "assets/teams/ligue1/523.png",
-          "rawScore": 0.5008,
-          "probability": 0.0761,
-          "confidence": 0.7311,
-          "features": {
-            "pointsPerGame": 1.75,
-            "pointsGapAdjusted": 0.7241,
-            "goalDiffPerGame": 0.5833,
-            "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0411
-          },
-          "missingFeatures": [
-            "recentPpg"
-          ],
-          "probabilityDeltaPrevious": -0.003,
-          "probabilityDelta7d": -0.0032
+          "probabilityDeltaPrevious": 0.0016,
+          "probabilityDelta7d": -0.022
         },
         {
           "teamId": 512,
           "teamName": "Stade Brestois 29",
           "shortName": "Brest",
           "crest": "assets/teams/ligue1/512.png",
-          "rawScore": 0.5004,
-          "probability": 0.076,
+          "rawScore": 0.5036,
+          "probability": 0.0759,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.75,
             "pointsGapAdjusted": 0.7241,
             "goalDiffPerGame": 0.6667,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0139
+            "remainingScheduleAdvantage": 0.0072
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0012,
-          "probabilityDelta7d": 0.0128
+          "probabilityDeltaPrevious": -0.0001,
+          "probabilityDelta7d": 0.0118
         },
         {
           "teamId": 516,
           "teamName": "Olympique de Marseille",
           "shortName": "Marseille",
           "crest": "assets/teams/ligue1/516.png",
-          "rawScore": 0.4776,
-          "probability": 0.0743,
+          "rawScore": 0.4923,
+          "probability": 0.075,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.75,
             "pointsGapAdjusted": 0.7241,
             "goalDiffPerGame": 0.75,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0429
+            "remainingScheduleAdvantage": -0.0383
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0136,
-          "probabilityDelta7d": -0.0135
+          "probabilityDeltaPrevious": 0.0007,
+          "probabilityDelta7d": 0.0114
         },
         {
           "teamId": 521,
           "teamName": "Lille OSC",
           "shortName": "Lille",
           "crest": "assets/teams/ligue1/521.png",
-          "rawScore": 0.4398,
-          "probability": 0.0716,
+          "rawScore": 0.4392,
+          "probability": 0.0711,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.75,
             "pointsGapAdjusted": 0.7241,
             "goalDiffPerGame": 0.4167,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0139
+            "remainingScheduleAdvantage": 0.0147
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0014,
-          "probabilityDelta7d": -0.0123
+          "probabilityDeltaPrevious": -0.0005,
+          "probabilityDelta7d": -0.0183
         },
         {
-          "teamId": 522,
-          "teamName": "OGC Nice",
-          "shortName": "Nice",
-          "crest": "assets/teams/ligue1/522.png",
-          "rawScore": 0.3695,
-          "probability": 0.0667,
+          "teamId": 523,
+          "teamName": "Olympique Lyonnais",
+          "shortName": "Olympique Lyon",
+          "crest": "assets/teams/ligue1/523.png",
+          "rawScore": 0.366,
+          "probability": 0.0661,
           "confidence": 0.7311,
           "features": {
             "pointsPerGame": 1.6667,
             "pointsGapAdjusted": 0.6897,
             "goalDiffPerGame": 0.4167,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0442
+            "remainingScheduleAdvantage": 0.045
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0011,
-          "probabilityDelta7d": 0.0098
+          "probabilityDeltaPrevious": -0.01,
+          "probabilityDelta7d": -0.0172
+        },
+        {
+          "teamId": 522,
+          "teamName": "OGC Nice",
+          "shortName": "Nice",
+          "crest": "assets/teams/ligue1/522.png",
+          "rawScore": 0.3602,
+          "probability": 0.0657,
+          "confidence": 0.7311,
+          "features": {
+            "pointsPerGame": 1.6667,
+            "pointsGapAdjusted": 0.6897,
+            "goalDiffPerGame": 0.4167,
+            "recentPpg": 0,
+            "remainingScheduleAdvantage": 0.0375
+          },
+          "missingFeatures": [
+            "recentPpg"
+          ],
+          "probabilityDeltaPrevious": -0.001,
+          "probabilityDelta7d": 0.0091
         },
         {
           "teamId": 548,
           "teamName": "AS Monaco FC",
           "shortName": "Monaco",
           "crest": "assets/teams/ligue1/548.png",
-          "rawScore": 0.0982,
-          "probability": 0.0509,
+          "rawScore": 0.3368,
+          "probability": 0.0642,
           "confidence": 0.7311,
           "features": {
-            "pointsPerGame": 1.5,
-            "pointsGapAdjusted": 0.6207,
-            "goalDiffPerGame": 0.1667,
+            "pointsPerGame": 1.6667,
+            "pointsGapAdjusted": 0.6897,
+            "goalDiffPerGame": 0.3333,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0121
+            "remainingScheduleAdvantage": 0.0375
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0005,
-          "probabilityDelta7d": -0.0043
+          "probabilityDeltaPrevious": 0.0133,
+          "probabilityDelta7d": 0.01
         }
       ],
       "dataQuality": {
         "status": "ok",
         "warnings": [
-          "Odds unavailable: The Odds API soccer_france_ligue_one returned 422",
-          "Match odds unavailable: The Odds API soccer_france_ligue_one match odds returned 401"
+          "Match odds unavailable: The Odds API soccer_france_ligue_one match odds returned 401",
+          "Odds unavailable: The Odds API soccer_france_ligue_one returned 422"
         ],
-        "standingsUpdatedAt": "2026-11-29T21:45:57.519Z",
-        "matchesUpdatedAt": "2026-11-29T21:45:57.519Z"
+        "standingsUpdatedAt": "2026-11-30T11:35:18.030Z",
+        "matchesUpdatedAt": "2026-11-30T11:35:18.030Z"
       }
     }
   ]
