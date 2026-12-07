@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:53:06.154Z",
+  "generatedAt": "2026-12-07T11:33:28.986Z",
   "modelVersion": "rule-softmax-v0.1.0",
   "leagues": [
     {
@@ -1895,122 +1895,122 @@
         {
           "id": 560676,
           "utcDate": "2026-12-05T12:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 14,
           "homeTeamId": 61,
           "homeTeamName": "Chelsea FC",
           "awayTeamId": 64,
           "awayTeamName": "Liverpool FC",
-          "homeScore": null,
-          "awayScore": null
-        },
-        {
-          "id": 560673,
-          "utcDate": "2026-12-05T15:00:00Z",
-          "status": "TIMED",
-          "matchday": 14,
-          "homeTeamId": 66,
-          "homeTeamName": "Manchester United FC",
-          "awayTeamId": 1076,
-          "awayTeamName": "Coventry City FC",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 3,
+          "awayScore": 0
         },
         {
           "id": 560674,
           "utcDate": "2026-12-05T15:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 14,
           "homeTeamId": 341,
           "homeTeamName": "Leeds United FC",
           "awayTeamId": 349,
           "awayTeamName": "Ipswich Town FC",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 2,
+          "awayScore": 1
         },
         {
           "id": 560678,
           "utcDate": "2026-12-05T15:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 14,
           "homeTeamId": 1044,
           "homeTeamName": "AFC Bournemouth",
           "awayTeamId": 322,
           "awayTeamName": "Hull City AFC",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 0,
+          "awayScore": 2
         },
         {
           "id": 560679,
           "utcDate": "2026-12-05T15:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 14,
           "homeTeamId": 58,
           "homeTeamName": "Aston Villa FC",
           "awayTeamId": 354,
           "awayTeamName": "Crystal Palace FC",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 3,
+          "awayScore": 3
+        },
+        {
+          "id": 560673,
+          "utcDate": "2026-12-05T16:35:00Z",
+          "status": "FINISHED",
+          "matchday": 14,
+          "homeTeamId": 66,
+          "homeTeamName": "Manchester United FC",
+          "awayTeamId": 1076,
+          "awayTeamName": "Coventry City FC",
+          "homeScore": 3,
+          "awayScore": 1
         },
         {
           "id": 560680,
           "utcDate": "2026-12-05T17:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 14,
           "homeTeamId": 351,
           "homeTeamName": "Nottingham Forest FC",
           "awayTeamId": 397,
           "awayTeamName": "Brighton & Hove Albion FC",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 0,
+          "awayScore": 0
         },
         {
           "id": 560677,
           "utcDate": "2026-12-05T20:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 14,
           "homeTeamId": 402,
           "homeTeamName": "Brentford FC",
           "awayTeamId": 65,
           "awayTeamName": "Manchester City FC",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 1,
+          "awayScore": 1
         },
         {
           "id": 560675,
           "utcDate": "2026-12-06T14:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 14,
           "homeTeamId": 67,
           "homeTeamName": "Newcastle United FC",
           "awayTeamId": 71,
           "awayTeamName": "Sunderland AFC",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 0,
+          "awayScore": 1
         },
         {
           "id": 560681,
           "utcDate": "2026-12-06T14:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 14,
           "homeTeamId": 62,
           "homeTeamName": "Everton FC",
           "awayTeamId": 63,
           "awayTeamName": "Fulham FC",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 2,
+          "awayScore": 2
         },
         {
           "id": 560672,
           "utcDate": "2026-12-06T16:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 14,
           "homeTeamId": 73,
           "homeTeamName": "Tottenham Hotspur FC",
           "awayTeamId": 57,
           "awayTeamName": "Arsenal FC",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 1,
+          "awayScore": 1
         },
         {
           "id": 560686,
@@ -4899,343 +4899,343 @@
           "teamName": "Arsenal FC",
           "shortName": "Arsenal",
           "crest": "assets/teams/epl/57.png",
-          "rawScore": 1.247,
-          "probability": 0.149,
+          "rawScore": 1.2532,
+          "probability": 0.1498,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 2.2143,
             "pointsGapAdjusted": 1,
             "goalDiffPerGame": 0.7143,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.1129
+            "remainingScheduleAdvantage": 0.1208
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0056,
-          "probabilityDelta7d": -0.0095
+          "probabilityDeltaPrevious": 0.0008,
+          "probabilityDelta7d": -0.0087
         },
         {
           "teamId": 65,
           "teamName": "Manchester City FC",
           "shortName": "Man City",
           "crest": "assets/teams/epl/65.png",
-          "rawScore": 0.8061,
-          "probability": 0.0959,
+          "rawScore": 0.8128,
+          "probability": 0.0964,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.9286,
             "pointsGapAdjusted": 0.871,
             "goalDiffPerGame": 0.7143,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0014
+            "remainingScheduleAdvantage": 0.0077
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0008,
-          "probabilityDelta7d": 0.0175
+          "probabilityDeltaPrevious": 0.0005,
+          "probabilityDelta7d": 0.018
         },
         {
           "teamId": 397,
           "teamName": "Brighton & Hove Albion FC",
           "shortName": "Brighton Hove",
           "crest": "assets/teams/epl/397.png",
-          "rawScore": 0.7362,
-          "probability": 0.0894,
+          "rawScore": 0.7254,
+          "probability": 0.0884,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.7143,
             "pointsGapAdjusted": 0.7742,
             "goalDiffPerGame": 1.1429,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0871
+            "remainingScheduleAdvantage": 0.0762
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0017,
-          "probabilityDelta7d": -0.0047
+          "probabilityDeltaPrevious": -0.001,
+          "probabilityDelta7d": -0.0057
         },
         {
           "teamId": 64,
           "teamName": "Liverpool FC",
           "shortName": "Liverpool",
           "crest": "assets/teams/epl/64.png",
-          "rawScore": 0.5651,
-          "probability": 0.0754,
+          "rawScore": 0.5717,
+          "probability": 0.0758,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.7857,
             "pointsGapAdjusted": 0.8065,
             "goalDiffPerGame": 0.4286,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0014
+            "remainingScheduleAdvantage": 0.0077
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0002,
-          "probabilityDelta7d": -0.0044
+          "probabilityDeltaPrevious": 0.0004,
+          "probabilityDelta7d": -0.004
         },
         {
           "teamId": 402,
           "teamName": "Brentford FC",
           "shortName": "Brentford",
           "crest": "assets/teams/epl/402.png",
-          "rawScore": 0.4927,
-          "probability": 0.0701,
+          "rawScore": 0.5153,
+          "probability": 0.0716,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.5714,
             "pointsGapAdjusted": 0.7097,
             "goalDiffPerGame": 0.9286,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0643
+            "remainingScheduleAdvantage": 0.0911
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.001,
-          "probabilityDelta7d": -0.0015
+          "probabilityDeltaPrevious": 0.0015,
+          "probabilityDelta7d": 0
         },
         {
           "teamId": 341,
           "teamName": "Leeds United FC",
           "shortName": "Leeds United",
           "crest": "assets/teams/epl/341.png",
-          "rawScore": 0.4382,
-          "probability": 0.0664,
+          "rawScore": 0.4196,
+          "probability": 0.0651,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.6429,
             "pointsGapAdjusted": 0.7419,
             "goalDiffPerGame": 0.5,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0271
+            "remainingScheduleAdvantage": 0.0077
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0016,
-          "probabilityDelta7d": 0.0022
-        },
-        {
-          "teamId": 1044,
-          "teamName": "AFC Bournemouth",
-          "shortName": "Bournemouth",
-          "crest": "assets/teams/epl/1044.png",
-          "rawScore": 0.2644,
-          "probability": 0.0558,
-          "confidence": 0.7479,
-          "features": {
-            "pointsPerGame": 1.5714,
-            "pointsGapAdjusted": 0.7097,
-            "goalDiffPerGame": 0.2143,
-            "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0071
-          },
-          "missingFeatures": [
-            "recentPpg"
-          ],
-          "probabilityDeltaPrevious": 0.0003,
-          "probabilityDelta7d": -0.0117
+          "probabilityDeltaPrevious": -0.0013,
+          "probabilityDelta7d": 0.0009
         },
         {
           "teamId": 61,
           "teamName": "Chelsea FC",
           "shortName": "Chelsea",
           "crest": "assets/teams/epl/61.png",
-          "rawScore": 0.2569,
-          "probability": 0.0554,
+          "rawScore": 0.2714,
+          "probability": 0.0561,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.5714,
             "pointsGapAdjusted": 0.7097,
             "goalDiffPerGame": 0.2143,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0014
+            "remainingScheduleAdvantage": 0.0167
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0003,
-          "probabilityDelta7d": 0.0155
+          "probabilityDeltaPrevious": 0.0007,
+          "probabilityDelta7d": 0.0162
+        },
+        {
+          "teamId": 1044,
+          "teamName": "AFC Bournemouth",
+          "shortName": "Bournemouth",
+          "crest": "assets/teams/epl/1044.png",
+          "rawScore": 0.2688,
+          "probability": 0.056,
+          "confidence": 0.7479,
+          "features": {
+            "pointsPerGame": 1.5714,
+            "pointsGapAdjusted": 0.7097,
+            "goalDiffPerGame": 0.2143,
+            "recentPpg": 0,
+            "remainingScheduleAdvantage": 0.0137
+          },
+          "missingFeatures": [
+            "recentPpg"
+          ],
+          "probabilityDeltaPrevious": 0.0002,
+          "probabilityDelta7d": -0.0115
         },
         {
           "teamId": 322,
           "teamName": "Hull City AFC",
           "shortName": "Hull City",
           "crest": "assets/teams/epl/322.png",
-          "rawScore": 0.1746,
-          "probability": 0.051,
+          "rawScore": 0.1797,
+          "probability": 0.0512,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.5,
             "pointsGapAdjusted": 0.6774,
             "goalDiffPerGame": 0.3571,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0386
+            "remainingScheduleAdvantage": -0.031
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0004,
-          "probabilityDelta7d": 0.0058
+          "probabilityDeltaPrevious": 0.0002,
+          "probabilityDelta7d": 0.006
         },
         {
           "teamId": 73,
           "teamName": "Tottenham Hotspur FC",
           "shortName": "Tottenham",
           "crest": "assets/teams/epl/73.png",
-          "rawScore": -0.0015,
-          "probability": 0.0428,
+          "rawScore": 0.0248,
+          "probability": 0.0439,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.4286,
             "pointsGapAdjusted": 0.6452,
             "goalDiffPerGame": 0.2143,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.1014
+            "remainingScheduleAdvantage": -0.0696
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0004,
-          "probabilityDelta7d": -0.0028
+          "probabilityDeltaPrevious": 0.0011,
+          "probabilityDelta7d": -0.0017
         },
         {
           "teamId": 67,
           "teamName": "Newcastle United FC",
           "shortName": "Newcastle",
           "crest": "assets/teams/epl/67.png",
-          "rawScore": -0.0743,
-          "probability": 0.0398,
+          "rawScore": -0.0935,
+          "probability": 0.039,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.3571,
             "pointsGapAdjusted": 0.6129,
             "goalDiffPerGame": -0.1429,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0129
+            "remainingScheduleAdvantage": -0.0071
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0041,
-          "probabilityDelta7d": 0.0004
+          "probabilityDeltaPrevious": -0.0008,
+          "probabilityDelta7d": -0.0004
         },
         {
           "teamId": 58,
           "teamName": "Aston Villa FC",
           "shortName": "Aston Villa",
           "crest": "assets/teams/epl/58.png",
-          "rawScore": -0.0895,
-          "probability": 0.0392,
+          "rawScore": -0.12,
+          "probability": 0.0379,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.3571,
             "pointsGapAdjusted": 0.6129,
             "goalDiffPerGame": -0.1429,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0043
+            "remainingScheduleAdvantage": -0.0369
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0012,
-          "probabilityDelta7d": 0.005
+          "probabilityDeltaPrevious": -0.0013,
+          "probabilityDelta7d": 0.0037
         },
         {
           "teamId": 62,
           "teamName": "Everton FC",
           "shortName": "Everton",
           "crest": "assets/teams/epl/62.png",
-          "rawScore": -0.1897,
-          "probability": 0.0354,
+          "rawScore": -0.2069,
+          "probability": 0.0348,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.2857,
             "pointsGapAdjusted": 0.5806,
             "goalDiffPerGame": -0.2143,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0014
+            "remainingScheduleAdvantage": -0.019
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0005,
-          "probabilityDelta7d": -0.0059
+          "probabilityDeltaPrevious": -0.0006,
+          "probabilityDelta7d": -0.0065
         },
         {
           "teamId": 351,
           "teamName": "Nottingham Forest FC",
           "shortName": "Nottingham",
           "crest": "assets/teams/epl/351.png",
-          "rawScore": -0.5348,
-          "probability": 0.0251,
+          "rawScore": -0.5214,
+          "probability": 0.0254,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1,
             "pointsGapAdjusted": 0.4516,
             "goalDiffPerGame": -0.3571,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0329
+            "remainingScheduleAdvantage": 0.0494
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0005,
-          "probabilityDelta7d": -0.0015
+          "probabilityDeltaPrevious": 0.0003,
+          "probabilityDelta7d": -0.0012
         },
         {
           "teamId": 1076,
           "teamName": "Coventry City FC",
           "shortName": "Coventry City",
           "crest": "assets/teams/epl/1076.png",
-          "rawScore": -0.6146,
-          "probability": 0.0232,
+          "rawScore": -0.6384,
+          "probability": 0.0226,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.0714,
             "pointsGapAdjusted": 0.4839,
             "goalDiffPerGame": -0.7857,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0329
+            "remainingScheduleAdvantage": -0.0577
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0005,
-          "probabilityDelta7d": 0.0003
+          "probabilityDeltaPrevious": -0.0006,
+          "probabilityDelta7d": -0.0003
         },
         {
           "teamId": 63,
           "teamName": "Fulham FC",
           "shortName": "Fulham",
           "crest": "assets/teams/epl/63.png",
-          "rawScore": -0.6751,
-          "probability": 0.0218,
+          "rawScore": -0.682,
+          "probability": 0.0216,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 0.9286,
             "pointsGapAdjusted": 0.4194,
             "goalDiffPerGame": -0.2143,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.07
+            "remainingScheduleAdvantage": -0.0756
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0008,
-          "probabilityDelta7d": 0.0004
+          "probabilityDeltaPrevious": -0.0002,
+          "probabilityDelta7d": 0.0002
         },
         {
           "teamId": 71,
           "teamName": "Sunderland AFC",
           "shortName": "Sunderland",
           "crest": "assets/teams/epl/71.png",
-          "rawScore": -0.8013,
+          "rawScore": -0.8007,
           "probability": 0.0192,
           "confidence": 0.7479,
           "features": {
@@ -5243,49 +5243,7 @@
             "pointsGapAdjusted": 0.3871,
             "goalDiffPerGame": -0.7857,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0443
-          },
-          "missingFeatures": [
-            "recentPpg"
-          ],
-          "probabilityDeltaPrevious": 0.0043,
-          "probabilityDelta7d": 0.0009
-        },
-        {
-          "teamId": 349,
-          "teamName": "Ipswich Town FC",
-          "shortName": "Ipswich Town",
-          "crest": "assets/teams/epl/349.png",
-          "rawScore": -0.9098,
-          "probability": 0.0172,
-          "confidence": 0.7479,
-          "features": {
-            "pointsPerGame": 0.8571,
-            "pointsGapAdjusted": 0.3871,
-            "goalDiffPerGame": -0.7143,
-            "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0986
-          },
-          "missingFeatures": [
-            "recentPpg"
-          ],
-          "probabilityDeltaPrevious": -0.0001,
-          "probabilityDelta7d": -0.0053
-        },
-        {
-          "teamId": 66,
-          "teamName": "Manchester United FC",
-          "shortName": "Man United",
-          "crest": "assets/teams/epl/66.png",
-          "rawScore": -0.9394,
-          "probability": 0.0167,
-          "confidence": 0.7479,
-          "features": {
-            "pointsPerGame": 0.7857,
-            "pointsGapAdjusted": 0.3548,
-            "goalDiffPerGame": -0.8571,
-            "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0043
+            "remainingScheduleAdvantage": 0.0464
           },
           "missingFeatures": [
             "recentPpg"
@@ -5294,11 +5252,53 @@
           "probabilityDelta7d": 0.0009
         },
         {
+          "teamId": 349,
+          "teamName": "Ipswich Town FC",
+          "shortName": "Ipswich Town",
+          "crest": "assets/teams/epl/349.png",
+          "rawScore": -0.9046,
+          "probability": 0.0173,
+          "confidence": 0.7479,
+          "features": {
+            "pointsPerGame": 0.8571,
+            "pointsGapAdjusted": 0.3871,
+            "goalDiffPerGame": -0.7143,
+            "recentPpg": 0,
+            "remainingScheduleAdvantage": -0.0905
+          },
+          "missingFeatures": [
+            "recentPpg"
+          ],
+          "probabilityDeltaPrevious": 0.0001,
+          "probabilityDelta7d": -0.0052
+        },
+        {
+          "teamId": 66,
+          "teamName": "Manchester United FC",
+          "shortName": "Man United",
+          "crest": "assets/teams/epl/66.png",
+          "rawScore": -0.9511,
+          "probability": 0.0165,
+          "confidence": 0.7479,
+          "features": {
+            "pointsPerGame": 0.7857,
+            "pointsGapAdjusted": 0.3548,
+            "goalDiffPerGame": -0.8571,
+            "recentPpg": 0,
+            "remainingScheduleAdvantage": -0.0071
+          },
+          "missingFeatures": [
+            "recentPpg"
+          ],
+          "probabilityDeltaPrevious": -0.0002,
+          "probabilityDelta7d": 0.0007
+        },
+        {
           "teamId": 354,
           "teamName": "Crystal Palace FC",
           "shortName": "Crystal Palace",
           "crest": "assets/teams/epl/354.png",
-          "rawScore": -1.3236,
+          "rawScore": -1.3266,
           "probability": 0.0114,
           "confidence": 0.7479,
           "features": {
@@ -5306,12 +5306,12 @@
             "pointsGapAdjusted": 0.2581,
             "goalDiffPerGame": -1.2143,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0414
+            "remainingScheduleAdvantage": -0.0429
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0001,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0017
         }
       ],
@@ -5321,168 +5321,168 @@
           "teamName": "Arsenal FC",
           "shortName": "Arsenal",
           "crest": "assets/teams/epl/57.png",
-          "rawScore": 1.247,
-          "probability": 0.149,
+          "rawScore": 1.2532,
+          "probability": 0.1498,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 2.2143,
             "pointsGapAdjusted": 1,
             "goalDiffPerGame": 0.7143,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.1129
+            "remainingScheduleAdvantage": 0.1208
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0056,
-          "probabilityDelta7d": -0.0095
+          "probabilityDeltaPrevious": 0.0008,
+          "probabilityDelta7d": -0.0087
         },
         {
           "teamId": 65,
           "teamName": "Manchester City FC",
           "shortName": "Man City",
           "crest": "assets/teams/epl/65.png",
-          "rawScore": 0.8061,
-          "probability": 0.0959,
+          "rawScore": 0.8128,
+          "probability": 0.0964,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.9286,
             "pointsGapAdjusted": 0.871,
             "goalDiffPerGame": 0.7143,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0014
+            "remainingScheduleAdvantage": 0.0077
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0008,
-          "probabilityDelta7d": 0.0175
+          "probabilityDeltaPrevious": 0.0005,
+          "probabilityDelta7d": 0.018
         },
         {
           "teamId": 397,
           "teamName": "Brighton & Hove Albion FC",
           "shortName": "Brighton Hove",
           "crest": "assets/teams/epl/397.png",
-          "rawScore": 0.7362,
-          "probability": 0.0894,
+          "rawScore": 0.7254,
+          "probability": 0.0884,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.7143,
             "pointsGapAdjusted": 0.7742,
             "goalDiffPerGame": 1.1429,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0871
+            "remainingScheduleAdvantage": 0.0762
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0017,
-          "probabilityDelta7d": -0.0047
+          "probabilityDeltaPrevious": -0.001,
+          "probabilityDelta7d": -0.0057
         },
         {
           "teamId": 64,
           "teamName": "Liverpool FC",
           "shortName": "Liverpool",
           "crest": "assets/teams/epl/64.png",
-          "rawScore": 0.5651,
-          "probability": 0.0754,
+          "rawScore": 0.5717,
+          "probability": 0.0758,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.7857,
             "pointsGapAdjusted": 0.8065,
             "goalDiffPerGame": 0.4286,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0014
+            "remainingScheduleAdvantage": 0.0077
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0002,
-          "probabilityDelta7d": -0.0044
+          "probabilityDeltaPrevious": 0.0004,
+          "probabilityDelta7d": -0.004
         },
         {
           "teamId": 402,
           "teamName": "Brentford FC",
           "shortName": "Brentford",
           "crest": "assets/teams/epl/402.png",
-          "rawScore": 0.4927,
-          "probability": 0.0701,
+          "rawScore": 0.5153,
+          "probability": 0.0716,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.5714,
             "pointsGapAdjusted": 0.7097,
             "goalDiffPerGame": 0.9286,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0643
+            "remainingScheduleAdvantage": 0.0911
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.001,
-          "probabilityDelta7d": -0.0015
+          "probabilityDeltaPrevious": 0.0015,
+          "probabilityDelta7d": 0
         },
         {
           "teamId": 341,
           "teamName": "Leeds United FC",
           "shortName": "Leeds United",
           "crest": "assets/teams/epl/341.png",
-          "rawScore": 0.4382,
-          "probability": 0.0664,
+          "rawScore": 0.4196,
+          "probability": 0.0651,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.6429,
             "pointsGapAdjusted": 0.7419,
             "goalDiffPerGame": 0.5,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0271
+            "remainingScheduleAdvantage": 0.0077
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0016,
-          "probabilityDelta7d": 0.0022
-        },
-        {
-          "teamId": 1044,
-          "teamName": "AFC Bournemouth",
-          "shortName": "Bournemouth",
-          "crest": "assets/teams/epl/1044.png",
-          "rawScore": 0.2644,
-          "probability": 0.0558,
-          "confidence": 0.7479,
-          "features": {
-            "pointsPerGame": 1.5714,
-            "pointsGapAdjusted": 0.7097,
-            "goalDiffPerGame": 0.2143,
-            "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0071
-          },
-          "missingFeatures": [
-            "recentPpg"
-          ],
-          "probabilityDeltaPrevious": 0.0003,
-          "probabilityDelta7d": -0.0117
+          "probabilityDeltaPrevious": -0.0013,
+          "probabilityDelta7d": 0.0009
         },
         {
           "teamId": 61,
           "teamName": "Chelsea FC",
           "shortName": "Chelsea",
           "crest": "assets/teams/epl/61.png",
-          "rawScore": 0.2569,
-          "probability": 0.0554,
+          "rawScore": 0.2714,
+          "probability": 0.0561,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.5714,
             "pointsGapAdjusted": 0.7097,
             "goalDiffPerGame": 0.2143,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0014
+            "remainingScheduleAdvantage": 0.0167
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0003,
-          "probabilityDelta7d": 0.0155
+          "probabilityDeltaPrevious": 0.0007,
+          "probabilityDelta7d": 0.0162
+        },
+        {
+          "teamId": 1044,
+          "teamName": "AFC Bournemouth",
+          "shortName": "Bournemouth",
+          "crest": "assets/teams/epl/1044.png",
+          "rawScore": 0.2688,
+          "probability": 0.056,
+          "confidence": 0.7479,
+          "features": {
+            "pointsPerGame": 1.5714,
+            "pointsGapAdjusted": 0.7097,
+            "goalDiffPerGame": 0.2143,
+            "recentPpg": 0,
+            "remainingScheduleAdvantage": 0.0137
+          },
+          "missingFeatures": [
+            "recentPpg"
+          ],
+          "probabilityDeltaPrevious": 0.0002,
+          "probabilityDelta7d": -0.0115
         }
       ],
       "dataQuality": {
@@ -5490,12 +5490,12 @@
         "warnings": [
           "Odds unavailable: The Odds API soccer_epl returned 422"
         ],
-        "standingsUpdatedAt": "2026-12-06T21:53:06.154Z",
-        "matchesUpdatedAt": "2026-12-06T21:53:06.154Z"
+        "standingsUpdatedAt": "2026-12-07T11:33:28.986Z",
+        "matchesUpdatedAt": "2026-12-07T11:33:28.986Z"
       },
       "matchOdds": {
         "leagueId": "epl",
-        "fetchedAt": "2026-12-06T21:54:15.013Z",
+        "fetchedAt": "2026-12-07T11:34:39.485Z",
         "source": "the-odds-api",
         "matches": [
           {
@@ -5508,18 +5508,18 @@
             "outcomes": [
               {
                 "name": "Brentford",
-                "oddsDecimal": 2.5778,
-                "impliedProbability": 0.3879
+                "oddsDecimal": 2.4992,
+                "impliedProbability": 0.4001
               },
               {
                 "name": "Fulham",
-                "oddsDecimal": 2.9229,
-                "impliedProbability": 0.3421
+                "oddsDecimal": 3.0217,
+                "impliedProbability": 0.3309
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.7044,
-                "impliedProbability": 0.2699
+                "oddsDecimal": 3.7185,
+                "impliedProbability": 0.2689
               }
             ],
             "bookmakerCount": 41
@@ -5534,18 +5534,18 @@
             "outcomes": [
               {
                 "name": "Ipswich Town",
-                "oddsDecimal": 3.3878,
-                "impliedProbability": 0.2952
+                "oddsDecimal": 3.6027,
+                "impliedProbability": 0.2776
               },
               {
                 "name": "Newcastle United",
-                "oddsDecimal": 2.2401,
-                "impliedProbability": 0.4464
+                "oddsDecimal": 2.161,
+                "impliedProbability": 0.4627
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.8698,
-                "impliedProbability": 0.2584
+                "oddsDecimal": 3.8508,
+                "impliedProbability": 0.2597
               }
             ],
             "bookmakerCount": 41
@@ -5560,18 +5560,18 @@
             "outcomes": [
               {
                 "name": "Leeds United",
-                "oddsDecimal": 4.4219,
-                "impliedProbability": 0.2261
+                "oddsDecimal": 4.4033,
+                "impliedProbability": 0.2271
               },
               {
                 "name": "Liverpool",
-                "oddsDecimal": 1.9056,
-                "impliedProbability": 0.5248
+                "oddsDecimal": 1.9025,
+                "impliedProbability": 0.5256
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.0145,
-                "impliedProbability": 0.2491
+                "oddsDecimal": 4.0443,
+                "impliedProbability": 0.2473
               }
             ],
             "bookmakerCount": 41
@@ -5586,18 +5586,18 @@
             "outcomes": [
               {
                 "name": "Chelsea",
-                "oddsDecimal": 5.6607,
-                "impliedProbability": 0.1767
+                "oddsDecimal": 5.626,
+                "impliedProbability": 0.1777
               },
               {
                 "name": "Manchester City",
-                "oddsDecimal": 1.612,
-                "impliedProbability": 0.6204
+                "oddsDecimal": 1.6137,
+                "impliedProbability": 0.6197
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.9264,
-                "impliedProbability": 0.203
+                "oddsDecimal": 4.9366,
+                "impliedProbability": 0.2026
               }
             ],
             "bookmakerCount": 41
@@ -5612,21 +5612,21 @@
             "outcomes": [
               {
                 "name": "Arsenal",
-                "oddsDecimal": 1.6755,
-                "impliedProbability": 0.5968
+                "oddsDecimal": 1.6788,
+                "impliedProbability": 0.5957
               },
               {
                 "name": "Bournemouth",
-                "oddsDecimal": 5.7379,
-                "impliedProbability": 0.1743
+                "oddsDecimal": 5.7253,
+                "impliedProbability": 0.1747
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.3688,
-                "impliedProbability": 0.2289
+                "oddsDecimal": 4.3539,
+                "impliedProbability": 0.2297
               }
             ],
-            "bookmakerCount": 38
+            "bookmakerCount": 40
           },
           {
             "matchId": 560685,
@@ -5638,21 +5638,21 @@
             "outcomes": [
               {
                 "name": "Brighton and Hove Albion",
-                "oddsDecimal": 1.7424,
-                "impliedProbability": 0.5739
+                "oddsDecimal": 1.7438,
+                "impliedProbability": 0.5735
               },
               {
                 "name": "Everton",
-                "oddsDecimal": 5.24,
-                "impliedProbability": 0.1908
+                "oddsDecimal": 5.1647,
+                "impliedProbability": 0.1936
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.2512,
-                "impliedProbability": 0.2352
+                "oddsDecimal": 4.2934,
+                "impliedProbability": 0.2329
               }
             ],
-            "bookmakerCount": 38
+            "bookmakerCount": 40
           },
           {
             "matchId": 560682,
@@ -5664,21 +5664,21 @@
             "outcomes": [
               {
                 "name": "Nottingham Forest",
-                "oddsDecimal": 2.4926,
-                "impliedProbability": 0.4012
+                "oddsDecimal": 2.4907,
+                "impliedProbability": 0.4015
               },
               {
                 "name": "Sunderland",
-                "oddsDecimal": 3.2662,
-                "impliedProbability": 0.3062
+                "oddsDecimal": 3.2968,
+                "impliedProbability": 0.3033
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.4172,
-                "impliedProbability": 0.2926
+                "oddsDecimal": 3.3877,
+                "impliedProbability": 0.2952
               }
             ],
-            "bookmakerCount": 38
+            "bookmakerCount": 40
           },
           {
             "matchId": 560687,
@@ -5690,21 +5690,21 @@
             "outcomes": [
               {
                 "name": "Aston Villa",
-                "oddsDecimal": 2.0468,
-                "impliedProbability": 0.4886
+                "oddsDecimal": 2.0405,
+                "impliedProbability": 0.4901
               },
               {
                 "name": "Coventry City",
-                "oddsDecimal": 3.832,
-                "impliedProbability": 0.261
+                "oddsDecimal": 3.8513,
+                "impliedProbability": 0.2597
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.9925,
-                "impliedProbability": 0.2505
+                "oddsDecimal": 3.9955,
+                "impliedProbability": 0.2503
               }
             ],
-            "bookmakerCount": 38
+            "bookmakerCount": 40
           },
           {
             "matchId": 560683,
@@ -5716,21 +5716,21 @@
             "outcomes": [
               {
                 "name": "Crystal Palace",
-                "oddsDecimal": 3.4179,
-                "impliedProbability": 0.2926
+                "oddsDecimal": 3.4328,
+                "impliedProbability": 0.2913
               },
               {
                 "name": "Manchester United",
-                "oddsDecimal": 2.1996,
-                "impliedProbability": 0.4546
+                "oddsDecimal": 2.1936,
+                "impliedProbability": 0.4559
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.9556,
+                "oddsDecimal": 3.9554,
                 "impliedProbability": 0.2528
               }
             ],
-            "bookmakerCount": 38
+            "bookmakerCount": 40
           },
           {
             "matchId": 560684,
@@ -5742,18 +5742,18 @@
             "outcomes": [
               {
                 "name": "Hull City",
-                "oddsDecimal": 4.6744,
-                "impliedProbability": 0.2139
+                "oddsDecimal": 4.6965,
+                "impliedProbability": 0.2129
               },
               {
                 "name": "Tottenham Hotspur",
-                "oddsDecimal": 1.8586,
-                "impliedProbability": 0.538
+                "oddsDecimal": 1.8574,
+                "impliedProbability": 0.5384
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.0316,
-                "impliedProbability": 0.248
+                "oddsDecimal": 4.021,
+                "impliedProbability": 0.2487
               }
             ],
             "bookmakerCount": 36
@@ -5768,21 +5768,21 @@
             "outcomes": [
               {
                 "name": "Brentford",
-                "oddsDecimal": 1.9031,
-                "impliedProbability": 0.5255
+                "oddsDecimal": 1.92,
+                "impliedProbability": 0.5208
               },
               {
                 "name": "Newcastle United",
-                "oddsDecimal": 4.1526,
-                "impliedProbability": 0.2408
+                "oddsDecimal": 4.0351,
+                "impliedProbability": 0.2478
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.2784,
-                "impliedProbability": 0.2337
+                "oddsDecimal": 4.3224,
+                "impliedProbability": 0.2314
               }
             ],
-            "bookmakerCount": 23
+            "bookmakerCount": 29
           },
           {
             "matchId": 560698,
@@ -5794,21 +5794,21 @@
             "outcomes": [
               {
                 "name": "Bournemouth",
-                "oddsDecimal": 1.5483,
-                "impliedProbability": 0.6459
+                "oddsDecimal": 1.529,
+                "impliedProbability": 0.654
               },
               {
                 "name": "Coventry City",
-                "oddsDecimal": 6.6073,
-                "impliedProbability": 0.1513
+                "oddsDecimal": 6.8246,
+                "impliedProbability": 0.1465
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.9319,
-                "impliedProbability": 0.2028
+                "oddsDecimal": 5.0134,
+                "impliedProbability": 0.1995
               }
             ],
-            "bookmakerCount": 23
+            "bookmakerCount": 29
           },
           {
             "matchId": 560692,
@@ -5820,21 +5820,21 @@
             "outcomes": [
               {
                 "name": "Fulham",
-                "oddsDecimal": 4.4146,
-                "impliedProbability": 0.2265
+                "oddsDecimal": 4.2409,
+                "impliedProbability": 0.2358
               },
               {
                 "name": "Leeds United",
-                "oddsDecimal": 1.9592,
-                "impliedProbability": 0.5104
+                "oddsDecimal": 2.0052,
+                "impliedProbability": 0.4987
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.8012,
-                "impliedProbability": 0.2631
+                "oddsDecimal": 3.7664,
+                "impliedProbability": 0.2655
               }
             ],
-            "bookmakerCount": 23
+            "bookmakerCount": 29
           },
           {
             "matchId": 560696,
@@ -5846,21 +5846,21 @@
             "outcomes": [
               {
                 "name": "Hull City",
-                "oddsDecimal": 10.1311,
-                "impliedProbability": 0.0987
+                "oddsDecimal": 11.7546,
+                "impliedProbability": 0.0851
               },
               {
                 "name": "Manchester City",
-                "oddsDecimal": 1.309,
-                "impliedProbability": 0.7639
+                "oddsDecimal": 1.2762,
+                "impliedProbability": 0.7836
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 7.2794,
-                "impliedProbability": 0.1374
+                "oddsDecimal": 7.6117,
+                "impliedProbability": 0.1314
               }
             ],
-            "bookmakerCount": 23
+            "bookmakerCount": 29
           },
           {
             "matchId": 560700,
@@ -5872,21 +5872,21 @@
             "outcomes": [
               {
                 "name": "Liverpool",
-                "oddsDecimal": 1.871,
-                "impliedProbability": 0.5345
+                "oddsDecimal": 1.8886,
+                "impliedProbability": 0.5295
               },
               {
                 "name": "Tottenham Hotspur",
-                "oddsDecimal": 4.3026,
-                "impliedProbability": 0.2324
+                "oddsDecimal": 4.2554,
+                "impliedProbability": 0.235
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.2898,
-                "impliedProbability": 0.2331
+                "oddsDecimal": 4.2461,
+                "impliedProbability": 0.2355
               }
             ],
-            "bookmakerCount": 19
+            "bookmakerCount": 29
           },
           {
             "matchId": 560693,
@@ -5898,21 +5898,21 @@
             "outcomes": [
               {
                 "name": "Brighton and Hove Albion",
-                "oddsDecimal": 1.4779,
-                "impliedProbability": 0.6766
+                "oddsDecimal": 1.5187,
+                "impliedProbability": 0.6585
               },
               {
                 "name": "Ipswich Town",
-                "oddsDecimal": 7.4269,
-                "impliedProbability": 0.1346
+                "oddsDecimal": 6.3866,
+                "impliedProbability": 0.1566
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 5.2992,
-                "impliedProbability": 0.1887
+                "oddsDecimal": 5.4065,
+                "impliedProbability": 0.185
               }
             ],
-            "bookmakerCount": 19
+            "bookmakerCount": 29
           },
           {
             "matchId": 560697,
@@ -5924,21 +5924,21 @@
             "outcomes": [
               {
                 "name": "Crystal Palace",
-                "oddsDecimal": 3.5561,
-                "impliedProbability": 0.2812
+                "oddsDecimal": 3.603,
+                "impliedProbability": 0.2775
               },
               {
                 "name": "Sunderland",
-                "oddsDecimal": 2.2773,
-                "impliedProbability": 0.4391
+                "oddsDecimal": 2.2278,
+                "impliedProbability": 0.4489
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.5755,
-                "impliedProbability": 0.2797
+                "oddsDecimal": 3.6553,
+                "impliedProbability": 0.2736
               }
             ],
-            "bookmakerCount": 19
+            "bookmakerCount": 29
           },
           {
             "matchId": 560694,
@@ -5950,21 +5950,21 @@
             "outcomes": [
               {
                 "name": "Everton",
-                "oddsDecimal": 3.6422,
-                "impliedProbability": 0.2746
+                "oddsDecimal": 3.8744,
+                "impliedProbability": 0.2581
               },
               {
                 "name": "Nottingham Forest",
-                "oddsDecimal": 2.2098,
-                "impliedProbability": 0.4525
+                "oddsDecimal": 2.1505,
+                "impliedProbability": 0.465
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.6642,
-                "impliedProbability": 0.2729
+                "oddsDecimal": 3.6115,
+                "impliedProbability": 0.2769
               }
             ],
-            "bookmakerCount": 18
+            "bookmakerCount": 28
           },
           {
             "matchId": 560699,
@@ -5976,21 +5976,21 @@
             "outcomes": [
               {
                 "name": "Arsenal",
-                "oddsDecimal": 1.584,
+                "oddsDecimal": 1.5841,
                 "impliedProbability": 0.6313
               },
               {
                 "name": "Manchester United",
-                "oddsDecimal": 6.0701,
-                "impliedProbability": 0.1647
+                "oddsDecimal": 5.7043,
+                "impliedProbability": 0.1753
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.9038,
-                "impliedProbability": 0.2039
+                "oddsDecimal": 5.1697,
+                "impliedProbability": 0.1934
               }
             ],
-            "bookmakerCount": 18
+            "bookmakerCount": 28
           },
           {
             "matchId": 560701,
@@ -6002,21 +6002,21 @@
             "outcomes": [
               {
                 "name": "Aston Villa",
-                "oddsDecimal": 3.9076,
-                "impliedProbability": 0.2559
+                "oddsDecimal": 3.6443,
+                "impliedProbability": 0.2744
               },
               {
                 "name": "Chelsea",
-                "oddsDecimal": 1.9969,
-                "impliedProbability": 0.5008
+                "oddsDecimal": 2.0817,
+                "impliedProbability": 0.4804
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.11,
-                "impliedProbability": 0.2433
+                "oddsDecimal": 4.0779,
+                "impliedProbability": 0.2452
               }
             ],
-            "bookmakerCount": 15
+            "bookmakerCount": 24
           }
         ],
         "teamSchedules": [
@@ -6024,148 +6024,148 @@
             "teamId": 65,
             "teamName": "Manchester City FC",
             "matches": 2,
-            "expectedPoints": 4.4933,
-            "expectedPpg": 2.2466
+            "expectedPoints": 4.5439,
+            "expectedPpg": 2.272
           },
           {
             "teamId": 397,
             "teamName": "Brighton & Hove Albion FC",
             "matches": 2,
-            "expectedPoints": 4.1754,
-            "expectedPpg": 2.0877
+            "expectedPoints": 4.1139,
+            "expectedPpg": 2.0569
           },
           {
             "teamId": 57,
             "teamName": "Arsenal FC",
             "matches": 2,
-            "expectedPoints": 4.1171,
-            "expectedPpg": 2.0586
+            "expectedPoints": 4.1041,
+            "expectedPpg": 2.0521
           },
           {
             "teamId": 64,
             "teamName": "Liverpool FC",
             "matches": 2,
-            "expectedPoints": 3.6601,
-            "expectedPpg": 1.8301
+            "expectedPoints": 3.6481,
+            "expectedPpg": 1.8241
           },
           {
             "teamId": 402,
             "teamName": "Brentford FC",
             "matches": 2,
-            "expectedPoints": 3.2438,
-            "expectedPpg": 1.6219
+            "expectedPoints": 3.263,
+            "expectedPpg": 1.6315
           },
           {
             "teamId": 351,
             "teamName": "Nottingham Forest FC",
             "matches": 2,
-            "expectedPoints": 3.1266,
-            "expectedPpg": 1.5633
+            "expectedPoints": 3.1716,
+            "expectedPpg": 1.5858
           },
           {
             "teamId": 1044,
             "teamName": "AFC Bournemouth",
             "matches": 2,
-            "expectedPoints": 2.8923,
-            "expectedPpg": 1.4461
+            "expectedPoints": 2.9153,
+            "expectedPpg": 1.4577
           },
           {
             "teamId": 71,
             "teamName": "Sunderland AFC",
             "matches": 2,
-            "expectedPoints": 2.8082,
-            "expectedPpg": 1.4041
+            "expectedPoints": 2.8254,
+            "expectedPpg": 1.4127
           },
           {
             "teamId": 73,
             "teamName": "Tottenham Hotspur FC",
             "matches": 2,
-            "expectedPoints": 2.7923,
-            "expectedPpg": 1.3962
+            "expectedPoints": 2.8044,
+            "expectedPpg": 1.4022
           },
           {
             "teamId": 58,
             "teamName": "Aston Villa FC",
             "matches": 2,
-            "expectedPoints": 2.7273,
-            "expectedPpg": 1.3637
+            "expectedPoints": 2.789,
+            "expectedPpg": 1.3945
           },
           {
             "teamId": 341,
             "teamName": "Leeds United FC",
             "matches": 2,
-            "expectedPoints": 2.7217,
-            "expectedPpg": 1.3608
+            "expectedPoints": 2.6902,
+            "expectedPpg": 1.3451
           },
           {
             "teamId": 67,
             "teamName": "Newcastle United FC",
             "matches": 2,
-            "expectedPoints": 2.5537,
-            "expectedPpg": 1.2769
+            "expectedPoints": 2.6226,
+            "expectedPpg": 1.3113
           },
           {
             "teamId": 61,
             "teamName": "Chelsea FC",
             "matches": 2,
-            "expectedPoints": 2.4788,
-            "expectedPpg": 1.2394
+            "expectedPoints": 2.4221,
+            "expectedPpg": 1.2111
           },
           {
             "teamId": 66,
             "teamName": "Manchester United FC",
             "matches": 2,
-            "expectedPoints": 2.3146,
-            "expectedPpg": 1.1573
-          },
-          {
-            "teamId": 354,
-            "teamName": "Crystal Palace FC",
-            "matches": 2,
-            "expectedPoints": 2.2539,
-            "expectedPpg": 1.127
+            "expectedPoints": 2.3398,
+            "expectedPpg": 1.1699
           },
           {
             "teamId": 63,
             "teamName": "Fulham FC",
             "matches": 2,
-            "expectedPoints": 2.2388,
-            "expectedPpg": 1.1194
+            "expectedPoints": 2.2345,
+            "expectedPpg": 1.1173
+          },
+          {
+            "teamId": 354,
+            "teamName": "Crystal Palace FC",
+            "matches": 2,
+            "expectedPoints": 2.2328,
+            "expectedPpg": 1.1164
           },
           {
             "teamId": 62,
             "teamName": "Everton FC",
             "matches": 2,
-            "expectedPoints": 1.9043,
-            "expectedPpg": 0.9522
+            "expectedPoints": 1.8649,
+            "expectedPpg": 0.9325
           },
           {
             "teamId": 349,
             "teamName": "Ipswich Town FC",
             "matches": 2,
-            "expectedPoints": 1.7365,
-            "expectedPpg": 0.8683
+            "expectedPoints": 1.7473,
+            "expectedPpg": 0.8737
           },
           {
             "teamId": 1076,
             "teamName": "Coventry City FC",
             "matches": 2,
-            "expectedPoints": 1.6902,
-            "expectedPpg": 0.8451
+            "expectedPoints": 1.6684,
+            "expectedPpg": 0.8342
           },
           {
             "teamId": 322,
             "teamName": "Hull City AFC",
             "matches": 2,
-            "expectedPoints": 1.3232,
-            "expectedPpg": 0.6616
+            "expectedPoints": 1.2741,
+            "expectedPpg": 0.6371
           }
         ],
         "dataQuality": {
-          "bookmakerCount": 590,
+          "bookmakerCount": 683,
           "matchedOutcomeCount": 60,
           "unmatchedOutcomeCount": 0,
-          "coverageRatio": 0.08,
+          "coverageRatio": 0.0833,
           "warnings": []
         }
       }
@@ -6218,12 +6218,12 @@
           "position": 3,
           "playedGames": 16,
           "won": 11,
-          "draw": 2,
-          "lost": 3,
+          "draw": 1,
+          "lost": 4,
           "goalsFor": 35,
-          "goalsAgainst": 19,
-          "goalDifference": 16,
-          "points": 35,
+          "goalsAgainst": 20,
+          "goalDifference": 15,
+          "points": 34,
           "form": null
         },
         {
@@ -6233,13 +6233,13 @@
           "crest": "assets/teams/laliga/90.png",
           "position": 4,
           "playedGames": 15,
-          "won": 8,
-          "draw": 4,
+          "won": 9,
+          "draw": 3,
           "lost": 3,
-          "goalsFor": 26,
+          "goalsFor": 27,
           "goalsAgainst": 22,
-          "goalDifference": 4,
-          "points": 28,
+          "goalDifference": 5,
+          "points": 30,
           "form": null
         },
         {
@@ -8291,14 +8291,14 @@
         {
           "id": 564771,
           "utcDate": "2026-12-06T20:00:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "matchday": 15,
           "homeTeamId": 78,
           "homeTeamName": "Club Atlético de Madrid",
           "awayTeamId": 90,
           "awayTeamName": "Real Betis Balompié",
           "homeScore": 5,
-          "awayScore": 4
+          "awayScore": 6
         },
         {
           "id": 564769,
@@ -11067,91 +11067,91 @@
           "teamName": "FC Barcelona",
           "shortName": "Barça",
           "crest": "assets/teams/laliga/81.png",
-          "rawScore": 3.5327,
-          "probability": 0.5037,
+          "rawScore": 3.5143,
+          "probability": 0.4997,
           "confidence": 0.7647,
           "features": {
             "pointsPerGame": 2.8125,
             "pointsGapAdjusted": 1,
             "goalDiffPerGame": 2.75,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.1631
+            "remainingScheduleAdvantage": 0.1606
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.1132,
-          "probabilityDelta7d": 0.1505
+          "probabilityDeltaPrevious": -0.004,
+          "probabilityDelta7d": 0.1465
         },
         {
           "teamId": 86,
           "teamName": "Real Madrid CF",
           "shortName": "Real Madrid",
           "crest": "assets/teams/laliga/86.png",
-          "rawScore": 2.3258,
-          "probability": 0.1507,
+          "rawScore": 2.314,
+          "probability": 0.1505,
           "confidence": 0.7647,
           "features": {
             "pointsPerGame": 2.3125,
             "pointsGapAdjusted": 0.8222,
             "goalDiffPerGame": 1.5625,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.1034
+            "remainingScheduleAdvantage": 0.1037
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0029,
-          "probabilityDelta7d": 0.0099
+          "probabilityDeltaPrevious": -0.0002,
+          "probabilityDelta7d": 0.0097
         },
         {
           "teamId": 78,
           "teamName": "Club Atlético de Madrid",
           "shortName": "Atleti",
           "crest": "assets/teams/laliga/78.png",
-          "rawScore": 1.9737,
-          "probability": 0.1059,
+          "rawScore": 1.8628,
+          "probability": 0.0958,
           "confidence": 0.7647,
           "features": {
-            "pointsPerGame": 2.1875,
-            "pointsGapAdjusted": 0.7778,
-            "goalDiffPerGame": 1,
+            "pointsPerGame": 2.125,
+            "pointsGapAdjusted": 0.7556,
+            "goalDiffPerGame": 0.9375,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.1157
+            "remainingScheduleAdvantage": 0.1415
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0067,
-          "probabilityDelta7d": -0.0299
+          "probabilityDeltaPrevious": -0.0101,
+          "probabilityDelta7d": -0.04
         },
         {
           "teamId": 90,
           "teamName": "Real Betis Balompié",
           "shortName": "Real Betis",
           "crest": "assets/teams/laliga/90.png",
-          "rawScore": 1.0598,
-          "probability": 0.0425,
+          "rawScore": 1.3219,
+          "probability": 0.0558,
           "confidence": 0.7563,
           "features": {
-            "pointsPerGame": 1.8667,
-            "pointsGapAdjusted": 0.6222,
-            "goalDiffPerGame": 0.2667,
+            "pointsPerGame": 2,
+            "pointsGapAdjusted": 0.6667,
+            "goalDiffPerGame": 0.3333,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0046
+            "remainingScheduleAdvantage": 0.0375
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0097,
-          "probabilityDelta7d": -0.012
+          "probabilityDeltaPrevious": 0.0133,
+          "probabilityDelta7d": 0.0013
         },
         {
           "teamId": 559,
           "teamName": "Sevilla FC",
           "shortName": "Sevilla FC",
           "crest": "assets/teams/laliga/559.png",
-          "rawScore": 0.5329,
+          "rawScore": 0.5242,
           "probability": 0.0251,
           "confidence": 0.7479,
           "features": {
@@ -11159,12 +11159,12 @@
             "pointsGapAdjusted": 0.4889,
             "goalDiffPerGame": 0,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0967
+            "remainingScheduleAdvantage": 0.0973
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0082,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0106
         },
         {
@@ -11172,28 +11172,28 @@
           "teamName": "Villarreal CF",
           "shortName": "Villarreal",
           "crest": "assets/teams/laliga/94.png",
-          "rawScore": 0.3096,
-          "probability": 0.0201,
+          "rawScore": 0.3044,
+          "probability": 0.0202,
           "confidence": 0.7563,
           "features": {
             "pointsPerGame": 1.4,
             "pointsGapAdjusted": 0.4667,
             "goalDiffPerGame": 0.2667,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0032
+            "remainingScheduleAdvantage": -0.0027
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0084,
-          "probabilityDelta7d": -0.0055
+          "probabilityDeltaPrevious": 0.0001,
+          "probabilityDelta7d": -0.0054
         },
         {
           "teamId": 77,
           "teamName": "Athletic Club",
           "shortName": "Athletic",
           "crest": "assets/teams/laliga/77.png",
-          "rawScore": 0.297,
+          "rawScore": 0.2876,
           "probability": 0.0198,
           "confidence": 0.7479,
           "features": {
@@ -11201,12 +11201,12 @@
             "pointsGapAdjusted": 0.4444,
             "goalDiffPerGame": 0.2857,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0091
+            "remainingScheduleAdvantage": -0.014
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0077,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0108
         },
         {
@@ -11214,7 +11214,7 @@
           "teamName": "Deportivo Alavés",
           "shortName": "Alavés",
           "crest": "assets/teams/laliga/263.png",
-          "rawScore": 0.1733,
+          "rawScore": 0.1624,
           "probability": 0.0175,
           "confidence": 0.7563,
           "features": {
@@ -11222,12 +11222,12 @@
             "pointsGapAdjusted": 0.4444,
             "goalDiffPerGame": 0.0667,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0277
+            "remainingScheduleAdvantage": 0.0224
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0077,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0103
         },
         {
@@ -11235,133 +11235,133 @@
           "teamName": "Real Sociedad de Fútbol",
           "shortName": "Real Sociedad",
           "crest": "assets/teams/laliga/92.png",
-          "rawScore": 0.1207,
-          "probability": 0.0166,
+          "rawScore": 0.1163,
+          "probability": 0.0167,
           "confidence": 0.7647,
           "features": {
             "pointsPerGame": 1.375,
             "pointsGapAdjusted": 0.4889,
             "goalDiffPerGame": -0.5,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0058
+            "remainingScheduleAdvantage": 0.0061
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0072,
-          "probabilityDelta7d": -0.0159
+          "probabilityDeltaPrevious": 0.0001,
+          "probabilityDelta7d": -0.0158
         },
         {
           "teamId": 87,
           "teamName": "Rayo Vallecano de Madrid",
           "shortName": "Rayo Vallecano",
           "crest": "assets/teams/laliga/87.png",
-          "rawScore": -0.0925,
-          "probability": 0.0134,
+          "rawScore": -0.0947,
+          "probability": 0.0135,
           "confidence": 0.7479,
           "features": {
             "pointsPerGame": 1.2857,
             "pointsGapAdjusted": 0.4,
             "goalDiffPerGame": -0.3571,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0063
+            "remainingScheduleAdvantage": 0.0095
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0068,
-          "probabilityDelta7d": -0.0048
+          "probabilityDeltaPrevious": 0.0001,
+          "probabilityDelta7d": -0.0047
         },
         {
           "teamId": 5335,
           "teamName": "Real Racing Club de Santander",
           "shortName": "Santander",
           "crest": "assets/teams/laliga/5335.png",
-          "rawScore": -0.1343,
-          "probability": 0.0129,
+          "rawScore": -0.1376,
+          "probability": 0.013,
           "confidence": 0.7563,
           "features": {
             "pointsPerGame": 1.3333,
             "pointsGapAdjusted": 0.4444,
             "goalDiffPerGame": -0.7333,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0714
+            "remainingScheduleAdvantage": -0.074
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0063,
-          "probabilityDelta7d": -0.0092
+          "probabilityDeltaPrevious": 0.0001,
+          "probabilityDelta7d": -0.0091
         },
         {
           "teamId": 560,
           "teamName": "RC Deportivo La Coruña",
           "shortName": "Deportivo",
           "crest": "assets/teams/laliga/560.png",
-          "rawScore": -0.1809,
-          "probability": 0.0123,
+          "rawScore": -0.1842,
+          "probability": 0.0124,
           "confidence": 0.7563,
           "features": {
             "pointsPerGame": 1.2,
             "pointsGapAdjusted": 0.4,
             "goalDiffPerGame": -0.2667,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0267
+            "remainingScheduleAdvantage": -0.0262
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0066,
-          "probabilityDelta7d": -0.0046
+          "probabilityDeltaPrevious": 0.0001,
+          "probabilityDelta7d": -0.0045
         },
         {
           "teamId": 79,
           "teamName": "CA Osasuna",
           "shortName": "Osasuna",
           "crest": "assets/teams/laliga/79.png",
-          "rawScore": -0.2202,
-          "probability": 0.0118,
+          "rawScore": -0.2197,
+          "probability": 0.0119,
           "confidence": 0.7563,
           "features": {
             "pointsPerGame": 1.2667,
             "pointsGapAdjusted": 0.4222,
             "goalDiffPerGame": -0.5333,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.111
+            "remainingScheduleAdvantage": -0.1106
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0028,
-          "probabilityDelta7d": -0.0039
+          "probabilityDeltaPrevious": 0.0001,
+          "probabilityDelta7d": -0.0038
         },
         {
           "teamId": 80,
           "teamName": "RCD Espanyol de Barcelona",
           "shortName": "Espanyol",
           "crest": "assets/teams/laliga/80.png",
-          "rawScore": -0.2436,
-          "probability": 0.0115,
+          "rawScore": -0.2507,
+          "probability": 0.0116,
           "confidence": 0.7563,
           "features": {
             "pointsPerGame": 1.1333,
             "pointsGapAdjusted": 0.3778,
             "goalDiffPerGame": 0,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0609
+            "remainingScheduleAdvantage": -0.0662
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0068,
-          "probabilityDelta7d": -0.0084
+          "probabilityDeltaPrevious": 0.0001,
+          "probabilityDelta7d": -0.0083
         },
         {
           "teamId": 95,
           "teamName": "Valencia CF",
           "shortName": "Valencia",
           "crest": "assets/teams/laliga/95.png",
-          "rawScore": -0.4216,
+          "rawScore": -0.4245,
           "probability": 0.0097,
           "confidence": 0.7563,
           "features": {
@@ -11369,12 +11369,12 @@
             "pointsGapAdjusted": 0.3556,
             "goalDiffPerGame": -0.5333,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0291
+            "remainingScheduleAdvantage": 0.0322
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0022,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0036
         },
         {
@@ -11382,28 +11382,28 @@
           "teamName": "RC Celta de Vigo",
           "shortName": "Celta",
           "crest": "assets/teams/laliga/558.png",
-          "rawScore": -0.756,
-          "probability": 0.0069,
+          "rawScore": -0.7561,
+          "probability": 0.007,
           "confidence": 0.7563,
           "features": {
             "pointsPerGame": 0.8667,
             "pointsGapAdjusted": 0.2889,
             "goalDiffPerGame": -0.3333,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0498
+            "remainingScheduleAdvantage": -0.0466
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0052,
-          "probabilityDelta7d": -0.0075
+          "probabilityDeltaPrevious": 0.0001,
+          "probabilityDelta7d": -0.0074
         },
         {
           "teamId": 88,
           "teamName": "Levante UD",
           "shortName": "Levante",
           "crest": "assets/teams/laliga/88.png",
-          "rawScore": -0.9022,
+          "rawScore": -0.905,
           "probability": 0.006,
           "confidence": 0.7563,
           "features": {
@@ -11411,12 +11411,12 @@
             "pointsGapAdjusted": 0.2667,
             "goalDiffPerGame": -0.5333,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0304
+            "remainingScheduleAdvantage": -0.03
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0047,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0069
         },
         {
@@ -11424,42 +11424,42 @@
           "teamName": "Getafe CF",
           "shortName": "Getafe",
           "crest": "assets/teams/laliga/82.png",
-          "rawScore": -0.9271,
-          "probability": 0.0058,
+          "rawScore": -0.9297,
+          "probability": 0.0059,
           "confidence": 0.7563,
           "features": {
             "pointsPerGame": 0.8667,
             "pointsGapAdjusted": 0.2889,
             "goalDiffPerGame": -1.0667,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0119
+            "remainingScheduleAdvantage": -0.0115
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0054,
-          "probabilityDelta7d": -0.006
+          "probabilityDeltaPrevious": 0.0001,
+          "probabilityDelta7d": -0.0059
         },
         {
           "teamId": 285,
           "teamName": "Elche CF",
           "shortName": "Elche",
           "crest": "assets/teams/laliga/285.png",
-          "rawScore": -0.9763,
-          "probability": 0.0055,
+          "rawScore": -0.9813,
+          "probability": 0.0056,
           "confidence": 0.7563,
           "features": {
             "pointsPerGame": 0.7333,
             "pointsGapAdjusted": 0.2444,
             "goalDiffPerGame": -0.6,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0298
+            "remainingScheduleAdvantage": 0.0302
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0053,
-          "probabilityDelta7d": -0.007
+          "probabilityDeltaPrevious": 0.0001,
+          "probabilityDelta7d": -0.0069
         },
         {
           "teamId": 84,
@@ -11474,12 +11474,12 @@
             "pointsGapAdjusted": 0.1111,
             "goalDiffPerGame": -1.1429,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0697
+            "remainingScheduleAdvantage": -0.0691
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0026,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0034
         }
       ],
@@ -11489,91 +11489,91 @@
           "teamName": "FC Barcelona",
           "shortName": "Barça",
           "crest": "assets/teams/laliga/81.png",
-          "rawScore": 3.5327,
-          "probability": 0.5037,
+          "rawScore": 3.5143,
+          "probability": 0.4997,
           "confidence": 0.7647,
           "features": {
             "pointsPerGame": 2.8125,
             "pointsGapAdjusted": 1,
             "goalDiffPerGame": 2.75,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.1631
+            "remainingScheduleAdvantage": 0.1606
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.1132,
-          "probabilityDelta7d": 0.1505
+          "probabilityDeltaPrevious": -0.004,
+          "probabilityDelta7d": 0.1465
         },
         {
           "teamId": 86,
           "teamName": "Real Madrid CF",
           "shortName": "Real Madrid",
           "crest": "assets/teams/laliga/86.png",
-          "rawScore": 2.3258,
-          "probability": 0.1507,
+          "rawScore": 2.314,
+          "probability": 0.1505,
           "confidence": 0.7647,
           "features": {
             "pointsPerGame": 2.3125,
             "pointsGapAdjusted": 0.8222,
             "goalDiffPerGame": 1.5625,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.1034
+            "remainingScheduleAdvantage": 0.1037
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0029,
-          "probabilityDelta7d": 0.0099
+          "probabilityDeltaPrevious": -0.0002,
+          "probabilityDelta7d": 0.0097
         },
         {
           "teamId": 78,
           "teamName": "Club Atlético de Madrid",
           "shortName": "Atleti",
           "crest": "assets/teams/laliga/78.png",
-          "rawScore": 1.9737,
-          "probability": 0.1059,
+          "rawScore": 1.8628,
+          "probability": 0.0958,
           "confidence": 0.7647,
           "features": {
-            "pointsPerGame": 2.1875,
-            "pointsGapAdjusted": 0.7778,
-            "goalDiffPerGame": 1,
+            "pointsPerGame": 2.125,
+            "pointsGapAdjusted": 0.7556,
+            "goalDiffPerGame": 0.9375,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.1157
+            "remainingScheduleAdvantage": 0.1415
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0067,
-          "probabilityDelta7d": -0.0299
+          "probabilityDeltaPrevious": -0.0101,
+          "probabilityDelta7d": -0.04
         },
         {
           "teamId": 90,
           "teamName": "Real Betis Balompié",
           "shortName": "Real Betis",
           "crest": "assets/teams/laliga/90.png",
-          "rawScore": 1.0598,
-          "probability": 0.0425,
+          "rawScore": 1.3219,
+          "probability": 0.0558,
           "confidence": 0.7563,
           "features": {
-            "pointsPerGame": 1.8667,
-            "pointsGapAdjusted": 0.6222,
-            "goalDiffPerGame": 0.2667,
+            "pointsPerGame": 2,
+            "pointsGapAdjusted": 0.6667,
+            "goalDiffPerGame": 0.3333,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0046
+            "remainingScheduleAdvantage": 0.0375
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0097,
-          "probabilityDelta7d": -0.012
+          "probabilityDeltaPrevious": 0.0133,
+          "probabilityDelta7d": 0.0013
         },
         {
           "teamId": 559,
           "teamName": "Sevilla FC",
           "shortName": "Sevilla FC",
           "crest": "assets/teams/laliga/559.png",
-          "rawScore": 0.5329,
+          "rawScore": 0.5242,
           "probability": 0.0251,
           "confidence": 0.7479,
           "features": {
@@ -11581,12 +11581,12 @@
             "pointsGapAdjusted": 0.4889,
             "goalDiffPerGame": 0,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0967
+            "remainingScheduleAdvantage": 0.0973
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0082,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0106
         },
         {
@@ -11594,28 +11594,28 @@
           "teamName": "Villarreal CF",
           "shortName": "Villarreal",
           "crest": "assets/teams/laliga/94.png",
-          "rawScore": 0.3096,
-          "probability": 0.0201,
+          "rawScore": 0.3044,
+          "probability": 0.0202,
           "confidence": 0.7563,
           "features": {
             "pointsPerGame": 1.4,
             "pointsGapAdjusted": 0.4667,
             "goalDiffPerGame": 0.2667,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0032
+            "remainingScheduleAdvantage": -0.0027
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0084,
-          "probabilityDelta7d": -0.0055
+          "probabilityDeltaPrevious": 0.0001,
+          "probabilityDelta7d": -0.0054
         },
         {
           "teamId": 77,
           "teamName": "Athletic Club",
           "shortName": "Athletic",
           "crest": "assets/teams/laliga/77.png",
-          "rawScore": 0.297,
+          "rawScore": 0.2876,
           "probability": 0.0198,
           "confidence": 0.7479,
           "features": {
@@ -11623,12 +11623,12 @@
             "pointsGapAdjusted": 0.4444,
             "goalDiffPerGame": 0.2857,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": -0.0091
+            "remainingScheduleAdvantage": -0.014
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0077,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0108
         },
         {
@@ -11636,7 +11636,7 @@
           "teamName": "Deportivo Alavés",
           "shortName": "Alavés",
           "crest": "assets/teams/laliga/263.png",
-          "rawScore": 0.1733,
+          "rawScore": 0.1624,
           "probability": 0.0175,
           "confidence": 0.7563,
           "features": {
@@ -11644,55 +11644,29 @@
             "pointsGapAdjusted": 0.4444,
             "goalDiffPerGame": 0.0667,
             "recentPpg": 0,
-            "remainingScheduleAdvantage": 0.0277
+            "remainingScheduleAdvantage": 0.0224
           },
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0077,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0103
         }
       ],
       "dataQuality": {
         "status": "ok",
         "warnings": [
-          "Odds unavailable: The Odds API soccer_spain_la_liga returned 422",
-          "Match odds Unmatched teams: Deportivo La Coruña"
+          "Match odds Unmatched teams: Deportivo La Coruña",
+          "Odds unavailable: The Odds API soccer_spain_la_liga returned 422"
         ],
-        "standingsUpdatedAt": "2026-12-06T21:53:06.154Z",
-        "matchesUpdatedAt": "2026-12-06T21:53:06.154Z"
+        "standingsUpdatedAt": "2026-12-07T11:33:28.986Z",
+        "matchesUpdatedAt": "2026-12-07T11:33:28.986Z"
       },
       "matchOdds": {
         "leagueId": "laliga",
-        "fetchedAt": "2026-12-06T21:54:16.101Z",
+        "fetchedAt": "2026-12-07T11:34:40.587Z",
         "source": "the-odds-api",
         "matches": [
-          {
-            "matchId": 564771,
-            "utcDate": "2026-12-06T20:00:00Z",
-            "homeTeamId": 78,
-            "awayTeamId": 90,
-            "homeTeamName": "Club Atlético de Madrid",
-            "awayTeamName": "Real Betis Balompié",
-            "outcomes": [
-              {
-                "name": "Atlético Madrid",
-                "oddsDecimal": 4.2241,
-                "impliedProbability": 0.2367
-              },
-              {
-                "name": "Real Betis",
-                "oddsDecimal": 10.5577,
-                "impliedProbability": 0.0947
-              },
-              {
-                "name": "Draw",
-                "oddsDecimal": 1.4958,
-                "impliedProbability": 0.6685
-              }
-            ],
-            "bookmakerCount": 28
-          },
           {
             "matchId": 564769,
             "utcDate": "2026-12-07T20:00:00Z",
@@ -11703,18 +11677,18 @@
             "outcomes": [
               {
                 "name": "Málaga",
-                "oddsDecimal": 7.39,
-                "impliedProbability": 0.1353
+                "oddsDecimal": 7.4477,
+                "impliedProbability": 0.1343
               },
               {
                 "name": "Sevilla",
-                "oddsDecimal": 1.5227,
-                "impliedProbability": 0.6567
+                "oddsDecimal": 1.5171,
+                "impliedProbability": 0.6592
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.8084,
-                "impliedProbability": 0.208
+                "oddsDecimal": 4.8408,
+                "impliedProbability": 0.2066
               }
             ],
             "bookmakerCount": 38
@@ -11729,18 +11703,18 @@
             "outcomes": [
               {
                 "name": "Elche CF",
-                "oddsDecimal": 3.4254,
-                "impliedProbability": 0.2919
+                "oddsDecimal": 3.4329,
+                "impliedProbability": 0.2913
               },
               {
                 "name": "Sevilla",
-                "oddsDecimal": 2.3408,
-                "impliedProbability": 0.4272
+                "oddsDecimal": 2.339,
+                "impliedProbability": 0.4275
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.5605,
-                "impliedProbability": 0.2809
+                "oddsDecimal": 3.5566,
+                "impliedProbability": 0.2812
               }
             ],
             "bookmakerCount": 38
@@ -11755,18 +11729,18 @@
             "outcomes": [
               {
                 "name": "Alavés",
-                "oddsDecimal": 2.8465,
-                "impliedProbability": 0.3513
+                "oddsDecimal": 2.8441,
+                "impliedProbability": 0.3516
               },
               {
                 "name": "Levante",
-                "oddsDecimal": 2.7236,
-                "impliedProbability": 0.3672
+                "oddsDecimal": 2.7348,
+                "impliedProbability": 0.3657
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.5521,
-                "impliedProbability": 0.2815
+                "oddsDecimal": 3.5369,
+                "impliedProbability": 0.2827
               }
             ],
             "bookmakerCount": 38
@@ -11781,17 +11755,17 @@
             "outcomes": [
               {
                 "name": "Rayo Vallecano",
-                "oddsDecimal": 5.028,
+                "oddsDecimal": 5.0264,
                 "impliedProbability": 0.1989
               },
               {
                 "name": "Villarreal",
-                "oddsDecimal": 1.7358,
-                "impliedProbability": 0.5761
+                "oddsDecimal": 1.7361,
+                "impliedProbability": 0.576
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.4446,
+                "oddsDecimal": 4.4436,
                 "impliedProbability": 0.225
               }
             ],
@@ -11807,18 +11781,18 @@
             "outcomes": [
               {
                 "name": "Barcelona",
-                "oddsDecimal": 1.2253,
-                "impliedProbability": 0.8161
+                "oddsDecimal": 1.2239,
+                "impliedProbability": 0.817
               },
               {
                 "name": "Málaga",
-                "oddsDecimal": 13.5514,
-                "impliedProbability": 0.0738
+                "oddsDecimal": 13.6031,
+                "impliedProbability": 0.0735
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 9.0827,
-                "impliedProbability": 0.1101
+                "oddsDecimal": 9.1372,
+                "impliedProbability": 0.1094
               }
             ],
             "bookmakerCount": 38
@@ -11833,18 +11807,18 @@
             "outcomes": [
               {
                 "name": "Real Betis",
-                "oddsDecimal": 1.4743,
-                "impliedProbability": 0.6783
+                "oddsDecimal": 1.4642,
+                "impliedProbability": 0.683
               },
               {
                 "name": "Real Racing Club de Santander",
-                "oddsDecimal": 6.7647,
-                "impliedProbability": 0.1478
+                "oddsDecimal": 6.8934,
+                "impliedProbability": 0.1451
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 5.7503,
-                "impliedProbability": 0.1739
+                "oddsDecimal": 5.8155,
+                "impliedProbability": 0.172
               }
             ],
             "bookmakerCount": 38
@@ -11859,21 +11833,21 @@
             "outcomes": [
               {
                 "name": "Atlético Madrid",
-                "oddsDecimal": 1.3946,
-                "impliedProbability": 0.7171
+                "oddsDecimal": 1.3931,
+                "impliedProbability": 0.7178
               },
               {
                 "name": "Valencia",
-                "oddsDecimal": 9.5752,
+                "oddsDecimal": 9.5757,
                 "impliedProbability": 0.1044
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 5.6022,
-                "impliedProbability": 0.1785
+                "oddsDecimal": 5.6253,
+                "impliedProbability": 0.1778
               }
             ],
-            "bookmakerCount": 35
+            "bookmakerCount": 36
           },
           {
             "matchId": 564786,
@@ -11885,21 +11859,21 @@
             "outcomes": [
               {
                 "name": "Getafe",
-                "oddsDecimal": 5.8377,
-                "impliedProbability": 0.1713
+                "oddsDecimal": 5.7626,
+                "impliedProbability": 0.1735
               },
               {
                 "name": "Real Sociedad",
-                "oddsDecimal": 1.6707,
-                "impliedProbability": 0.5986
+                "oddsDecimal": 1.6749,
+                "impliedProbability": 0.5971
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.345,
-                "impliedProbability": 0.2301
+                "oddsDecimal": 4.3592,
+                "impliedProbability": 0.2294
               }
             ],
-            "bookmakerCount": 35
+            "bookmakerCount": 37
           },
           {
             "matchId": 564780,
@@ -11911,21 +11885,21 @@
             "outcomes": [
               {
                 "name": "CA Osasuna",
-                "oddsDecimal": 15.86,
-                "impliedProbability": 0.0631
+                "oddsDecimal": 15.9571,
+                "impliedProbability": 0.0627
               },
               {
                 "name": "Real Madrid",
-                "oddsDecimal": 1.2054,
-                "impliedProbability": 0.8296
+                "oddsDecimal": 1.2052,
+                "impliedProbability": 0.8298
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 9.3173,
-                "impliedProbability": 0.1073
+                "oddsDecimal": 9.2961,
+                "impliedProbability": 0.1076
               }
             ],
-            "bookmakerCount": 35
+            "bookmakerCount": 36
           },
           {
             "matchId": 564778,
@@ -11937,21 +11911,21 @@
             "outcomes": [
               {
                 "name": "Celta Vigo",
-                "oddsDecimal": 2.9214,
-                "impliedProbability": 0.3423
+                "oddsDecimal": 2.9146,
+                "impliedProbability": 0.3431
               },
               {
                 "name": "Espanyol",
-                "oddsDecimal": 2.7546,
-                "impliedProbability": 0.363
+                "oddsDecimal": 2.7528,
+                "impliedProbability": 0.3633
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.3936,
-                "impliedProbability": 0.2947
+                "oddsDecimal": 3.4057,
+                "impliedProbability": 0.2936
               }
             ],
-            "bookmakerCount": 32
+            "bookmakerCount": 34
           },
           {
             "matchId": 564797,
@@ -11963,21 +11937,21 @@
             "outcomes": [
               {
                 "name": "Real Racing Club de Santander",
-                "oddsDecimal": 6.016,
-                "impliedProbability": 0.1662
+                "oddsDecimal": 5.1992,
+                "impliedProbability": 0.1923
               },
               {
                 "name": "Sevilla",
-                "oddsDecimal": 1.586,
-                "impliedProbability": 0.6305
+                "oddsDecimal": 1.7127,
+                "impliedProbability": 0.5839
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.92,
-                "impliedProbability": 0.2032
+                "oddsDecimal": 4.4686,
+                "impliedProbability": 0.2238
               }
             ],
-            "bookmakerCount": 16
+            "bookmakerCount": 17
           },
           {
             "matchId": 564791,
@@ -11989,18 +11963,18 @@
             "outcomes": [
               {
                 "name": "Espanyol",
-                "oddsDecimal": 3.5742,
-                "impliedProbability": 0.2798
+                "oddsDecimal": 3.4709,
+                "impliedProbability": 0.2881
               },
               {
                 "name": "Valencia",
-                "oddsDecimal": 2.2958,
-                "impliedProbability": 0.4356
+                "oddsDecimal": 2.289,
+                "impliedProbability": 0.4369
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.5133,
-                "impliedProbability": 0.2846
+                "oddsDecimal": 3.636,
+                "impliedProbability": 0.275
               }
             ],
             "bookmakerCount": 17
@@ -12015,21 +11989,21 @@
             "outcomes": [
               {
                 "name": "CA Osasuna",
-                "oddsDecimal": 2.8016,
-                "impliedProbability": 0.3569
+                "oddsDecimal": 2.9202,
+                "impliedProbability": 0.3424
               },
               {
                 "name": "Villarreal",
-                "oddsDecimal": 2.6035,
-                "impliedProbability": 0.3841
+                "oddsDecimal": 2.5345,
+                "impliedProbability": 0.3946
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.8615,
-                "impliedProbability": 0.259
+                "oddsDecimal": 3.8023,
+                "impliedProbability": 0.263
               }
             ],
-            "bookmakerCount": 15
+            "bookmakerCount": 18
           },
           {
             "matchId": 564793,
@@ -12041,21 +12015,21 @@
             "outcomes": [
               {
                 "name": "Barcelona",
-                "oddsDecimal": 1.1718,
-                "impliedProbability": 0.8534
+                "oddsDecimal": 1.193,
+                "impliedProbability": 0.8382
               },
               {
                 "name": "Real Sociedad",
-                "oddsDecimal": 17.5694,
-                "impliedProbability": 0.0569
+                "oddsDecimal": 15.5301,
+                "impliedProbability": 0.0644
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 11.1447,
-                "impliedProbability": 0.0897
+                "oddsDecimal": 10.2656,
+                "impliedProbability": 0.0974
               }
             ],
-            "bookmakerCount": 15
+            "bookmakerCount": 18
           },
           {
             "matchId": 564795,
@@ -12067,21 +12041,21 @@
             "outcomes": [
               {
                 "name": "Málaga",
-                "oddsDecimal": 5.3068,
-                "impliedProbability": 0.1884
+                "oddsDecimal": 4.4805,
+                "impliedProbability": 0.2232
               },
               {
                 "name": "Rayo Vallecano",
-                "oddsDecimal": 1.7254,
-                "impliedProbability": 0.5796
+                "oddsDecimal": 1.8146,
+                "impliedProbability": 0.5511
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.3108,
-                "impliedProbability": 0.232
+                "oddsDecimal": 4.4301,
+                "impliedProbability": 0.2257
               }
             ],
-            "bookmakerCount": 14
+            "bookmakerCount": 18
           },
           {
             "matchId": 564794,
@@ -12093,21 +12067,21 @@
             "outcomes": [
               {
                 "name": "Atlético Madrid",
-                "oddsDecimal": 2.0051,
-                "impliedProbability": 0.4987
+                "oddsDecimal": 2.0218,
+                "impliedProbability": 0.4946
               },
               {
                 "name": "Celta Vigo",
-                "oddsDecimal": 4.2192,
-                "impliedProbability": 0.237
+                "oddsDecimal": 4.1766,
+                "impliedProbability": 0.2394
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.7843,
-                "impliedProbability": 0.2642
+                "oddsDecimal": 3.76,
+                "impliedProbability": 0.266
               }
             ],
-            "bookmakerCount": 14
+            "bookmakerCount": 17
           },
           {
             "matchId": 564790,
@@ -12119,21 +12093,21 @@
             "outcomes": [
               {
                 "name": "Alavés",
-                "oddsDecimal": 1.8669,
-                "impliedProbability": 0.5356
+                "oddsDecimal": 1.967,
+                "impliedProbability": 0.5084
               },
               {
                 "name": "Elche CF",
-                "oddsDecimal": 4.6769,
-                "impliedProbability": 0.2138
+                "oddsDecimal": 4.0148,
+                "impliedProbability": 0.2491
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.9913,
-                "impliedProbability": 0.2505
+                "oddsDecimal": 4.1233,
+                "impliedProbability": 0.2425
               }
             ],
-            "bookmakerCount": 15
+            "bookmakerCount": 20
           },
           {
             "matchId": 564789,
@@ -12145,21 +12119,21 @@
             "outcomes": [
               {
                 "name": "Getafe",
-                "oddsDecimal": 2.3538,
-                "impliedProbability": 0.4248
+                "oddsDecimal": 2.3719,
+                "impliedProbability": 0.4216
               },
               {
                 "name": "Levante",
-                "oddsDecimal": 3.3805,
-                "impliedProbability": 0.2958
+                "oddsDecimal": 3.3831,
+                "impliedProbability": 0.2956
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.5797,
-                "impliedProbability": 0.2793
+                "oddsDecimal": 3.5359,
+                "impliedProbability": 0.2828
               }
             ],
-            "bookmakerCount": 14
+            "bookmakerCount": 18
           },
           {
             "matchId": 564788,
@@ -12171,163 +12145,163 @@
             "outcomes": [
               {
                 "name": "Athletic Bilbao",
-                "oddsDecimal": 2.1705,
-                "impliedProbability": 0.4607
+                "oddsDecimal": 2.1784,
+                "impliedProbability": 0.4591
               },
               {
                 "name": "Real Betis",
-                "oddsDecimal": 3.6197,
-                "impliedProbability": 0.2763
+                "oddsDecimal": 3.5701,
+                "impliedProbability": 0.2801
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.8021,
-                "impliedProbability": 0.263
+                "oddsDecimal": 3.8338,
+                "impliedProbability": 0.2608
               }
             ],
-            "bookmakerCount": 14
+            "bookmakerCount": 16
           }
         ],
         "teamSchedules": [
           {
-            "teamId": 81,
-            "teamName": "FC Barcelona",
-            "matches": 2,
-            "expectedPoints": 5.2083,
-            "expectedPpg": 2.6042
-          },
-          {
             "teamId": 86,
             "teamName": "Real Madrid CF",
             "matches": 1,
-            "expectedPoints": 2.5961,
-            "expectedPpg": 2.5961
+            "expectedPoints": 2.597,
+            "expectedPpg": 2.597
+          },
+          {
+            "teamId": 81,
+            "teamName": "FC Barcelona",
+            "matches": 2,
+            "expectedPoints": 5.1724,
+            "expectedPpg": 2.5862
+          },
+          {
+            "teamId": 78,
+            "teamName": "Club Atlético de Madrid",
+            "matches": 2,
+            "expectedPoints": 4.081,
+            "expectedPpg": 2.0405
           },
           {
             "teamId": 559,
             "teamName": "Sevilla FC",
             "matches": 3,
-            "expectedPoints": 5.8353,
-            "expectedPpg": 1.9451
-          },
-          {
-            "teamId": 78,
-            "teamName": "Club Atlético de Madrid",
-            "matches": 3,
-            "expectedPoints": 5.4687,
-            "expectedPpg": 1.8229
+            "expectedPoints": 5.7234,
+            "expectedPpg": 1.9078
           },
           {
             "teamId": 94,
             "teamName": "Villarreal CF",
             "matches": 2,
-            "expectedPoints": 3.3646,
-            "expectedPpg": 1.6823
+            "expectedPoints": 3.3998,
+            "expectedPpg": 1.6999
           },
           {
             "teamId": 77,
             "teamName": "Athletic Club",
             "matches": 1,
-            "expectedPoints": 1.6451,
-            "expectedPpg": 1.6451
-          },
-          {
-            "teamId": 82,
-            "teamName": "Getafe CF",
-            "matches": 2,
-            "expectedPoints": 2.2977,
-            "expectedPpg": 1.1489
+            "expectedPoints": 1.6381,
+            "expectedPpg": 1.6381
           },
           {
             "teamId": 558,
             "teamName": "RC Celta de Vigo",
             "matches": 2,
-            "expectedPoints": 2.2968,
-            "expectedPpg": 1.1484
+            "expectedPoints": 2.3071,
+            "expectedPpg": 1.1536
           },
           {
-            "teamId": 95,
-            "teamName": "Valencia CF",
+            "teamId": 82,
+            "teamName": "Getafe CF",
             "matches": 2,
-            "expectedPoints": 2.0831,
-            "expectedPpg": 1.0416
+            "expectedPoints": 2.2975,
+            "expectedPpg": 1.1488
           },
           {
             "teamId": 285,
             "teamName": "Elche CF",
             "matches": 2,
-            "expectedPoints": 2.0485,
-            "expectedPpg": 1.0242
+            "expectedPoints": 2.1449,
+            "expectedPpg": 1.0724
+          },
+          {
+            "teamId": 95,
+            "teamName": "Valencia CF",
+            "matches": 2,
+            "expectedPoints": 2.0767,
+            "expectedPpg": 1.0384
           },
           {
             "teamId": 79,
             "teamName": "CA Osasuna",
             "matches": 2,
-            "expectedPoints": 1.6263,
-            "expectedPpg": 0.8131
+            "expectedPoints": 1.5859,
+            "expectedPpg": 0.793
           },
           {
             "teamId": 5335,
             "teamName": "Real Racing Club de Santander",
             "matches": 2,
-            "expectedPoints": 1.3191,
-            "expectedPpg": 0.6596
+            "expectedPoints": 1.408,
+            "expectedPpg": 0.704
           },
           {
             "teamId": 84,
             "teamName": "Málaga CF",
             "matches": 3,
-            "expectedPoints": 1.7426,
-            "expectedPpg": 0.5809
-          },
-          {
-            "teamId": 90,
-            "teamName": "Real Betis Balompié",
-            "matches": 3,
-            "expectedPoints": 1.1054,
-            "expectedPpg": 0.3685
+            "expectedPoints": 1.8347,
+            "expectedPpg": 0.6116
           },
           {
             "teamId": 80,
             "teamName": "RCD Espanyol de Barcelona",
             "matches": 2,
-            "expectedPoints": 0.5793,
-            "expectedPpg": 0.2897
+            "expectedPoints": 0.5686,
+            "expectedPpg": 0.2843
           },
           {
             "teamId": 88,
             "teamName": "Levante UD",
             "matches": 2,
-            "expectedPoints": 0.5608,
-            "expectedPpg": 0.2804
+            "expectedPoints": 0.5655,
+            "expectedPpg": 0.2828
           },
           {
             "teamId": 263,
             "teamName": "Deportivo Alavés",
             "matches": 2,
-            "expectedPoints": 0.532,
-            "expectedPpg": 0.266
+            "expectedPoints": 0.5252,
+            "expectedPpg": 0.2626
           },
           {
             "teamId": 87,
             "teamName": "Rayo Vallecano de Madrid",
             "matches": 2,
-            "expectedPoints": 0.457,
-            "expectedPpg": 0.2285
+            "expectedPoints": 0.4507,
+            "expectedPpg": 0.2254
+          },
+          {
+            "teamId": 90,
+            "teamName": "Real Betis Balompié",
+            "matches": 2,
+            "expectedPoints": 0.4328,
+            "expectedPpg": 0.2164
           },
           {
             "teamId": 92,
             "teamName": "Real Sociedad de Fútbol",
             "matches": 2,
-            "expectedPoints": 0.3198,
-            "expectedPpg": 0.1599
+            "expectedPoints": 0.3268,
+            "expectedPpg": 0.1634
           }
         ],
         "dataQuality": {
-          "bookmakerCount": 527,
-          "matchedOutcomeCount": 60,
+          "bookmakerCount": 530,
+          "matchedOutcomeCount": 57,
           "unmatchedOutcomeCount": 2,
-          "coverageRatio": 0.0866,
+          "coverageRatio": 0.0826,
           "warnings": [
             "Unmatched teams: Deportivo La Coruña"
           ]
@@ -16324,7 +16298,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0022,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.013
         },
         {
@@ -16345,7 +16319,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0131,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0129
         },
         {
@@ -16366,7 +16340,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0044,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0117
         },
         {
@@ -16387,7 +16361,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0016,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.008
         },
         {
@@ -16408,7 +16382,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0005,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0174
         },
         {
@@ -16429,7 +16403,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0007,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0125
         },
         {
@@ -16450,7 +16424,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0007,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0062
         },
         {
@@ -16471,7 +16445,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.001,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0065
         },
         {
@@ -16492,7 +16466,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0008,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0065
         },
         {
@@ -16513,7 +16487,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0076,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0055
         },
         {
@@ -16534,7 +16508,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.003,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0027
         },
         {
@@ -16555,7 +16529,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0056,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.008
         },
         {
@@ -16576,7 +16550,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.001,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.005
         },
         {
@@ -16597,7 +16571,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0016,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0061
         },
         {
@@ -16618,7 +16592,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0008,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0014
         },
         {
@@ -16639,7 +16613,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.001,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0022
         },
         {
@@ -16660,7 +16634,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0006,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0024
         },
         {
@@ -16681,7 +16655,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0004,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0022
         }
       ],
@@ -16704,7 +16678,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0022,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.013
         },
         {
@@ -16725,7 +16699,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0131,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0129
         },
         {
@@ -16746,7 +16720,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0044,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0117
         },
         {
@@ -16767,7 +16741,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0016,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.008
         },
         {
@@ -16788,7 +16762,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0005,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0174
         },
         {
@@ -16809,7 +16783,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0007,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0125
         },
         {
@@ -16830,7 +16804,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0007,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0062
         },
         {
@@ -16851,7 +16825,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.001,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0065
         }
       ],
@@ -16860,12 +16834,12 @@
         "warnings": [
           "Odds unavailable: The Odds API soccer_germany_bundesliga returned 422"
         ],
-        "standingsUpdatedAt": "2026-12-06T21:53:06.154Z",
-        "matchesUpdatedAt": "2026-12-06T21:53:06.154Z"
+        "standingsUpdatedAt": "2026-12-07T11:33:28.986Z",
+        "matchesUpdatedAt": "2026-12-07T11:33:28.986Z"
       },
       "matchOdds": {
         "leagueId": "bundesliga",
-        "fetchedAt": "2026-12-06T21:54:17.183Z",
+        "fetchedAt": "2026-12-07T11:34:41.786Z",
         "source": "the-odds-api",
         "matches": [
           {
@@ -16878,18 +16852,18 @@
             "outcomes": [
               {
                 "name": "FC Schalke 04",
-                "oddsDecimal": 3.229,
-                "impliedProbability": 0.3097
+                "oddsDecimal": 3.1419,
+                "impliedProbability": 0.3183
               },
               {
                 "name": "Hamburger SV",
-                "oddsDecimal": 2.3709,
-                "impliedProbability": 0.4218
+                "oddsDecimal": 2.4187,
+                "impliedProbability": 0.4135
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.7241,
-                "impliedProbability": 0.2685
+                "oddsDecimal": 3.7276,
+                "impliedProbability": 0.2683
               }
             ],
             "bookmakerCount": 40
@@ -16904,18 +16878,18 @@
             "outcomes": [
               {
                 "name": "1. FC Köln",
-                "oddsDecimal": 3.856,
-                "impliedProbability": 0.2593
+                "oddsDecimal": 3.8005,
+                "impliedProbability": 0.2631
               },
               {
                 "name": "RB Leipzig",
-                "oddsDecimal": 1.9427,
-                "impliedProbability": 0.5148
+                "oddsDecimal": 1.962,
+                "impliedProbability": 0.5097
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.4265,
-                "impliedProbability": 0.2259
+                "oddsDecimal": 4.4014,
+                "impliedProbability": 0.2272
               }
             ],
             "bookmakerCount": 40
@@ -16930,18 +16904,18 @@
             "outcomes": [
               {
                 "name": "Augsburg",
-                "oddsDecimal": 6.1117,
-                "impliedProbability": 0.1636
+                "oddsDecimal": 5.8131,
+                "impliedProbability": 0.172
               },
               {
                 "name": "Borussia Dortmund",
-                "oddsDecimal": 1.537,
-                "impliedProbability": 0.6506
+                "oddsDecimal": 1.5694,
+                "impliedProbability": 0.6372
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 5.3833,
-                "impliedProbability": 0.1858
+                "oddsDecimal": 5.2415,
+                "impliedProbability": 0.1908
               }
             ],
             "bookmakerCount": 40
@@ -16956,18 +16930,18 @@
             "outcomes": [
               {
                 "name": "Elversberg",
-                "oddsDecimal": 3.0754,
-                "impliedProbability": 0.3252
+                "oddsDecimal": 3.0264,
+                "impliedProbability": 0.3304
               },
               {
                 "name": "SC Paderborn",
-                "oddsDecimal": 2.3518,
-                "impliedProbability": 0.4252
+                "oddsDecimal": 2.3885,
+                "impliedProbability": 0.4187
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.006,
-                "impliedProbability": 0.2496
+                "oddsDecimal": 3.9855,
+                "impliedProbability": 0.2509
               }
             ],
             "bookmakerCount": 40
@@ -16982,18 +16956,18 @@
             "outcomes": [
               {
                 "name": "Union Berlin",
-                "oddsDecimal": 7.6191,
-                "impliedProbability": 0.1312
+                "oddsDecimal": 7.3989,
+                "impliedProbability": 0.1352
               },
               {
                 "name": "VfB Stuttgart",
-                "oddsDecimal": 1.4247,
-                "impliedProbability": 0.7019
+                "oddsDecimal": 1.4385,
+                "impliedProbability": 0.6952
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 5.9928,
-                "impliedProbability": 0.1669
+                "oddsDecimal": 5.894,
+                "impliedProbability": 0.1697
               }
             ],
             "bookmakerCount": 40
@@ -17008,18 +16982,18 @@
             "outcomes": [
               {
                 "name": "Borussia Monchengladbach",
-                "oddsDecimal": 2.9713,
-                "impliedProbability": 0.3366
+                "oddsDecimal": 2.9679,
+                "impliedProbability": 0.3369
               },
               {
                 "name": "Eintracht Frankfurt",
-                "oddsDecimal": 2.3954,
-                "impliedProbability": 0.4175
+                "oddsDecimal": 2.3912,
+                "impliedProbability": 0.4182
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.0652,
-                "impliedProbability": 0.246
+                "oddsDecimal": 4.0838,
+                "impliedProbability": 0.2449
               }
             ],
             "bookmakerCount": 40
@@ -17034,21 +17008,21 @@
             "outcomes": [
               {
                 "name": "FSV Mainz 05",
-                "oddsDecimal": 2.6505,
-                "impliedProbability": 0.3773
+                "oddsDecimal": 2.6359,
+                "impliedProbability": 0.3794
               },
               {
                 "name": "SC Freiburg",
-                "oddsDecimal": 2.7806,
-                "impliedProbability": 0.3596
+                "oddsDecimal": 2.8004,
+                "impliedProbability": 0.3571
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.8011,
-                "impliedProbability": 0.2631
+                "oddsDecimal": 3.7946,
+                "impliedProbability": 0.2635
               }
             ],
-            "bookmakerCount": 37
+            "bookmakerCount": 39
           },
           {
             "matchId": 565891,
@@ -17060,21 +17034,21 @@
             "outcomes": [
               {
                 "name": "Bayern Munich",
-                "oddsDecimal": 1.5768,
-                "impliedProbability": 0.6342
+                "oddsDecimal": 1.588,
+                "impliedProbability": 0.6297
               },
               {
                 "name": "TSG Hoffenheim",
-                "oddsDecimal": 5.5477,
-                "impliedProbability": 0.1803
+                "oddsDecimal": 5.4423,
+                "impliedProbability": 0.1837
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 5.3898,
-                "impliedProbability": 0.1855
+                "oddsDecimal": 5.3604,
+                "impliedProbability": 0.1866
               }
             ],
-            "bookmakerCount": 37
+            "bookmakerCount": 39
           },
           {
             "matchId": 565885,
@@ -17086,21 +17060,21 @@
             "outcomes": [
               {
                 "name": "Bayer Leverkusen",
-                "oddsDecimal": 1.9845,
-                "impliedProbability": 0.5039
+                "oddsDecimal": 1.9692,
+                "impliedProbability": 0.5078
               },
               {
                 "name": "Werder Bremen",
-                "oddsDecimal": 3.7445,
-                "impliedProbability": 0.2671
+                "oddsDecimal": 3.7889,
+                "impliedProbability": 0.2639
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.366,
-                "impliedProbability": 0.229
+                "oddsDecimal": 4.3814,
+                "impliedProbability": 0.2282
               }
             ],
-            "bookmakerCount": 37
+            "bookmakerCount": 39
           },
           {
             "matchId": 565894,
@@ -17112,21 +17086,21 @@
             "outcomes": [
               {
                 "name": "Bayern Munich",
-                "oddsDecimal": 1.2752,
-                "impliedProbability": 0.7842
+                "oddsDecimal": 1.288,
+                "impliedProbability": 0.7764
               },
               {
                 "name": "Werder Bremen",
-                "oddsDecimal": 10.4342,
-                "impliedProbability": 0.0958
+                "oddsDecimal": 9.7396,
+                "impliedProbability": 0.1027
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 8.3371,
-                "impliedProbability": 0.1199
+                "oddsDecimal": 8.2691,
+                "impliedProbability": 0.1209
               }
             ],
-            "bookmakerCount": 18
+            "bookmakerCount": 22
           },
           {
             "matchId": 565899,
@@ -17138,21 +17112,21 @@
             "outcomes": [
               {
                 "name": "1. FC Köln",
-                "oddsDecimal": 4.5002,
-                "impliedProbability": 0.2222
+                "oddsDecimal": 4.2113,
+                "impliedProbability": 0.2375
               },
               {
                 "name": "FSV Mainz 05",
-                "oddsDecimal": 1.8186,
-                "impliedProbability": 0.5499
+                "oddsDecimal": 1.905,
+                "impliedProbability": 0.5249
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.3876,
-                "impliedProbability": 0.2279
+                "oddsDecimal": 4.2088,
+                "impliedProbability": 0.2376
               }
             ],
-            "bookmakerCount": 16
+            "bookmakerCount": 21
           },
           {
             "matchId": 565901,
@@ -17164,21 +17138,21 @@
             "outcomes": [
               {
                 "name": "Augsburg",
-                "oddsDecimal": 1.9199,
-                "impliedProbability": 0.5209
+                "oddsDecimal": 2.0106,
+                "impliedProbability": 0.4974
               },
               {
                 "name": "SC Paderborn",
-                "oddsDecimal": 3.9846,
-                "impliedProbability": 0.251
+                "oddsDecimal": 3.8032,
+                "impliedProbability": 0.2629
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.3826,
-                "impliedProbability": 0.2282
+                "oddsDecimal": 4.1721,
+                "impliedProbability": 0.2397
               }
             ],
-            "bookmakerCount": 15
+            "bookmakerCount": 21
           },
           {
             "matchId": 565896,
@@ -17190,21 +17164,21 @@
             "outcomes": [
               {
                 "name": "Bayer Leverkusen",
-                "oddsDecimal": 1.5881,
-                "impliedProbability": 0.6297
+                "oddsDecimal": 1.6029,
+                "impliedProbability": 0.6239
               },
               {
                 "name": "Eintracht Frankfurt",
-                "oddsDecimal": 5.4501,
-                "impliedProbability": 0.1835
+                "oddsDecimal": 5.317,
+                "impliedProbability": 0.1881
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 5.3522,
-                "impliedProbability": 0.1868
+                "oddsDecimal": 5.318,
+                "impliedProbability": 0.188
               }
             ],
-            "bookmakerCount": 15
+            "bookmakerCount": 21
           },
           {
             "matchId": 565895,
@@ -17216,21 +17190,21 @@
             "outcomes": [
               {
                 "name": "Elversberg",
-                "oddsDecimal": 2.2329,
-                "impliedProbability": 0.4478
+                "oddsDecimal": 2.1443,
+                "impliedProbability": 0.4663
               },
               {
                 "name": "Hamburger SV",
-                "oddsDecimal": 3.4219,
-                "impliedProbability": 0.2922
+                "oddsDecimal": 3.5601,
+                "impliedProbability": 0.2809
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.8473,
-                "impliedProbability": 0.2599
+                "oddsDecimal": 3.9563,
+                "impliedProbability": 0.2528
               }
             ],
-            "bookmakerCount": 16
+            "bookmakerCount": 21
           },
           {
             "matchId": 565898,
@@ -17242,21 +17216,21 @@
             "outcomes": [
               {
                 "name": "Borussia Dortmund",
-                "oddsDecimal": 3.0603,
-                "impliedProbability": 0.3268
+                "oddsDecimal": 3.0487,
+                "impliedProbability": 0.328
               },
               {
                 "name": "RB Leipzig",
-                "oddsDecimal": 2.3472,
-                "impliedProbability": 0.426
+                "oddsDecimal": 2.3847,
+                "impliedProbability": 0.4193
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.0454,
-                "impliedProbability": 0.2472
+                "oddsDecimal": 3.9582,
+                "impliedProbability": 0.2526
               }
             ],
-            "bookmakerCount": 16
+            "bookmakerCount": 21
           },
           {
             "matchId": 565897,
@@ -17268,21 +17242,21 @@
             "outcomes": [
               {
                 "name": "SC Freiburg",
-                "oddsDecimal": 2.2236,
-                "impliedProbability": 0.4497
+                "oddsDecimal": 2.2858,
+                "impliedProbability": 0.4375
               },
               {
                 "name": "VfB Stuttgart",
-                "oddsDecimal": 3.3689,
-                "impliedProbability": 0.2968
+                "oddsDecimal": 3.2804,
+                "impliedProbability": 0.3048
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.9456,
-                "impliedProbability": 0.2534
+                "oddsDecimal": 3.8809,
+                "impliedProbability": 0.2577
               }
             ],
-            "bookmakerCount": 17
+            "bookmakerCount": 19
           },
           {
             "matchId": 565900,
@@ -17294,21 +17268,21 @@
             "outcomes": [
               {
                 "name": "TSG Hoffenheim",
-                "oddsDecimal": 2.0129,
-                "impliedProbability": 0.4968
+                "oddsDecimal": 2.0438,
+                "impliedProbability": 0.4893
               },
               {
                 "name": "Union Berlin",
-                "oddsDecimal": 3.6102,
-                "impliedProbability": 0.277
+                "oddsDecimal": 3.6429,
+                "impliedProbability": 0.2745
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.4207,
-                "impliedProbability": 0.2262
+                "oddsDecimal": 4.2336,
+                "impliedProbability": 0.2362
               }
             ],
-            "bookmakerCount": 16
+            "bookmakerCount": 19
           },
           {
             "matchId": 565893,
@@ -17320,21 +17294,21 @@
             "outcomes": [
               {
                 "name": "Borussia Monchengladbach",
-                "oddsDecimal": 2.9951,
-                "impliedProbability": 0.3339
+                "oddsDecimal": 2.9838,
+                "impliedProbability": 0.3351
               },
               {
                 "name": "FC Schalke 04",
-                "oddsDecimal": 2.436,
-                "impliedProbability": 0.4105
+                "oddsDecimal": 2.4411,
+                "impliedProbability": 0.4096
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.9121,
-                "impliedProbability": 0.2556
+                "oddsDecimal": 3.9183,
+                "impliedProbability": 0.2552
               }
             ],
-            "bookmakerCount": 16
+            "bookmakerCount": 19
           }
         ],
         "teamSchedules": [
@@ -17342,131 +17316,131 @@
             "teamId": 5,
             "teamName": "FC Bayern München",
             "matches": 2,
-            "expectedPoints": 4.5606,
-            "expectedPpg": 2.2803
+            "expectedPoints": 4.5258,
+            "expectedPpg": 2.2629
           },
           {
             "teamId": 3,
             "teamName": "Bayer 04 Leverkusen",
             "matches": 2,
-            "expectedPoints": 3.8166,
-            "expectedPpg": 1.9083
+            "expectedPoints": 3.8113,
+            "expectedPpg": 1.9057
           },
           {
             "teamId": 10,
             "teamName": "VfB Stuttgart",
             "matches": 2,
-            "expectedPoints": 3.4164,
-            "expectedPpg": 1.7082
+            "expectedPoints": 3.4274,
+            "expectedPpg": 1.7137
           },
           {
             "teamId": 4,
             "teamName": "Borussia Dortmund",
             "matches": 2,
-            "expectedPoints": 3.3652,
-            "expectedPpg": 1.6826
+            "expectedPoints": 3.339,
+            "expectedPpg": 1.6695
           },
           {
             "teamId": 721,
             "teamName": "RB Leipzig",
             "matches": 2,
-            "expectedPoints": 3.2955,
-            "expectedPpg": 1.6478
+            "expectedPoints": 3.2668,
+            "expectedPpg": 1.6334
           },
           {
             "teamId": 15,
             "teamName": "1. FSV Mainz 05",
             "matches": 2,
-            "expectedPoints": 3.2726,
-            "expectedPpg": 1.6363
+            "expectedPoints": 3.214,
+            "expectedPpg": 1.607
           },
           {
             "teamId": 17,
             "teamName": "SC Freiburg",
             "matches": 2,
-            "expectedPoints": 2.9444,
-            "expectedPpg": 1.4722
+            "expectedPoints": 2.905,
+            "expectedPpg": 1.4525
           },
           {
             "teamId": 6,
             "teamName": "FC Schalke 04",
             "matches": 2,
-            "expectedPoints": 2.6847,
-            "expectedPpg": 1.3424
+            "expectedPoints": 2.7072,
+            "expectedPpg": 1.3536
           },
           {
             "teamId": 7,
             "teamName": "Hamburger SV",
             "matches": 2,
-            "expectedPoints": 2.6704,
-            "expectedPpg": 1.3352
+            "expectedPoints": 2.6043,
+            "expectedPpg": 1.3022
           },
           {
             "teamId": 18,
             "teamName": "Borussia Mönchengladbach",
             "matches": 2,
-            "expectedPoints": 2.5131,
-            "expectedPpg": 1.2566
-          },
-          {
-            "teamId": 16,
-            "teamName": "FC Augsburg",
-            "matches": 2,
-            "expectedPoints": 2.4675,
-            "expectedPpg": 1.2337
+            "expectedPoints": 2.5161,
+            "expectedPpg": 1.258
           },
           {
             "teamId": 2,
             "teamName": "TSG 1899 Hoffenheim",
             "matches": 2,
-            "expectedPoints": 2.443,
-            "expectedPpg": 1.2215
+            "expectedPoints": 2.4418,
+            "expectedPpg": 1.2209
+          },
+          {
+            "teamId": 16,
+            "teamName": "FC Augsburg",
+            "matches": 2,
+            "expectedPoints": 2.4387,
+            "expectedPpg": 1.2194
           },
           {
             "teamId": 19,
             "teamName": "Eintracht Frankfurt",
             "matches": 2,
-            "expectedPoints": 2.2358,
-            "expectedPpg": 1.1179
+            "expectedPoints": 2.2518,
+            "expectedPpg": 1.1259
           },
           {
             "teamId": 1,
             "teamName": "1. FC Köln",
             "matches": 2,
-            "expectedPoints": 1.8983,
-            "expectedPpg": 0.9492
+            "expectedPoints": 1.9666,
+            "expectedPpg": 0.9833
           },
           {
             "teamId": 12,
             "teamName": "SV Werder Bremen",
             "matches": 2,
-            "expectedPoints": 1.4376,
-            "expectedPpg": 0.7188
+            "expectedPoints": 1.4489,
+            "expectedPpg": 0.7245
           },
           {
             "teamId": 719,
             "teamName": "SV 07 Elversberg",
             "matches": 2,
-            "expectedPoints": 0.5095,
-            "expectedPpg": 0.2548
+            "expectedPoints": 0.5037,
+            "expectedPpg": 0.2519
           },
           {
             "teamId": 29,
             "teamName": "SC Paderborn 07",
             "matches": 2,
-            "expectedPoints": 0.4778,
-            "expectedPpg": 0.2389
+            "expectedPoints": 0.4906,
+            "expectedPpg": 0.2453
           },
           {
             "teamId": 28,
             "teamName": "1. FC Union Berlin",
             "matches": 2,
-            "expectedPoints": 0.3931,
-            "expectedPpg": 0.1966
+            "expectedPoints": 0.4059,
+            "expectedPpg": 0.203
           }
         ],
         "dataQuality": {
-          "bookmakerCount": 496,
+          "bookmakerCount": 541,
           "matchedOutcomeCount": 54,
           "unmatchedOutcomeCount": 0,
           "coverageRatio": 0.0909,
@@ -22384,7 +22358,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0083,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0048
         },
         {
@@ -22405,7 +22379,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0011,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0053
         },
         {
@@ -22426,7 +22400,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0008,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.003
         },
         {
@@ -22447,7 +22421,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0056,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0185
         },
         {
@@ -22468,7 +22442,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0004,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.008
         },
         {
@@ -22489,7 +22463,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0003,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0002
         },
         {
@@ -22510,7 +22484,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0062,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0051
         },
         {
@@ -22531,7 +22505,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0005,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0052
         },
         {
@@ -22552,7 +22526,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0002,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0058
         },
         {
@@ -22573,7 +22547,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0016,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0041
         },
         {
@@ -22594,7 +22568,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0002,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0034
         },
         {
@@ -22615,7 +22589,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0001,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0026
         },
         {
@@ -22636,7 +22610,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0001,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0024
         },
         {
@@ -22657,7 +22631,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0003,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0016
         },
         {
@@ -22678,7 +22652,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0002,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0004
         },
         {
@@ -22699,7 +22673,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0001,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0029
         },
         {
@@ -22720,7 +22694,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0001,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0029
         },
         {
@@ -22762,7 +22736,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0012,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.004
         },
         {
@@ -22783,7 +22757,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0002,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0029
         }
       ],
@@ -22806,7 +22780,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0083,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0048
         },
         {
@@ -22827,7 +22801,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0011,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0053
         },
         {
@@ -22848,7 +22822,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0008,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.003
         },
         {
@@ -22869,7 +22843,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0056,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0185
         },
         {
@@ -22890,7 +22864,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0004,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.008
         },
         {
@@ -22911,7 +22885,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0003,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0002
         },
         {
@@ -22932,7 +22906,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0062,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0051
         },
         {
@@ -22953,7 +22927,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0005,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0052
         }
       ],
@@ -22962,12 +22936,12 @@
         "warnings": [
           "Odds unavailable: The Odds API soccer_italy_serie_a returned 422"
         ],
-        "standingsUpdatedAt": "2026-12-06T21:53:06.154Z",
-        "matchesUpdatedAt": "2026-12-06T21:53:06.154Z"
+        "standingsUpdatedAt": "2026-12-07T11:33:28.986Z",
+        "matchesUpdatedAt": "2026-12-07T11:33:28.986Z"
       },
       "matchOdds": {
         "leagueId": "seriea",
-        "fetchedAt": "2026-12-06T21:54:18.263Z",
+        "fetchedAt": "2026-12-07T11:34:43.009Z",
         "source": "the-odds-api",
         "matches": [
           {
@@ -22980,18 +22954,18 @@
             "outcomes": [
               {
                 "name": "Sassuolo",
-                "oddsDecimal": 3.3815,
-                "impliedProbability": 0.2957
+                "oddsDecimal": 3.3242,
+                "impliedProbability": 0.3008
               },
               {
                 "name": "Venezia",
-                "oddsDecimal": 2.3384,
-                "impliedProbability": 0.4276
+                "oddsDecimal": 2.3818,
+                "impliedProbability": 0.4198
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.6148,
-                "impliedProbability": 0.2766
+                "oddsDecimal": 3.58,
+                "impliedProbability": 0.2793
               }
             ],
             "bookmakerCount": 42
@@ -23006,18 +22980,18 @@
             "outcomes": [
               {
                 "name": "Cagliari",
-                "oddsDecimal": 5.1006,
-                "impliedProbability": 0.1961
+                "oddsDecimal": 4.9264,
+                "impliedProbability": 0.203
               },
               {
                 "name": "Fiorentina",
-                "oddsDecimal": 1.7792,
-                "impliedProbability": 0.562
+                "oddsDecimal": 1.8152,
+                "impliedProbability": 0.5509
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.1338,
-                "impliedProbability": 0.2419
+                "oddsDecimal": 4.0633,
+                "impliedProbability": 0.2461
               }
             ],
             "bookmakerCount": 42
@@ -23032,18 +23006,18 @@
             "outcomes": [
               {
                 "name": "Frosinone",
-                "oddsDecimal": 2.3432,
-                "impliedProbability": 0.4268
+                "oddsDecimal": 2.2467,
+                "impliedProbability": 0.4451
               },
               {
                 "name": "Udinese",
-                "oddsDecimal": 3.0787,
-                "impliedProbability": 0.3248
+                "oddsDecimal": 3.2548,
+                "impliedProbability": 0.3072
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.0253,
-                "impliedProbability": 0.2484
+                "oddsDecimal": 4.0378,
+                "impliedProbability": 0.2477
               }
             ],
             "bookmakerCount": 41
@@ -23058,18 +23032,18 @@
             "outcomes": [
               {
                 "name": "Cagliari",
-                "oddsDecimal": 2.6835,
-                "impliedProbability": 0.3726
+                "oddsDecimal": 2.6416,
+                "impliedProbability": 0.3786
               },
               {
                 "name": "Venezia",
-                "oddsDecimal": 2.9418,
-                "impliedProbability": 0.3399
+                "oddsDecimal": 2.9884,
+                "impliedProbability": 0.3346
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.4791,
-                "impliedProbability": 0.2874
+                "oddsDecimal": 3.4865,
+                "impliedProbability": 0.2868
               }
             ],
             "bookmakerCount": 41
@@ -23084,18 +23058,18 @@
             "outcomes": [
               {
                 "name": "Lecce",
-                "oddsDecimal": 2.7428,
+                "oddsDecimal": 2.7424,
                 "impliedProbability": 0.3646
               },
               {
                 "name": "Sassuolo",
-                "oddsDecimal": 2.7475,
-                "impliedProbability": 0.364
+                "oddsDecimal": 2.7504,
+                "impliedProbability": 0.3636
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.684,
-                "impliedProbability": 0.2714
+                "oddsDecimal": 3.6796,
+                "impliedProbability": 0.2718
               }
             ],
             "bookmakerCount": 41
@@ -23110,18 +23084,18 @@
             "outcomes": [
               {
                 "name": "Bologna",
-                "oddsDecimal": 6.0215,
-                "impliedProbability": 0.1661
+                "oddsDecimal": 6.0101,
+                "impliedProbability": 0.1664
               },
               {
                 "name": "Como",
-                "oddsDecimal": 1.6575,
-                "impliedProbability": 0.6033
+                "oddsDecimal": 1.6587,
+                "impliedProbability": 0.6029
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.3364,
-                "impliedProbability": 0.2306
+                "oddsDecimal": 4.3341,
+                "impliedProbability": 0.2307
               }
             ],
             "bookmakerCount": 41
@@ -23136,21 +23110,21 @@
             "outcomes": [
               {
                 "name": "AS Roma",
-                "oddsDecimal": 2.2258,
-                "impliedProbability": 0.4493
+                "oddsDecimal": 2.2146,
+                "impliedProbability": 0.4516
               },
               {
                 "name": "Lazio",
-                "oddsDecimal": 3.483,
-                "impliedProbability": 0.2871
+                "oddsDecimal": 3.5163,
+                "impliedProbability": 0.2844
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.7933,
-                "impliedProbability": 0.2636
+                "oddsDecimal": 3.787,
+                "impliedProbability": 0.2641
               }
             ],
-            "bookmakerCount": 38
+            "bookmakerCount": 40
           },
           {
             "matchId": 558495,
@@ -23162,21 +23136,21 @@
             "outcomes": [
               {
                 "name": "Inter Milan",
-                "oddsDecimal": 1.3082,
-                "impliedProbability": 0.7644
+                "oddsDecimal": 1.3058,
+                "impliedProbability": 0.7658
               },
               {
                 "name": "Torino",
-                "oddsDecimal": 10.9378,
-                "impliedProbability": 0.0914
+                "oddsDecimal": 11.048,
+                "impliedProbability": 0.0905
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 6.9364,
-                "impliedProbability": 0.1442
+                "oddsDecimal": 6.9592,
+                "impliedProbability": 0.1437
               }
             ],
-            "bookmakerCount": 37
+            "bookmakerCount": 39
           },
           {
             "matchId": 558493,
@@ -23188,21 +23162,21 @@
             "outcomes": [
               {
                 "name": "Fiorentina",
-                "oddsDecimal": 1.7781,
-                "impliedProbability": 0.5624
+                "oddsDecimal": 1.7751,
+                "impliedProbability": 0.5633
               },
               {
                 "name": "Parma",
-                "oddsDecimal": 5.0053,
-                "impliedProbability": 0.1998
+                "oddsDecimal": 5.0221,
+                "impliedProbability": 0.1991
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.2051,
-                "impliedProbability": 0.2378
+                "oddsDecimal": 4.2097,
+                "impliedProbability": 0.2375
               }
             ],
-            "bookmakerCount": 38
+            "bookmakerCount": 40
           },
           {
             "matchId": 558489,
@@ -23214,21 +23188,21 @@
             "outcomes": [
               {
                 "name": "AC Milan",
-                "oddsDecimal": 3.2128,
-                "impliedProbability": 0.3113
+                "oddsDecimal": 3.2201,
+                "impliedProbability": 0.3106
               },
               {
                 "name": "Napoli",
-                "oddsDecimal": 2.4072,
+                "oddsDecimal": 2.4074,
                 "impliedProbability": 0.4154
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.6587,
-                "impliedProbability": 0.2733
+                "oddsDecimal": 3.6489,
+                "impliedProbability": 0.2741
               }
             ],
-            "bookmakerCount": 37
+            "bookmakerCount": 39
           },
           {
             "matchId": 558497,
@@ -23240,18 +23214,18 @@
             "outcomes": [
               {
                 "name": "Atalanta BC",
-                "oddsDecimal": 1.9236,
-                "impliedProbability": 0.5199
+                "oddsDecimal": 1.9175,
+                "impliedProbability": 0.5215
               },
               {
                 "name": "Genoa",
-                "oddsDecimal": 4.3453,
-                "impliedProbability": 0.2301
+                "oddsDecimal": 4.3263,
+                "impliedProbability": 0.2311
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.9999,
-                "impliedProbability": 0.25
+                "oddsDecimal": 4.0429,
+                "impliedProbability": 0.2473
               }
             ],
             "bookmakerCount": 36
@@ -23266,18 +23240,18 @@
             "outcomes": [
               {
                 "name": "Juventus",
-                "oddsDecimal": 1.4804,
-                "impliedProbability": 0.6755
+                "oddsDecimal": 1.5101,
+                "impliedProbability": 0.6622
               },
               {
                 "name": "Monza",
-                "oddsDecimal": 7.6177,
-                "impliedProbability": 0.1313
+                "oddsDecimal": 7.3876,
+                "impliedProbability": 0.1354
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 5.1748,
-                "impliedProbability": 0.1932
+                "oddsDecimal": 4.9404,
+                "impliedProbability": 0.2024
               }
             ],
             "bookmakerCount": 36
@@ -23292,21 +23266,21 @@
             "outcomes": [
               {
                 "name": "Frosinone",
-                "oddsDecimal": 3.1918,
-                "impliedProbability": 0.3133
+                "oddsDecimal": 2.9239,
+                "impliedProbability": 0.342
               },
               {
                 "name": "Lazio",
-                "oddsDecimal": 2.3426,
-                "impliedProbability": 0.4269
+                "oddsDecimal": 2.4438,
+                "impliedProbability": 0.4092
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.8489,
-                "impliedProbability": 0.2598
+                "oddsDecimal": 4.0193,
+                "impliedProbability": 0.2488
               }
             ],
-            "bookmakerCount": 17
+            "bookmakerCount": 21
           },
           {
             "matchId": 558486,
@@ -23318,21 +23292,21 @@
             "outcomes": [
               {
                 "name": "Inter Milan",
-                "oddsDecimal": 1.3902,
-                "impliedProbability": 0.7193
+                "oddsDecimal": 1.4841,
+                "impliedProbability": 0.6738
               },
               {
                 "name": "Lecce",
-                "oddsDecimal": 8.2875,
-                "impliedProbability": 0.1207
+                "oddsDecimal": 6.9799,
+                "impliedProbability": 0.1433
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 6.2493,
-                "impliedProbability": 0.16
+                "oddsDecimal": 5.4666,
+                "impliedProbability": 0.1829
               }
             ],
-            "bookmakerCount": 15
+            "bookmakerCount": 20
           },
           {
             "matchId": 558480,
@@ -23344,21 +23318,21 @@
             "outcomes": [
               {
                 "name": "Parma",
-                "oddsDecimal": 4.5516,
-                "impliedProbability": 0.2197
+                "oddsDecimal": 4.1845,
+                "impliedProbability": 0.239
               },
               {
                 "name": "Sassuolo",
-                "oddsDecimal": 1.8613,
-                "impliedProbability": 0.5373
+                "oddsDecimal": 1.9305,
+                "impliedProbability": 0.518
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.1146,
+                "oddsDecimal": 4.1149,
                 "impliedProbability": 0.243
               }
             ],
-            "bookmakerCount": 17
+            "bookmakerCount": 21
           },
           {
             "matchId": 558479,
@@ -23370,21 +23344,21 @@
             "outcomes": [
               {
                 "name": "AC Milan",
-                "oddsDecimal": 2.9478,
-                "impliedProbability": 0.3392
+                "oddsDecimal": 2.8452,
+                "impliedProbability": 0.3515
               },
               {
                 "name": "Como",
-                "oddsDecimal": 2.6134,
-                "impliedProbability": 0.3826
+                "oddsDecimal": 2.6288,
+                "impliedProbability": 0.3804
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.5956,
-                "impliedProbability": 0.2781
+                "oddsDecimal": 3.7295,
+                "impliedProbability": 0.2681
               }
             ],
-            "bookmakerCount": 16
+            "bookmakerCount": 21
           },
           {
             "matchId": 558481,
@@ -23396,21 +23370,21 @@
             "outcomes": [
               {
                 "name": "AS Roma",
-                "oddsDecimal": 1.9741,
-                "impliedProbability": 0.5066
+                "oddsDecimal": 2.1068,
+                "impliedProbability": 0.4747
               },
               {
                 "name": "Juventus",
-                "oddsDecimal": 4.1705,
-                "impliedProbability": 0.2398
+                "oddsDecimal": 3.7946,
+                "impliedProbability": 0.2635
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.9424,
-                "impliedProbability": 0.2537
+                "oddsDecimal": 3.8195,
+                "impliedProbability": 0.2618
               }
             ],
-            "bookmakerCount": 17
+            "bookmakerCount": 21
           },
           {
             "matchId": 558484,
@@ -23422,21 +23396,21 @@
             "outcomes": [
               {
                 "name": "Bologna",
-                "oddsDecimal": 3.2717,
-                "impliedProbability": 0.3057
+                "oddsDecimal": 3.1125,
+                "impliedProbability": 0.3213
               },
               {
                 "name": "Fiorentina",
-                "oddsDecimal": 2.4527,
-                "impliedProbability": 0.4077
+                "oddsDecimal": 2.5246,
+                "impliedProbability": 0.3961
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.4887,
-                "impliedProbability": 0.2866
+                "oddsDecimal": 3.5384,
+                "impliedProbability": 0.2826
               }
             ],
-            "bookmakerCount": 16
+            "bookmakerCount": 19
           },
           {
             "matchId": 558487,
@@ -23448,21 +23422,21 @@
             "outcomes": [
               {
                 "name": "Cagliari",
-                "oddsDecimal": 4.0054,
-                "impliedProbability": 0.2497
+                "oddsDecimal": 3.8868,
+                "impliedProbability": 0.2573
               },
               {
                 "name": "Torino",
-                "oddsDecimal": 2.2378,
-                "impliedProbability": 0.4469
+                "oddsDecimal": 2.2068,
+                "impliedProbability": 0.4531
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.2952,
-                "impliedProbability": 0.3035
+                "oddsDecimal": 3.4533,
+                "impliedProbability": 0.2896
               }
             ],
-            "bookmakerCount": 15
+            "bookmakerCount": 20
           },
           {
             "matchId": 558488,
@@ -23474,21 +23448,21 @@
             "outcomes": [
               {
                 "name": "Monza",
-                "oddsDecimal": 3.2458,
-                "impliedProbability": 0.3081
+                "oddsDecimal": 3.1758,
+                "impliedProbability": 0.3149
               },
               {
                 "name": "Venezia",
-                "oddsDecimal": 2.3878,
-                "impliedProbability": 0.4188
+                "oddsDecimal": 2.4198,
+                "impliedProbability": 0.4133
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.6616,
-                "impliedProbability": 0.2731
+                "oddsDecimal": 3.6783,
+                "impliedProbability": 0.2719
               }
             ],
-            "bookmakerCount": 16
+            "bookmakerCount": 19
           },
           {
             "matchId": 558485,
@@ -23500,21 +23474,21 @@
             "outcomes": [
               {
                 "name": "Genoa",
-                "oddsDecimal": 2.2883,
-                "impliedProbability": 0.437
+                "oddsDecimal": 2.2908,
+                "impliedProbability": 0.4365
               },
               {
                 "name": "Udinese",
-                "oddsDecimal": 3.5539,
-                "impliedProbability": 0.2814
+                "oddsDecimal": 3.5795,
+                "impliedProbability": 0.2794
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.551,
-                "impliedProbability": 0.2816
+                "oddsDecimal": 3.52,
+                "impliedProbability": 0.2841
               }
             ],
-            "bookmakerCount": 16
+            "bookmakerCount": 19
           },
           {
             "matchId": 558483,
@@ -23526,21 +23500,21 @@
             "outcomes": [
               {
                 "name": "Atalanta BC",
-                "oddsDecimal": 3.1468,
-                "impliedProbability": 0.3178
+                "oddsDecimal": 3.1628,
+                "impliedProbability": 0.3162
               },
               {
                 "name": "Napoli",
-                "oddsDecimal": 2.2908,
-                "impliedProbability": 0.4365
+                "oddsDecimal": 2.3074,
+                "impliedProbability": 0.4334
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.0701,
-                "impliedProbability": 0.2457
+                "oddsDecimal": 3.9928,
+                "impliedProbability": 0.2504
               }
             ],
-            "bookmakerCount": 16
+            "bookmakerCount": 18
           }
         ],
         "teamSchedules": [
@@ -23548,145 +23522,145 @@
             "teamId": 108,
             "teamName": "FC Internazionale Milano",
             "matches": 2,
-            "expectedPoints": 4.7553,
-            "expectedPpg": 2.3777
+            "expectedPoints": 4.6454,
+            "expectedPpg": 2.3227
           },
           {
             "teamId": 7397,
             "teamName": "Como 1907",
             "matches": 2,
-            "expectedPoints": 3.4664,
-            "expectedPpg": 1.7332
+            "expectedPoints": 3.4487,
+            "expectedPpg": 1.7244
           },
           {
             "teamId": 100,
             "teamName": "AS Roma",
             "matches": 2,
-            "expectedPoints": 3.385,
-            "expectedPpg": 1.6925
+            "expectedPoints": 3.3048,
+            "expectedPpg": 1.6524
           },
           {
             "teamId": 109,
             "teamName": "Juventus FC",
             "matches": 2,
-            "expectedPoints": 3.1928,
-            "expectedPpg": 1.5964
+            "expectedPoints": 3.2413,
+            "expectedPpg": 1.6207
           },
           {
             "teamId": 102,
             "teamName": "Atalanta BC",
             "matches": 2,
-            "expectedPoints": 3.0088,
-            "expectedPpg": 1.5044
+            "expectedPoints": 3.0108,
+            "expectedPpg": 1.5054
           },
           {
             "teamId": 454,
             "teamName": "Venezia FC",
             "matches": 3,
-            "expectedPoints": 4.396,
-            "expectedPpg": 1.4653
+            "expectedPoints": 4.3411,
+            "expectedPpg": 1.447
           },
           {
             "teamId": 470,
             "teamName": "Frosinone Calcio",
             "matches": 2,
-            "expectedPoints": 2.7285,
-            "expectedPpg": 1.3643
+            "expectedPoints": 2.8578,
+            "expectedPpg": 1.4289
           },
           {
             "teamId": 98,
             "teamName": "AC Milan",
             "matches": 2,
-            "expectedPoints": 2.5029,
-            "expectedPpg": 1.2515
+            "expectedPoints": 2.5285,
+            "expectedPpg": 1.2643
           },
           {
             "teamId": 115,
             "teamName": "Udinese Calcio",
             "matches": 2,
-            "expectedPoints": 2.3486,
-            "expectedPpg": 1.1743
+            "expectedPoints": 2.2916,
+            "expectedPpg": 1.1458
           },
           {
             "teamId": 104,
             "teamName": "Cagliari Calcio",
             "matches": 3,
-            "expectedPoints": 3.288,
-            "expectedPpg": 1.096
+            "expectedPoints": 3.3392,
+            "expectedPpg": 1.1131
           },
           {
             "teamId": 586,
             "teamName": "Torino FC",
             "matches": 2,
-            "expectedPoints": 2.0626,
-            "expectedPpg": 1.0313
+            "expectedPoints": 2.0641,
+            "expectedPpg": 1.0321
           },
           {
             "teamId": 107,
             "teamName": "Genoa CFC",
             "matches": 2,
-            "expectedPoints": 0.5316,
-            "expectedPpg": 0.2658
+            "expectedPoints": 0.5314,
+            "expectedPpg": 0.2657
           },
           {
             "teamId": 471,
             "teamName": "US Sassuolo Calcio",
             "matches": 3,
-            "expectedPoints": 0.791,
-            "expectedPpg": 0.2637
-          },
-          {
-            "teamId": 110,
-            "teamName": "SS Lazio",
-            "matches": 2,
-            "expectedPoints": 0.5234,
-            "expectedPpg": 0.2617
+            "expectedPoints": 0.7941,
+            "expectedPpg": 0.2647
           },
           {
             "teamId": 113,
             "teamName": "SSC Napoli",
             "matches": 2,
-            "expectedPoints": 0.519,
-            "expectedPpg": 0.2595
+            "expectedPoints": 0.5245,
+            "expectedPpg": 0.2623
           },
           {
             "teamId": 103,
             "teamName": "Bologna FC 1909",
             "matches": 2,
-            "expectedPoints": 0.5172,
-            "expectedPpg": 0.2586
+            "expectedPoints": 0.5133,
+            "expectedPpg": 0.2567
+          },
+          {
+            "teamId": 110,
+            "teamName": "SS Lazio",
+            "matches": 2,
+            "expectedPoints": 0.5129,
+            "expectedPpg": 0.2565
           },
           {
             "teamId": 99,
             "teamName": "ACF Fiorentina",
             "matches": 3,
-            "expectedPoints": 0.7663,
+            "expectedPoints": 0.7662,
             "expectedPpg": 0.2554
           },
           {
             "teamId": 112,
             "teamName": "Parma Calcio 1913",
             "matches": 2,
-            "expectedPoints": 0.4808,
-            "expectedPpg": 0.2404
+            "expectedPoints": 0.4805,
+            "expectedPpg": 0.2403
           },
           {
             "teamId": 5911,
             "teamName": "AC Monza",
             "matches": 2,
-            "expectedPoints": 0.4663,
-            "expectedPpg": 0.2332
+            "expectedPoints": 0.4743,
+            "expectedPpg": 0.2371
           },
           {
             "teamId": 5890,
             "teamName": "US Lecce",
             "matches": 2,
-            "expectedPoints": 0.4314,
-            "expectedPpg": 0.2157
+            "expectedPoints": 0.4547,
+            "expectedPpg": 0.2274
           }
         ],
         "dataQuality": {
-          "bookmakerCount": 631,
+          "bookmakerCount": 677,
           "matchedOutcomeCount": 66,
           "unmatchedOutcomeCount": 0,
           "coverageRatio": 0.0909,
@@ -23898,7 +23872,7 @@
           "teamId": 535,
           "teamName": "Le Mans FC",
           "shortName": "Le Mans",
-          "crest": "assets/teams/ligue1/535.png",
+          "crest": "assets/teams/ligue1/535.svg",
           "position": 13,
           "playedGames": 13,
           "won": 3,
@@ -27684,7 +27658,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0197,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0055
         },
         {
@@ -27705,7 +27679,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0034,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0108
         },
         {
@@ -27726,7 +27700,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0113,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0086
         },
         {
@@ -27747,7 +27721,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0102,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0024
         },
         {
@@ -27768,7 +27742,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0014,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.021
         },
         {
@@ -27789,7 +27763,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0017,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.007
         },
         {
@@ -27810,7 +27784,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0095,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0129
         },
         {
@@ -27831,7 +27805,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.006,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0097
         },
         {
@@ -27852,7 +27826,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0115,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0085
         },
         {
@@ -27873,7 +27847,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0003,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0075
         },
         {
@@ -27894,7 +27868,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0013,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0041
         },
         {
@@ -27915,14 +27889,14 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0005,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0076
         },
         {
           "teamId": 535,
           "teamName": "Le Mans FC",
           "shortName": "Le Mans",
-          "crest": "assets/teams/ligue1/535.png",
+          "crest": "assets/teams/ligue1/535.svg",
           "rawScore": -0.4394,
           "probability": 0.0329,
           "confidence": 0.7395,
@@ -27936,7 +27910,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0016,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0016
         },
         {
@@ -27957,7 +27931,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0014,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0023
         },
         {
@@ -27978,7 +27952,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0013,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0013
         },
         {
@@ -27999,7 +27973,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0006,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0008
         },
         {
@@ -28020,7 +27994,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0012,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0001
         },
         {
@@ -28041,7 +28015,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0011,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0033
         }
       ],
@@ -28064,7 +28038,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0197,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0055
         },
         {
@@ -28085,7 +28059,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0034,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0108
         },
         {
@@ -28106,7 +28080,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0113,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.0086
         },
         {
@@ -28127,7 +28101,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": 0.0102,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0024
         },
         {
@@ -28148,7 +28122,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0014,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": 0.021
         },
         {
@@ -28169,7 +28143,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0017,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.007
         },
         {
@@ -28190,7 +28164,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.0095,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0129
         },
         {
@@ -28211,7 +28185,7 @@
           "missingFeatures": [
             "recentPpg"
           ],
-          "probabilityDeltaPrevious": -0.006,
+          "probabilityDeltaPrevious": 0,
           "probabilityDelta7d": -0.0097
         }
       ],
@@ -28220,12 +28194,12 @@
         "warnings": [
           "Odds unavailable: The Odds API soccer_france_ligue_one returned 422"
         ],
-        "standingsUpdatedAt": "2026-12-06T21:53:06.154Z",
-        "matchesUpdatedAt": "2026-12-06T21:53:06.154Z"
+        "standingsUpdatedAt": "2026-12-07T11:33:28.986Z",
+        "matchesUpdatedAt": "2026-12-07T11:33:28.986Z"
       },
       "matchOdds": {
         "leagueId": "ligue1",
-        "fetchedAt": "2026-12-06T21:54:19.331Z",
+        "fetchedAt": "2026-12-07T11:34:44.104Z",
         "source": "the-odds-api",
         "matches": [
           {
@@ -28238,17 +28212,17 @@
             "outcomes": [
               {
                 "name": "Auxerre",
-                "oddsDecimal": 4.2407,
-                "impliedProbability": 0.2358
+                "oddsDecimal": 4.2461,
+                "impliedProbability": 0.2355
               },
               {
                 "name": "Toulouse",
-                "oddsDecimal": 1.9577,
-                "impliedProbability": 0.5108
+                "oddsDecimal": 1.9566,
+                "impliedProbability": 0.5111
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.9466,
+                "oddsDecimal": 3.9463,
                 "impliedProbability": 0.2534
               }
             ],
@@ -28264,18 +28238,18 @@
             "outcomes": [
               {
                 "name": "Paris FC",
-                "oddsDecimal": 6.421,
-                "impliedProbability": 0.1557
+                "oddsDecimal": 6.4798,
+                "impliedProbability": 0.1543
               },
               {
                 "name": "Paris Saint Germain",
-                "oddsDecimal": 1.5217,
-                "impliedProbability": 0.6572
+                "oddsDecimal": 1.5205,
+                "impliedProbability": 0.6577
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 5.3448,
-                "impliedProbability": 0.1871
+                "oddsDecimal": 5.3188,
+                "impliedProbability": 0.188
               }
             ],
             "bookmakerCount": 39
@@ -28290,18 +28264,18 @@
             "outcomes": [
               {
                 "name": "Angers",
-                "oddsDecimal": 4.3006,
-                "impliedProbability": 0.2325
+                "oddsDecimal": 4.2902,
+                "impliedProbability": 0.2331
               },
               {
                 "name": "Strasbourg",
-                "oddsDecimal": 1.9201,
-                "impliedProbability": 0.5208
+                "oddsDecimal": 1.9217,
+                "impliedProbability": 0.5204
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 4.0539,
-                "impliedProbability": 0.2467
+                "oddsDecimal": 4.0563,
+                "impliedProbability": 0.2465
               }
             ],
             "bookmakerCount": 39
@@ -28316,18 +28290,18 @@
             "outcomes": [
               {
                 "name": "Brest",
-                "oddsDecimal": 1.8798,
-                "impliedProbability": 0.532
+                "oddsDecimal": 1.8747,
+                "impliedProbability": 0.5334
               },
               {
                 "name": "Troyes",
-                "oddsDecimal": 4.6024,
-                "impliedProbability": 0.2173
+                "oddsDecimal": 4.627,
+                "impliedProbability": 0.2161
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.9881,
-                "impliedProbability": 0.2507
+                "oddsDecimal": 3.9928,
+                "impliedProbability": 0.2505
               }
             ],
             "bookmakerCount": 39
@@ -28342,18 +28316,18 @@
             "outcomes": [
               {
                 "name": "Le Havre",
-                "oddsDecimal": 2.7721,
-                "impliedProbability": 0.3607
+                "oddsDecimal": 2.807,
+                "impliedProbability": 0.3562
               },
               {
                 "name": "Le Mans FC",
-                "oddsDecimal": 2.7194,
-                "impliedProbability": 0.3677
+                "oddsDecimal": 2.6957,
+                "impliedProbability": 0.371
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.6827,
-                "impliedProbability": 0.2715
+                "oddsDecimal": 3.6658,
+                "impliedProbability": 0.2728
               }
             ],
             "bookmakerCount": 39
@@ -28368,18 +28342,18 @@
             "outcomes": [
               {
                 "name": "Nice",
-                "oddsDecimal": 2.537,
-                "impliedProbability": 0.3942
+                "oddsDecimal": 2.536,
+                "impliedProbability": 0.3943
               },
               {
                 "name": "RC Lens",
-                "oddsDecimal": 2.9259,
-                "impliedProbability": 0.3418
+                "oddsDecimal": 2.9266,
+                "impliedProbability": 0.3417
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.787,
-                "impliedProbability": 0.2641
+                "oddsDecimal": 3.788,
+                "impliedProbability": 0.264
               }
             ],
             "bookmakerCount": 39
@@ -28394,21 +28368,21 @@
             "outcomes": [
               {
                 "name": "Lille",
-                "oddsDecimal": 2.4433,
-                "impliedProbability": 0.4093
+                "oddsDecimal": 2.5111,
+                "impliedProbability": 0.3982
               },
               {
                 "name": "Lorient",
-                "oddsDecimal": 3.4199,
-                "impliedProbability": 0.2924
+                "oddsDecimal": 3.3055,
+                "impliedProbability": 0.3025
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.3521,
-                "impliedProbability": 0.2983
+                "oddsDecimal": 3.3418,
+                "impliedProbability": 0.2992
               }
             ],
-            "bookmakerCount": 36
+            "bookmakerCount": 38
           },
           {
             "matchId": 559600,
@@ -28420,21 +28394,21 @@
             "outcomes": [
               {
                 "name": "AS Monaco",
-                "oddsDecimal": 2.9022,
-                "impliedProbability": 0.3446
+                "oddsDecimal": 2.8942,
+                "impliedProbability": 0.3455
               },
               {
                 "name": "Rennes",
-                "oddsDecimal": 2.536,
-                "impliedProbability": 0.3943
+                "oddsDecimal": 2.5379,
+                "impliedProbability": 0.394
               },
               {
                 "name": "Draw",
-                "oddsDecimal": 3.8297,
-                "impliedProbability": 0.2611
+                "oddsDecimal": 3.8395,
+                "impliedProbability": 0.2605
               }
             ],
-            "bookmakerCount": 36
+            "bookmakerCount": 38
           },
           {
             "matchId": 559594,
@@ -28446,13 +28420,13 @@
             "outcomes": [
               {
                 "name": "Lyon",
-                "oddsDecimal": 2.2129,
-                "impliedProbability": 0.4519
+                "oddsDecimal": 2.2092,
+                "impliedProbability": 0.4527
               },
               {
                 "name": "Marseille",
-                "oddsDecimal": 3.4548,
-                "impliedProbability": 0.2895
+                "oddsDecimal": 3.4638,
+                "impliedProbability": 0.2887
               },
               {
                 "name": "Draw",
@@ -28460,7 +28434,7 @@
                 "impliedProbability": 0.2586
               }
             ],
-            "bookmakerCount": 35
+            "bookmakerCount": 38
           }
         ],
         "teamSchedules": [
@@ -28468,92 +28442,92 @@
             "teamId": 524,
             "teamName": "Paris Saint-Germain FC",
             "matches": 1,
-            "expectedPoints": 2.1587,
-            "expectedPpg": 2.1587
+            "expectedPoints": 2.1611,
+            "expectedPpg": 2.1611
           },
           {
             "teamId": 511,
             "teamName": "Toulouse FC",
             "matches": 1,
-            "expectedPoints": 1.7858,
-            "expectedPpg": 1.7858
+            "expectedPoints": 1.7867,
+            "expectedPpg": 1.7867
           },
           {
             "teamId": 523,
             "teamName": "Olympique Lyonnais",
             "matches": 1,
-            "expectedPoints": 1.6143,
-            "expectedPpg": 1.6143
+            "expectedPoints": 1.6167,
+            "expectedPpg": 1.6167
           },
           {
             "teamId": 529,
             "teamName": "Stade Rennais FC 1901",
             "matches": 1,
-            "expectedPoints": 1.444,
-            "expectedPpg": 1.444
+            "expectedPoints": 1.4425,
+            "expectedPpg": 1.4425
           },
           {
             "teamId": 535,
             "teamName": "Le Mans FC",
             "matches": 1,
-            "expectedPoints": 1.3746,
-            "expectedPpg": 1.3746
+            "expectedPoints": 1.3858,
+            "expectedPpg": 1.3858
           },
           {
             "teamId": 548,
             "teamName": "AS Monaco FC",
             "matches": 1,
-            "expectedPoints": 1.2949,
-            "expectedPpg": 1.2949
+            "expectedPoints": 1.297,
+            "expectedPpg": 1.297
           },
           {
             "teamId": 525,
             "teamName": "FC Lorient",
             "matches": 1,
-            "expectedPoints": 1.1755,
-            "expectedPpg": 1.1755
+            "expectedPoints": 1.2067,
+            "expectedPpg": 1.2067
           },
           {
             "teamId": 532,
             "teamName": "Angers SCO",
             "matches": 1,
-            "expectedPoints": 0.9442,
-            "expectedPpg": 0.9442
+            "expectedPoints": 0.9458,
+            "expectedPpg": 0.9458
           },
           {
             "teamId": 1045,
             "teamName": "Paris FC",
             "matches": 1,
-            "expectedPoints": 0.6542,
-            "expectedPpg": 0.6542
+            "expectedPoints": 0.6509,
+            "expectedPpg": 0.6509
           },
           {
             "teamId": 521,
             "teamName": "Lille OSC",
             "matches": 1,
-            "expectedPoints": 0.2983,
-            "expectedPpg": 0.2983
+            "expectedPoints": 0.2992,
+            "expectedPpg": 0.2992
           },
           {
             "teamId": 533,
             "teamName": "Le Havre AC",
             "matches": 1,
-            "expectedPoints": 0.2715,
-            "expectedPpg": 0.2715
+            "expectedPoints": 0.2728,
+            "expectedPpg": 0.2728
           },
           {
             "teamId": 522,
             "teamName": "OGC Nice",
             "matches": 1,
-            "expectedPoints": 0.2641,
-            "expectedPpg": 0.2641
+            "expectedPoints": 0.264,
+            "expectedPpg": 0.264
           },
           {
             "teamId": 546,
             "teamName": "Racing Club de Lens",
             "matches": 1,
-            "expectedPoints": 0.2641,
-            "expectedPpg": 0.2641
+            "expectedPoints": 0.264,
+            "expectedPpg": 0.264
           },
           {
             "teamId": 516,
@@ -28573,26 +28547,26 @@
             "teamId": 512,
             "teamName": "Stade Brestois 29",
             "matches": 1,
-            "expectedPoints": 0.2507,
-            "expectedPpg": 0.2507
+            "expectedPoints": 0.2505,
+            "expectedPpg": 0.2505
           },
           {
             "teamId": 531,
             "teamName": "ES Troyes AC",
             "matches": 1,
-            "expectedPoints": 0.2507,
-            "expectedPpg": 0.2507
+            "expectedPoints": 0.2505,
+            "expectedPpg": 0.2505
           },
           {
             "teamId": 576,
             "teamName": "RC Strasbourg Alsace",
             "matches": 1,
-            "expectedPoints": 0.2467,
-            "expectedPpg": 0.2467
+            "expectedPoints": 0.2465,
+            "expectedPpg": 0.2465
           }
         ],
         "dataQuality": {
-          "bookmakerCount": 341,
+          "bookmakerCount": 348,
           "matchedOutcomeCount": 27,
           "unmatchedOutcomeCount": 0,
           "coverageRatio": 0.0476,
